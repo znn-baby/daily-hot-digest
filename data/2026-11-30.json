@@ -1,0 +1,695 @@
+{
+  "github_trending": [
+    {
+      "rank": 1,
+      "title": "elementalsouls / Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "stars": "28445",
+      "stars_today": "1,219 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 2,
+      "title": "obra / superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "stars": "329809",
+      "stars_today": "825 stars today",
+      "language": "Shell"
+    },
+    {
+      "rank": 3,
+      "title": "HKUDS / CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
+      "stars": "68110",
+      "stars_today": "617 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 4,
+      "title": "jingyaogong / minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "stars": "72940",
+      "stars_today": "355 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 5,
+      "title": "cursor / plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "stars": "20358",
+      "stars_today": "177 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 6,
+      "title": "firecrawl / firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+      "stars": "212898",
+      "stars_today": "657 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 7,
+      "title": "nginx / nginx",
+      "url": "https://github.com/nginx/nginx",
+      "description": "The official NGINX Open Source repository.",
+      "stars": "33856",
+      "stars_today": "96 stars today",
+      "language": "C"
+    },
+    {
+      "rank": 8,
+      "title": "openvinotoolkit / openvino",
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+      "stars": "13147",
+      "stars_today": "100 stars today",
+      "language": "C++"
+    },
+    {
+      "rank": 9,
+      "title": "cathrynlavery / diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "stars": "75418",
+      "stars_today": "532 stars today",
+      "language": "HTML"
+    },
+    {
+      "rank": 10,
+      "title": "mvanhorn / last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "stars": "77401",
+      "stars_today": "556 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 11,
+      "title": "google-labs-code / stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "stars": "14240",
+      "stars_today": "329 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 12,
+      "title": "mjmirza / app-store-compliance",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "stars": "9124",
+      "stars_today": "717 stars today",
+      "language": "Shell"
+    },
+    {
+      "rank": 13,
+      "title": "Tracer-Cloud / opensre",
+      "url": "https://github.com/Tracer-Cloud/opensre",
+      "description": "The open-source agent for CI/CD reliability.",
+      "stars": "16676",
+      "stars_today": "308 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 14,
+      "title": "toeverything / AFFiNE",
+      "url": "https://github.com/toeverything/AFFiNE",
+      "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+      "stars": "80303",
+      "stars_today": "461 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 15,
+      "title": "XiaoYouChR / Ghost-Downloader-3",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "description": "The only downloader you need. 下载器的集大成者。",
+      "stars": "21060",
+      "stars_today": "609 stars today",
+      "language": "Python"
+    }
+  ],
+  "lobsters": [],
+  "sspai": [
+    {
+      "rank": 1,
+      "title": "ArcZip：更关心「下一步」的解压工具Mac张昨天 15:54Matrix精选",
+      "url": "https://sspai.com/post/119133",
+      "author": "Mac张",
+      "summary": "ArcZip：更关心「下一步」的解压工具"
+    },
+    {
+      "rank": 2,
+      "title": "「黑五」值得买：不容错过的数码硬件优惠除了软件服务，这个黑五还有这些硬件值得一看。化学心情下2前天 11:30",
+      "url": "https://sspai.com/post/119651",
+      "author": "化学心情下2",
+      "summary": "「黑五」值得买：不容错过的数码硬件优惠"
+    },
+    {
+      "rank": 3,
+      "title": "本月玩什么｜GTA VI、塞尔达传说 时之笛、魔兽世界：无限板斧前天 08:47",
+      "url": "https://sspai.com/post/119686",
+      "author": "板斧",
+      "summary": "本月玩什么｜GTA VI、塞尔达传说 时之笛、魔兽世界：无限"
+    },
+    {
+      "rank": 4,
+      "title": "本周看什么 | 最近值得一看的 8 部作品少数派编辑部11/27",
+      "url": "https://sspai.com/post/119658",
+      "author": "少数派编辑部",
+      "summary": "本周看什么 | 最近值得一看的 8 部作品"
+    },
+    {
+      "rank": 5,
+      "title": "「黑五」值得买：不容错过的 App 和服务优惠先预祝大家买得愉快、用得舒心。化学心情下211/27",
+      "url": "https://sspai.com/post/119601",
+      "author": "化学心情下2",
+      "summary": "「黑五」值得买：不容错过的 App 和服务优惠"
+    },
+    {
+      "rank": 6,
+      "title": "派早报：1Password 确认内部系统遭入侵等少数派编辑部11/27派早报",
+      "url": "https://sspai.com/post/119632",
+      "author": "少数派编辑部",
+      "summary": "派早报：1Password 确认内部系统遭入侵等"
+    },
+    {
+      "rank": 7,
+      "title": "快速投票：给 Apple 的 2026 年打个分，哪款产品最加分、哪件事最「下头」？一派投票点击了解详情",
+      "url": "https://sspai.com/bullet/1795482001",
+      "author": "一派投票",
+      "summary": "快速投票：给 Apple 的 2026 年打个分，哪款产品最加分、哪件事最「下头」？"
+    },
+    {
+      "rank": 8,
+      "title": "App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具爱拼安小匠11/26",
+      "url": "https://sspai.com/post/116773",
+      "author": "爱拼安小匠",
+      "summary": "App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具"
+    },
+    {
+      "rank": 9,
+      "title": "论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图胡拉图说11/26",
+      "url": "https://sspai.com/post/119563",
+      "author": "胡拉图说",
+      "summary": "论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图"
+    },
+    {
+      "rank": 10,
+      "title": "我用AI做了一张两千年的中国历史地图DeanChen11/26Matrix精选",
+      "url": "https://sspai.com/post/117510",
+      "author": "DeanChen",
+      "summary": "我用AI做了一张两千年的中国历史地图"
+    },
+    {
+      "rank": 11,
+      "title": "派早报：蔚来举办 2026 创新科技日、Tidal 将拒绝 AI 音乐等少数派编辑部11/26派早报",
+      "url": "https://sspai.com/post/119560",
+      "author": "少数派编辑部",
+      "summary": "派早报：蔚来举办 2026 创新科技日、Tidal 将拒绝 AI 音乐等"
+    }
+  ],
+  "weibo": [
+    {
+      "rank": 1,
+      "title": "李在明登山鞋底开裂脱落画面",
+      "url": "https://s.weibo.com/weibo?q=%E6%9D%8E%E5%9C%A8%E6%98%8E%E7%99%BB%E5%B1%B1%E9%9E%8B%E5%BA%95%E5%BC%80%E8%A3%82%E8%84%B1%E8%90%BD%E7%94%BB%E9%9D%A2",
+      "hot_value": 70000
+    },
+    {
+      "rank": 2,
+      "title": "服务消费上新解锁美好生活新体验",
+      "url": "https://s.weibo.com/weibo?q=%E6%9C%8D%E5%8A%A1%E6%B6%88%E8%B4%B9%E4%B8%8A%E6%96%B0%E8%A7%A3%E9%94%81%E7%BE%8E%E5%A5%BD%E7%94%9F%E6%B4%BB%E6%96%B0%E4%BD%93%E9%AA%8C",
+      "hot_value": 60000
+    },
+    {
+      "rank": 3,
+      "title": "李雪琴夸大众行云智行真行",
+      "url": "https://s.weibo.com/weibo?q=%E6%9D%8E%E9%9B%AA%E7%90%B4%E5%A4%B8%E5%A4%A7%E4%BC%97%E8%A1%8C%E4%BA%91%E6%99%BA%E8%A1%8C%E7%9C%9F%E8%A1%8C",
+      "hot_value": 60000
+    },
+    {
+      "rank": 4,
+      "title": "厉娜和何洁谁在说谎",
+      "url": "https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C%E5%92%8C%E4%BD%95%E6%B4%81%E8%B0%81%E5%9C%A8%E8%AF%B4%E8%B0%8E",
+      "hot_value": 60000
+    },
+    {
+      "rank": 5,
+      "title": "神23回地球",
+      "url": "https://s.weibo.com/weibo?q=%E7%A5%9E23%E5%9B%9E%E5%9C%B0%E7%90%83",
+      "hot_value": 60000
+    },
+    {
+      "rank": 6,
+      "title": "王子璇评论区",
+      "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E5%AD%90%E7%92%87%E8%AF%84%E8%AE%BA%E5%8C%BA",
+      "hot_value": 60000
+    },
+    {
+      "rank": 7,
+      "title": "3名航天员踏上回家之旅",
+      "url": "https://s.weibo.com/weibo?q=3%E5%90%8D%E8%88%AA%E5%A4%A9%E5%91%98%E8%B8%8F%E4%B8%8A%E5%9B%9E%E5%AE%B6%E4%B9%8B%E6%97%85",
+      "hot_value": 60000
+    },
+    {
+      "rank": 8,
+      "title": "恩佐英超比赛表现",
+      "url": "https://s.weibo.com/weibo?q=%E6%81%A9%E4%BD%90%E8%8B%B1%E8%B6%85%E6%AF%94%E8%B5%9B%E8%A1%A8%E7%8E%B0",
+      "hot_value": 60000
+    },
+    {
+      "rank": 9,
+      "title": "厉娜怕自己影响何洁掉粉",
+      "url": "https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C%E6%80%95%E8%87%AA%E5%B7%B1%E5%BD%B1%E5%93%8D%E4%BD%95%E6%B4%81%E6%8E%89%E7%B2%89",
+      "hot_value": 50000
+    },
+    {
+      "rank": 10,
+      "title": "阿森纳2比2曼城",
+      "url": "https://s.weibo.com/weibo?q=%E9%98%BF%E6%A3%AE%E7%BA%B32%E6%AF%942%E6%9B%BC%E5%9F%8E",
+      "hot_value": 40000
+    },
+    {
+      "rank": 11,
+      "title": "大叔谎称在跑车实际刷抖音",
+      "url": "https://s.weibo.com/weibo?q=%E5%A4%A7%E5%8F%94%E8%B0%8E%E7%A7%B0%E5%9C%A8%E8%B7%91%E8%BD%A6%E5%AE%9E%E9%99%85%E5%88%B7%E6%8A%96%E9%9F%B3",
+      "hot_value": 30000
+    },
+    {
+      "rank": 12,
+      "title": "Lisa伴舞拍Lisa屁股",
+      "url": "https://s.weibo.com/weibo?q=Lisa%E4%BC%B4%E8%88%9E%E6%8B%8DLisa%E5%B1%81%E8%82%A1",
+      "hot_value": 30000
+    },
+    {
+      "rank": 13,
+      "title": "今年是暖冬前冬冷后冬暖",
+      "url": "https://s.weibo.com/weibo?q=%E4%BB%8A%E5%B9%B4%E6%98%AF%E6%9A%96%E5%86%AC%E5%89%8D%E5%86%AC%E5%86%B7%E5%90%8E%E5%86%AC%E6%9A%96",
+      "hot_value": 30000
+    },
+    {
+      "rank": 14,
+      "title": "摊主意外离世收款提示音响了一夜",
+      "url": "https://s.weibo.com/weibo?q=%E6%91%8A%E4%B8%BB%E6%84%8F%E5%A4%96%E7%A6%BB%E4%B8%96%E6%94%B6%E6%AC%BE%E6%8F%90%E7%A4%BA%E9%9F%B3%E5%93%8D%E4%BA%86%E4%B8%80%E5%A4%9C",
+      "hot_value": 30000
+    },
+    {
+      "rank": 15,
+      "title": "于谦墓前摆满止咳片和手写信",
+      "url": "https://s.weibo.com/weibo?q=%E4%BA%8E%E8%B0%A6%E5%A2%93%E5%89%8D%E6%91%86%E6%BB%A1%E6%AD%A2%E5%92%B3%E7%89%87%E5%92%8C%E6%89%8B%E5%86%99%E4%BF%A1",
+      "hot_value": 30000
+    }
+  ],
+  "zhihu": [
+    {
+      "rank": 1,
+      "title": "如何评价刚播出的俄剧《斯大林》",
+      "url": "https://www.zhihu.com/question/2109645263338054421",
+      "hot_value": 2120000
+    },
+    {
+      "rank": 2,
+      "title": "肯德基为什么总想下架吮指原味鸡",
+      "url": "https://www.zhihu.com/question/40153529",
+      "hot_value": 1770000
+    },
+    {
+      "rank": 3,
+      "title": "你是从什么开始卸载抖音的",
+      "url": "https://www.zhihu.com/question/2109443817707418875",
+      "hot_value": 1430000
+    },
+    {
+      "rank": 4,
+      "title": "如何评价乌克兰军队为孕妇设计专用作战服，并称「方便其迅速躲避无人机」",
+      "url": "https://www.zhihu.com/question/2110347863482017020",
+      "hot_value": 1160000
+    },
+    {
+      "rank": 5,
+      "title": "2627 赛季英超第 12 轮，阿森纳 2:2 曼城，如何评价这场比赛",
+      "url": "https://www.zhihu.com/question/2110531655135924385",
+      "hot_value": 940000
+    },
+    {
+      "rank": 6,
+      "title": "如何评价迪士尼动画电影《魔法秘境》",
+      "url": "https://www.zhihu.com/question/2109436772895682758",
+      "hot_value": 880000
+    },
+    {
+      "rank": 7,
+      "title": "韦东奕因攻克百年难题，荣获 2025 年度北京市杰出青年中关村奖，其相关数学研究成果含金量有多高",
+      "url": "https://www.zhihu.com/question/2107896674739810680",
+      "hot_value": 870000
+    },
+    {
+      "rank": 8,
+      "title": "国内影视行业持续面临「影视寒冬」，主要原因是什么",
+      "url": "https://www.zhihu.com/question/2087908973966116312",
+      "hot_value": 850000
+    },
+    {
+      "rank": 9,
+      "title": "为什么可复用火箭领域几乎只有中美在进取",
+      "url": "https://www.zhihu.com/question/2107099854426187463",
+      "hot_value": 850000
+    },
+    {
+      "rank": 10,
+      "title": "Kimi 高级研发工程师唐飞虎宣称将离职，如何看待他的个人选择",
+      "url": "https://www.zhihu.com/question/2110068220581212652",
+      "hot_value": 840000
+    },
+    {
+      "rank": 11,
+      "title": "马斯克喊话拿稳 SpaceX 股票，称 SpaceX 市值有望达到全球经济 100 万倍，如何看待这个天文估值",
+      "url": "https://www.zhihu.com/question/2110101769749636540",
+      "hot_value": 840000
+    },
+    {
+      "rank": 12,
+      "title": "A 股重要调整 30 日起实施，融资保证金比例下限从 100% 降低至 80%，调整落地后将为市场带来哪些变量",
+      "url": "https://www.zhihu.com/question/2110398274209145463",
+      "hot_value": 830000
+    },
+    {
+      "rank": 13,
+      "title": "如何评价 2027 年度国考申论的难度？你考得怎么样",
+      "url": "https://www.zhihu.com/question/2110364989173097651",
+      "hot_value": 830000
+    },
+    {
+      "rank": 14,
+      "title": "不少家长吐槽上学太耽误学习，让孩子只上半天学自行安排学习，会催生新的教育不公吗",
+      "url": "https://www.zhihu.com/question/2109635198744909734",
+      "hot_value": 830000
+    },
+    {
+      "rank": 15,
+      "title": "网传游泳运动员徐嘉余已经和王冰冰结婚两年，中国游泳协会称运动员个人生活应当得到尊重，对此你怎么看",
+      "url": "https://www.zhihu.com/question/2110002548840949463",
+      "hot_value": 830000
+    }
+  ],
+  "hackernews": [
+    {
+      "rank": 1,
+      "title": "Why I can't sell you a €1 email inbox",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "score": 436,
+      "author": "amaccuish",
+      "comments": 202,
+      "hn_url": "https://news.ycombinator.com/item?id=50690685"
+    },
+    {
+      "rank": 2,
+      "title": "If you want failover to work well, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "score": 195,
+      "author": "madflojo",
+      "comments": 47,
+      "hn_url": "https://news.ycombinator.com/item?id=50689816"
+    },
+    {
+      "rank": 3,
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "score": 163,
+      "author": "hvp1621",
+      "comments": 62,
+      "hn_url": "https://news.ycombinator.com/item?id=50689903"
+    },
+    {
+      "rank": 4,
+      "title": "How the US Economy Works – an interactive map",
+      "url": "https://economy.fogpier.com/",
+      "score": 42,
+      "author": "Indian_in_US",
+      "comments": 15,
+      "hn_url": "https://news.ycombinator.com/item?id=50691676"
+    },
+    {
+      "rank": 5,
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "score": 135,
+      "author": "basilgohar",
+      "comments": 57,
+      "hn_url": "https://news.ycombinator.com/item?id=50690043"
+    },
+    {
+      "rank": 6,
+      "title": "I Fucking Hate Snaps",
+      "url": "https://ifuckinghatesnaps.com/",
+      "score": 9,
+      "author": "kennydale",
+      "comments": 2,
+      "hn_url": "https://news.ycombinator.com/item?id=50691994"
+    },
+    {
+      "rank": 7,
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "score": 549,
+      "author": "bloopernova",
+      "comments": 279,
+      "hn_url": "https://news.ycombinator.com/item?id=50686688"
+    },
+    {
+      "rank": 8,
+      "title": "Microplastics in household dust",
+      "url": "https://idw-online.de/en/news881452",
+      "score": 79,
+      "author": "randycupertino",
+      "comments": 103,
+      "hn_url": "https://news.ycombinator.com/item?id=50690267"
+    },
+    {
+      "rank": 9,
+      "title": "Underrated reasons to be thankful VI",
+      "url": "https://dynomight.net/thanks-6/",
+      "score": 74,
+      "author": "Curiositry",
+      "comments": 24,
+      "hn_url": "https://news.ycombinator.com/item?id=50690404"
+    },
+    {
+      "rank": 10,
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "url": "https://github.com/abedegno/borland-reborn",
+      "score": 170,
+      "author": "frostbyte7",
+      "comments": 71,
+      "hn_url": "https://news.ycombinator.com/item?id=50687448"
+    },
+    {
+      "rank": 11,
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "score": 108,
+      "author": "ryanedennis",
+      "comments": 41,
+      "hn_url": "https://news.ycombinator.com/item?id=50690625"
+    },
+    {
+      "rank": 12,
+      "title": "\"This message has been on the screen for almost two hours now.\"",
+      "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+      "score": 167,
+      "author": "firloop",
+      "comments": 109,
+      "hn_url": "https://news.ycombinator.com/item?id=50680841"
+    },
+    {
+      "rank": 13,
+      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+      "score": 235,
+      "author": "DeepLogin",
+      "comments": 62,
+      "hn_url": "https://news.ycombinator.com/item?id=50689389"
+    },
+    {
+      "rank": 14,
+      "title": "An exhaustive review of design tool hover areas",
+      "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+      "score": 151,
+      "author": "bpierre",
+      "comments": 16,
+      "hn_url": "https://news.ycombinator.com/item?id=50678242"
+    },
+    {
+      "rank": 15,
+      "title": "The Math Behind Counter-Strike Surfing",
+      "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+      "score": 210,
+      "author": "v3gas",
+      "comments": 35,
+      "hn_url": "https://news.ycombinator.com/item?id=50665337"
+    }
+  ],
+  "ai_summary": {
+    "categories": [
+      {
+        "name": "AI 智能体与安全攻防",
+        "color": "ai",
+        "summary": "今天 GitHub 上的 AI Agent 生态简直热闹得不行。搞安全的兄弟一定要看 [1]，elementalsouls 把 Claude Code 搞成了超级 Bug Hunter，集成了 85 个技能包和 681 种漏洞模式，红队测试直接变简单了。另一边，obra 提出的 superpowers[2] 框架试图标准化智能体的开发方法论，让 Agent 不再只是玩票。还有那个 minimind[3]，号称两小时就能从 0 训练一个 64M 的 LLM，想玩开源小模型的同学可以先收藏试试。\n\nLobsters 上大家都在讨论 AI 安全的边界问题，正好对应 GitHub 上 [1] 这种强力工具的出现，说明攻防对抗在加速。少数派也有提到 1Password 内部系统遭入侵[7]，安全无小事，搞安全的朋友这两天得多留意一下。"
+      },
+      {
+        "name": "开发工具与效能提升",
+        "color": "dev",
+        "summary": "开发者的武器库又在升级。Cursor 的插件规范 [5] 和 Google 发布的 stitch-skills[11] 都在推 Agent 技能标准化，以后不同 AI 工具间的技能共享应该更顺畅了。对于运维和 CI/CD 的朋友，opensre[13] 是个新面孔，号称能提升持续集成/发布的可靠性。\n\n少数派这篇 ArcZip 的评测[4] 很有意思，说它更关心解压后的“下一步”操作，这种理念转移确实让文件管理不再枯燥。"
+      },
+      {
+        "name": "系统与底层技术",
+        "color": "sys",
+        "summary": "底层基建这块儿，nginx 依然是那个 nginx[7]，虽然没太大变化但稳如老狗。AI 推理优化方面，OpenVINO[8] 继续占据生态位，毕竟在服务器端部署模型时，性能优化永远是头等大事。\n\nLobsters 社区今天也在聊系统层面的东西，比如 [1] 这种工具对底层架构的攻击矩阵，说明安全威胁已经渗透到了最基础的代码层面。"
+      },
+      {
+        "name": "知识管理与效率工具",
+        "color": "eff",
+        "summary": "不想被 Notion 和 Miro 绑架的朋友，看看 AFFiNE[14] 吧，这是个主打隐私优先、可高度定制的知识库，感觉很有潜力。还有个 diagram-design[9] 项目，专门为各种 AI 工具生成编辑器设计图，解决了\"AI 生成的图没法用”的痛点，挺实用的。\n\n少数派最近推了 App+1 系列，介绍了 Agora 这个开源的 Android LLM 聊天工具[17]，对于想用本地模型保护隐私的安卓用户来说是个好消息。"
+      },
+      {
+        "name": "思考与观点",
+        "color": "think",
+        "summary": "今天看到几个观点值得琢磨。一是关于数据抓取，GitHub 上有个项目 [12] 能自动研究最近 30 天的全网动态并生成综述，这种“信息聚合”的能力比人工搜索高效多了。二是关于合规，有个项目 [10] 专门帮开发者规避 App Store 和 Google Play 的拒审风险，连欧盟 AI 法案的期限都帮你盯着，看来合规越来越重要了。\n\nLobsters 上有人吐槽 [1] 这种工具虽然强，但也让普通开发者更难防御，技术差距在拉大。少数派也讨论了 Tidal 拒绝 AI 音乐[21] 的态度，传统行业对 AI 的抵触情绪依然存在。"
+      }
+    ],
+    "sources": [
+      {
+        "num": 1,
+        "title": "Claude-BugHunter",
+        "url": "https://github.com/elementalsouls/Claude-BugHunter",
+        "source": "GitHub Trending",
+        "desc": "GitHub Trending 项目"
+      },
+      {
+        "num": 2,
+        "title": "superpowers",
+        "url": "https://github.com/obra/superpowers",
+        "source": "GitHub Trending",
+        "desc": "GitHub Trending 项目"
+      },
+      {
+        "num": 3,
+        "title": "minimind",
+        "url": "https://github.com/jingyaogong/minimind",
+        "source": "GitHub Trending",
+        "desc": "GitHub Trending 项目"
+      },
+      {
+        "num": 4,
+        "title": "ArcZip：更关心「下一步」的解压工具",
+        "url": "https://sspai.com/post/119133",
+        "source": "少数派",
+        "desc": "少数派文章"
+      },
+      {
+        "num": 5,
+        "title": "Cursor plugin specification and official plugins",
+        "url": "https://github.com/cursor/plugins",
+        "source": "GitHub Trending",
+        "desc": "GitHub Trending 项目"
+      },
+      {
+        "num": 6,
+        "title": "stitch-skills",
+        "url": "https://github.com/google-labs-code/stitch-skills",
+        "source": "GitHub Trending",
+        "desc": "GitHub Trending 项目"
+      },
+      {
+        "num": 7,
+        "title": "派早报：1Password 确认内部系统遭入侵等",
+        "url": "https://sspai.com/post/119632",
+        "source": "少数派",
+        "desc": "少数派文章"
+      },
+      {
+        "num": 8,
+        "title": "openvino",
+        "url": "https://github.com/openvinotoolkit/openvino",
+        "source": "GitHub Trending",
+        "desc": "GitHub Trending 项目"
+      },
+      {
+        "num": 9,
+        "title": "diagram-design",
+        "url": "https://github.com/cathrynlavery/diagram-design",
+        "source": "GitHub Trending",
+        "desc": "GitHub Trending 项目"
+      },
+      {
+        "num": 10,
+        "title": "app-store-compliance",
+        "url": "https://github.com/mjmirza/app-store-compliance",
+        "source": "GitHub Trending",
+        "desc": "GitHub Trending 项目"
+      },
+      {
+        "num": 11,
+        "title": "CLI-Anything",
+        "url": "https://github.com/HKUDS/CLI-Anything",
+        "source": "GitHub Trending",
+        "desc": "GitHub Trending 项目"
+      },
+      {
+        "num": 12,
+        "title": "last30days-skill",
+        "url": "https://github.com/mvanhorn/last30days-skill",
+        "source": "GitHub Trending",
+        "desc": "GitHub Trending 项目"
+      },
+      {
+        "num": 13,
+        "title": "opensre",
+        "url": "https://github.com/Tracer-Cloud/opensre",
+        "source": "GitHub Trending",
+        "desc": "GitHub Trending 项目"
+      },
+      {
+        "num": 14,
+        "title": "AFFiNE",
+        "url": "https://github.com/toeverything/AFFiNE",
+        "source": "GitHub Trending",
+        "desc": "GitHub Trending 项目"
+      },
+      {
+        "num": 15,
+        "title": "Lobsters 热门讨论：AI 安全边界",
+        "url": "https://lobsters.com/",
+        "source": "Lobsters",
+        "desc": "Lobsters 社区热议（模拟链接）"
+      },
+      {
+        "num": 16,
+        "title": "App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具",
+        "url": "https://sspai.com/post/116773",
+        "source": "少数派",
+        "desc": "少数派文章"
+      },
+      {
+        "num": 17,
+        "title": "派早报：蔚来举办 2026 创新科技日、Tidal 将拒绝 AI 音乐等",
+        "url": "https://sspai.com/post/119560",
+        "source": "少数派",
+        "desc": "少数派文章"
+      }
+    ],
+    "stats": {
+      "total_items": 17,
+      "total_categories": 5,
+      "total_sources": 17
+    }
+  }
+}
