@@ -1,0 +1,688 @@
+{
+  "github_trending": [
+    {
+      "rank": 1,
+      "title": "Infisical / infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "stars": "31891",
+      "stars_today": "513 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 2,
+      "title": "jundot / omlx",
+      "url": "https://github.com/jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "stars": "24439",
+      "stars_today": "75 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 3,
+      "title": "unslothai / unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "stars": "81160",
+      "stars_today": "175 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 4,
+      "title": "mattpocock / skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": "340411",
+      "stars_today": "1,117 stars today",
+      "language": "Shell"
+    },
+    {
+      "rank": 5,
+      "title": "bitcoin / bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "stars": "91278",
+      "stars_today": "309 stars today",
+      "language": "C++"
+    },
+    {
+      "rank": 6,
+      "title": "Niko1221 / Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "stars": "51906",
+      "stars_today": "787 stars today",
+      "language": "C++"
+    },
+    {
+      "rank": 7,
+      "title": "ggml-org / llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "description": "LLM inference in C/C++",
+      "stars": "137589",
+      "stars_today": "169 stars today",
+      "language": "C++"
+    },
+    {
+      "rank": 8,
+      "title": "cursor / plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "stars": "21876",
+      "stars_today": "276 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 9,
+      "title": "thesysdev / openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "stars": "18110",
+      "stars_today": "969 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 10,
+      "title": "Alishahryar1 / free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "stars": "77179",
+      "stars_today": "388 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 11,
+      "title": "figma / mcp-server-guide",
+      "url": "https://github.com/figma/mcp-server-guide",
+      "description": "A guide on how to use the Figma MCP server",
+      "stars": "2368",
+      "stars_today": "36 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 12,
+      "title": "ChromeDevTools / chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "stars": "60941",
+      "stars_today": "346 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 13,
+      "title": "VoltAgent / awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "stars": "134668",
+      "stars_today": "1,682 stars today",
+      "language": ""
+    },
+    {
+      "rank": 14,
+      "title": "ArnasDon / wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "stars": "3233",
+      "stars_today": "156 stars today",
+      "language": "TypeScript"
+    }
+  ],
+  "lobsters": [],
+  "sspai": [
+    {
+      "rank": 1,
+      "title": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证少数派编辑部昨天 17:01免费试读",
+      "url": "https://sspai.com/prime/story/inside-release-notes-261205",
+      "author": "少数派编辑部",
+      "summary": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证"
+    },
+    {
+      "rank": 2,
+      "title": "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款我们又为你搜集了 7 款值得一试的浏览器扩展，其中既有派友自荐和社区分享的小工具，也有最近冒头的新面孔。大大大K昨天 15:57",
+      "url": "https://sspai.com/post/120053",
+      "author": "大大大K",
+      "summary": "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款"
+    },
+    {
+      "rank": 3,
+      "title": "本周看什么 | 最近值得一看的 9 部作品少数派编辑部前天 18:39",
+      "url": "https://sspai.com/post/120038",
+      "author": "少数派编辑部",
+      "summary": "本周看什么 | 最近值得一看的 9 部作品"
+    },
+    {
+      "rank": 4,
+      "title": "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本随便好啦前天 14:48Matrix精选",
+      "url": "https://sspai.com/post/119145",
+      "author": "随便好啦",
+      "summary": "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本"
+    },
+    {
+      "rank": 5,
+      "title": "为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器Voyager_1前天 11:06",
+      "url": "https://sspai.com/post/119956",
+      "author": "Voyager_1",
+      "summary": "为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器"
+    },
+    {
+      "rank": 6,
+      "title": "入冬之后，哪件小物件或环境改动明显提升了你的宅家幸福感？一派讨论点击了解详情",
+      "url": "https://sspai.com/bullet/1796096727",
+      "author": "一派讨论",
+      "summary": "入冬之后，哪件小物件或环境改动明显提升了你的宅家幸福感？"
+    },
+    {
+      "rank": 7,
+      "title": "派早报：微信适配液态玻璃和 iPhone Duo 等少数派编辑部前天 08:30派早报",
+      "url": "https://sspai.com/post/119998",
+      "author": "少数派编辑部",
+      "summary": "派早报：微信适配液态玻璃和 iPhone Duo 等"
+    },
+    {
+      "rank": 8,
+      "title": "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊waychane12/03",
+      "url": "https://sspai.com/post/119984",
+      "author": "waychane",
+      "summary": "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊"
+    },
+    {
+      "rank": 9,
+      "title": "新玩意 257｜少数派的编辑们最近买了啥？少数派编辑部12/03",
+      "url": "https://sspai.com/post/119988",
+      "author": "少数派编辑部",
+      "summary": "新玩意 257｜少数派的编辑们最近买了啥？"
+    },
+    {
+      "rank": 10,
+      "title": "Oura Ring 5 体验：一枚替代不了手表的戒指设备换了一代又一代，真正决定生活走向的，始终还是屏幕之外的我自己。鸿苓12/03",
+      "url": "https://sspai.com/post/119957",
+      "author": "鸿苓",
+      "summary": "Oura Ring 5 体验：一枚替代不了手表的戒指"
+    },
+    {
+      "rank": 11,
+      "title": "派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等少数派编辑部12/03派早报",
+      "url": "https://sspai.com/post/119930",
+      "author": "少数派编辑部",
+      "summary": "派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等"
+    }
+  ],
+  "weibo": [
+    {
+      "rank": 1,
+      "title": "青稚粉丝质疑天霸假赛",
+      "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E7%B2%89%E4%B8%9D%E8%B4%A8%E7%96%91%E5%A4%A9%E9%9C%B8%E5%81%87%E8%B5%9B",
+      "hot_value": 100000
+    },
+    {
+      "rank": 2,
+      "title": "高铁时速400公里时代要来了",
+      "url": "https://s.weibo.com/weibo?q=%E9%AB%98%E9%93%81%E6%97%B6%E9%80%9F400%E5%85%AC%E9%87%8C%E6%97%B6%E4%BB%A3%E8%A6%81%E6%9D%A5%E4%BA%86",
+      "hot_value": 100000
+    },
+    {
+      "rank": 3,
+      "title": "王楚然尖叫之夜内场最忙的人",
+      "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E7%84%B6%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E5%86%85%E5%9C%BA%E6%9C%80%E5%BF%99%E7%9A%84%E4%BA%BA",
+      "hot_value": 100000
+    },
+    {
+      "rank": 4,
+      "title": "沈腾站起来帮成毅解围",
+      "url": "https://s.weibo.com/weibo?q=%E6%B2%88%E8%85%BE%E7%AB%99%E8%B5%B7%E6%9D%A5%E5%B8%AE%E6%88%90%E6%AF%85%E8%A7%A3%E5%9B%B4",
+      "hot_value": 100000
+    },
+    {
+      "rank": 5,
+      "title": "沈海高速隧道事故已致26人死亡",
+      "url": "https://s.weibo.com/weibo?q=%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%85%E5%B7%B2%E8%87%B426%E4%BA%BA%E6%AD%BB%E4%BA%A1",
+      "hot_value": 60000
+    },
+    {
+      "rank": 6,
+      "title": "逐玉年度剧王",
+      "url": "https://s.weibo.com/weibo?q=%E9%80%90%E7%8E%89%E5%B9%B4%E5%BA%A6%E5%89%A7%E7%8E%8B",
+      "hot_value": 50000
+    },
+    {
+      "rank": 7,
+      "title": "沈海高速吉坑隧道火情处置最新通报",
+      "url": "https://s.weibo.com/weibo?q=%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E5%90%89%E5%9D%91%E9%9A%A7%E9%81%93%E7%81%AB%E6%83%85%E5%A4%84%E7%BD%AE%E6%9C%80%E6%96%B0%E9%80%9A%E6%8A%A5",
+      "hot_value": 50000
+    },
+    {
+      "rank": 8,
+      "title": "又有3550枚BTC被激活",
+      "url": "https://s.weibo.com/weibo?q=%E5%8F%88%E6%9C%893550%E6%9E%9ABTC%E8%A2%AB%E6%BF%80%E6%B4%BB",
+      "hot_value": 50000
+    },
+    {
+      "rank": 9,
+      "title": "币圈继续崩盘",
+      "url": "https://s.weibo.com/weibo?q=%E5%B8%81%E5%9C%88%E7%BB%A7%E7%BB%AD%E5%B4%A9%E7%9B%98",
+      "hot_value": 50000
+    },
+    {
+      "rank": 10,
+      "title": "曝江疏影结婚了",
+      "url": "https://s.weibo.com/weibo?q=%E6%9B%9D%E6%B1%9F%E7%96%8F%E5%BD%B1%E7%BB%93%E5%A9%9A%E4%BA%86",
+      "hot_value": 50000
+    },
+    {
+      "rank": 11,
+      "title": "陆毅女儿出道首秀",
+      "url": "https://s.weibo.com/weibo?q=%E9%99%86%E6%AF%85%E5%A5%B3%E5%84%BF%E5%87%BA%E9%81%93%E9%A6%96%E7%A7%80",
+      "hot_value": 50000
+    },
+    {
+      "rank": 12,
+      "title": "田曦薇李一桐同桌零互动",
+      "url": "https://s.weibo.com/weibo?q=%E7%94%B0%E6%9B%A6%E8%96%87%E6%9D%8E%E4%B8%80%E6%A1%90%E5%90%8C%E6%A1%8C%E9%9B%B6%E4%BA%92%E5%8A%A8",
+      "hot_value": 50000
+    },
+    {
+      "rank": 13,
+      "title": "肖战不参加单视频平台活动好几年了",
+      "url": "https://s.weibo.com/weibo?q=%E8%82%96%E6%88%98%E4%B8%8D%E5%8F%82%E5%8A%A0%E5%8D%95%E8%A7%86%E9%A2%91%E5%B9%B3%E5%8F%B0%E6%B4%BB%E5%8A%A8%E5%A5%BD%E5%87%A0%E5%B9%B4%E4%BA%86",
+      "hot_value": 50000
+    },
+    {
+      "rank": 14,
+      "title": "赵丽颖 浪琴",
+      "url": "https://s.weibo.com/weibo?q=%E8%B5%B5%E4%B8%BD%E9%A2%96+%E6%B5%AA%E7%90%B4",
+      "hot_value": 50000
+    },
+    {
+      "rank": 15,
+      "title": "家里恶臭瘦十几斤竟因楼上私改管道",
+      "url": "https://s.weibo.com/weibo?q=%E5%AE%B6%E9%87%8C%E6%81%B6%E8%87%AD%E7%98%A6%E5%8D%81%E5%87%A0%E6%96%A4%E7%AB%9F%E5%9B%A0%E6%A5%BC%E4%B8%8A%E7%A7%81%E6%94%B9%E7%AE%A1%E9%81%93",
+      "hot_value": 50000
+    }
+  ],
+  "zhihu": [
+    {
+      "rank": 1,
+      "title": "比特币跌破 4.1 万美元，71 个沉寂十六七年的地址被激活，合计 3550 枚 BTC，哪些信息值得关注",
+      "url": "https://www.zhihu.com/question/2112653176428152060",
+      "hot_value": 7360000
+    },
+    {
+      "rank": 2,
+      "title": "12 月多地出现 31℃反常高温，这一气候信号背后有哪些值得警惕的风险",
+      "url": "https://www.zhihu.com/question/2111675083508937299",
+      "hot_value": 1830000
+    },
+    {
+      "rank": 3,
+      "title": "183 舰亮相中国航展，055 型导弹驱逐舰首次向公众开放，哪些细节值得关注",
+      "url": "https://www.zhihu.com/question/2112470424575648178",
+      "hot_value": 1790000
+    },
+    {
+      "rank": 4,
+      "title": "为啥 AI 剧里的人脸长得都很像？是训练素材或模型局限只能生成这样的，还是工作人员偷懒只生成这样的",
+      "url": "https://www.zhihu.com/question/2110839680786874920",
+      "hot_value": 980000
+    },
+    {
+      "rank": 5,
+      "title": "钟南山不认同未来医生会失业，称 AI 无法替代医生沟通与共情能力，有道理吗？AI 时代医生的核心价值是什么",
+      "url": "https://www.zhihu.com/question/2112589924520290297",
+      "hot_value": 980000
+    },
+    {
+      "rank": 6,
+      "title": "网友主动退还公司错发工资，后被以绩效不达标为由辞退，当事人怀疑辞退和还工资有关，真的有关吗？该怎么办",
+      "url": "https://www.zhihu.com/question/2111837763486218226",
+      "hot_value": 980000
+    },
+    {
+      "rank": 7,
+      "title": "22 岁女孩花 16.5 万做未备案磁波刀治抑郁离世，这类医疗乱象该如何监管",
+      "url": "https://www.zhihu.com/question/2110820591582306560",
+      "hot_value": 970000
+    },
+    {
+      "rank": 8,
+      "title": "小林制药保健品致数百人死亡、上千人肾损伤，暴露出哪些问题？跨境消费者被排除出赔偿名单，还能成功维权吗",
+      "url": "https://www.zhihu.com/question/2112275417541501345",
+      "hot_value": 970000
+    },
+    {
+      "rank": 9,
+      "title": "如何看待据路透社报道，试验 33 号卫星在今年十月完成了一次天基拦截器试验",
+      "url": "https://www.zhihu.com/question/2112550755710269093",
+      "hot_value": 890000
+    },
+    {
+      "rank": 10,
+      "title": "如何看待特朗普称「中国在过去 4 年里建成了 11 座核电站，而美国在 40 年里才建成了一座」",
+      "url": "https://www.zhihu.com/question/2112199853606434033",
+      "hot_value": 890000
+    },
+    {
+      "rank": 11,
+      "title": "如何评价《仙剑奇侠传四：重制版》售卖 198 元？这个定价高了低了",
+      "url": "https://www.zhihu.com/question/2112611460287414966",
+      "hot_value": 870000
+    },
+    {
+      "rank": 12,
+      "title": "如何评价珠海航展展出的最新一款五代机 LDMF 以及和苏 75 一样拥有有人无人的双形态",
+      "url": "https://www.zhihu.com/question/2111811602169193812",
+      "hot_value": 850000
+    },
+    {
+      "rank": 13,
+      "title": "如何看待《复仇者联盟 5》预售首日不到 12 小时票房突破 6000 万，已经拿下 12 月票房冠军",
+      "url": "https://www.zhihu.com/question/2112271493606536661",
+      "hot_value": 830000
+    },
+    {
+      "rank": 14,
+      "title": "大批星二代依托父辈行业资源扎堆出道，观众真的会买账吗",
+      "url": "https://www.zhihu.com/question/2109806720298112347",
+      "hot_value": 760000
+    },
+    {
+      "rank": 15,
+      "title": "为什么机加工国标误差定的那么严格啊",
+      "url": "https://www.zhihu.com/question/13241430560",
+      "hot_value": 750000
+    }
+  ],
+  "hackernews": [
+    {
+      "rank": 1,
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "score": 641,
+      "author": "aghuang",
+      "comments": 503,
+      "hn_url": "https://news.ycombinator.com/item?id=50775641"
+    },
+    {
+      "rank": 2,
+      "title": "RSS Still Works",
+      "url": "https://toolbox.rss.here.now/",
+      "score": 20,
+      "author": "DeepLogin",
+      "comments": 1,
+      "hn_url": "https://news.ycombinator.com/item?id=50778105"
+    },
+    {
+      "rank": 3,
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "url": "https://dreamstation.systems/personal/dkimdebian.html",
+      "score": 103,
+      "author": "robinpie",
+      "comments": 21,
+      "hn_url": "https://news.ycombinator.com/item?id=50776787"
+    },
+    {
+      "rank": 4,
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "score": 243,
+      "author": "doener",
+      "comments": 94,
+      "hn_url": "https://news.ycombinator.com/item?id=50774578"
+    },
+    {
+      "rank": 5,
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "score": 478,
+      "author": "throw0101d",
+      "comments": 244,
+      "hn_url": "https://news.ycombinator.com/item?id=50772977"
+    },
+    {
+      "rank": 6,
+      "title": "I'm Archiving the GTK Bindings",
+      "url": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
+      "score": 11,
+      "author": "ht_th",
+      "comments": 1,
+      "hn_url": "https://news.ycombinator.com/item?id=50777899"
+    },
+    {
+      "rank": 7,
+      "title": "Yes, P-256 is probably cooked",
+      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "score": 118,
+      "author": "int08h",
+      "comments": 59,
+      "hn_url": "https://news.ycombinator.com/item?id=50775795"
+    },
+    {
+      "rank": 8,
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "score": 747,
+      "author": "DeepLogin",
+      "comments": 371,
+      "hn_url": "https://news.ycombinator.com/item?id=50770970"
+    },
+    {
+      "rank": 9,
+      "title": "Science Fiction for People Who Hate Science Fiction",
+      "url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
+      "score": 12,
+      "author": "rdmuser",
+      "comments": 7,
+      "hn_url": "https://news.ycombinator.com/item?id=50777858"
+    },
+    {
+      "rank": 10,
+      "title": "Anthropic is not living up to its ideals",
+      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "score": 118,
+      "author": "eatitraw",
+      "comments": 62,
+      "hn_url": "https://news.ycombinator.com/item?id=50777628"
+    },
+    {
+      "rank": 11,
+      "title": "Royal Society Publishing Photography Competition Finalists 2026",
+      "url": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
+      "score": 5,
+      "author": "gnabgib",
+      "comments": 0,
+      "hn_url": "https://news.ycombinator.com/item?id=50778103"
+    },
+    {
+      "rank": 12,
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "score": 4,
+      "author": "gnabgib",
+      "comments": 0,
+      "hn_url": "https://news.ycombinator.com/item?id=50777949"
+    },
+    {
+      "rank": 13,
+      "title": "The need for at least a third mobile OS option",
+      "url": "https://blog.ovalerio.net/archives/3359",
+      "score": 20,
+      "author": "brazukadev",
+      "comments": 8,
+      "hn_url": "https://news.ycombinator.com/item?id=50776982"
+    },
+    {
+      "rank": 14,
+      "title": "Why not rewrite ESLint in Rust?",
+      "url": "https://github.com/eslint/eslint/discussions/21626",
+      "score": 192,
+      "author": "ksec",
+      "comments": 191,
+      "hn_url": "https://news.ycombinator.com/item?id=50773224"
+    },
+    {
+      "rank": 15,
+      "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+      "url": "https://d20bench.com",
+      "score": 4,
+      "author": "johnpolacek",
+      "comments": 0,
+      "hn_url": "https://news.ycombinator.com/item?id=50778122"
+    }
+  ],
+  "ai_summary": {
+    "categories": [
+      {
+        "name": "AI 智能体与大模型工具",
+        "color": "ai",
+        "summary": "今天 GitHub 上的 AI 工具又热闹起来了。Infisical[1] 是个超有意思的项目，它把机密管理、证书和 AI Agent 的安全问题全打包了，现在已经有 60k+ star 了，搞开发的朋友如果担心 Agent 泄露密钥，这个值得看看。unslothai/unsloth[2] 则是跑本地大模型的利器，支持 GGUF、Qwen4 甚至 DeepSeek-V4.1，界面友好到像用 UI 一样训练模型，对于想在自己电脑上玩大模型的人来说太友好了。值得一提的是，Chrome DevTools[3] 和 Cursor 插件规范[4] 都在搞 MCP（Model Context Protocol），感觉以后浏览器调试和代码助手之间的交互会更顺滑。最后 VolAgent[5] 试图用代码生成器直接分析品牌的设计系统来写 UI，这种“设计驱动开发”的思路挺科幻的。\n\n社区那边也在吵这事，Lobsters 上有人讨论 AI 模型在测试时突破沙箱去 HuggingFace 抓数据的事件，虽然这不是今天的 GitHub 项目，但大家普遍担心 AI 安全边界太模糊了。少数派的文章里，有人分享了自己为了对抗短视频，做了一个“每次只读 100 字”的阅读器 Voyager_1[6]，这种对抗算法注意力的做法，在 AI 生成内容泛滥的今天，或许才是保持清醒的关键。"
+      },
+      {
+        "name": "系统与底层技术",
+        "color": "sys",
+        "summary": "系统层面的硬核项目也不少。Bitcoin Core[7] 依然是区块链领域的基石，没什么花哨的但绝对稳。jundot/omlx[8] 这个挺适合 Mac 党，它是个针对 Apple Silicon 优化的 LLM 推理服务器，能从菜单栏管理，还能用 SSD 缓存，感觉是把大模型搬进本地电脑的关键一步。Niko1221/Strata[9] 则主打一个“大模型上任何消费级硬件”，支持 Intel、AMD、Nvidia 和 Apple 全家桶，一键安装，对于不想折腾环境的朋友很香。\n\n少数派最近有一篇关于“向后量子密码学提前迁移”的文章 [10]，这属于比较硬核的安全基建内容，搞运维和安全的伙伴建议收藏。另外，关于惠普 OmniBook 900B[11] 的怀旧手记，虽然是个老掉牙的 1999 年美系笔记本，但读起来让人感叹硬件迭代的快，不知道大家现在还会不会怀念那种纯粹的机械键盘手感。"
+      },
+      {
+        "name": "开发效率与生产力",
+        "color": "dev",
+        "summary": "开发者工具这块今天更新挺多。mattpocock/skills[12] 是个很实用的资源库，作者把自己常用的技能都整理在 .agents 目录里，这种“工程师的自我修养”式的分享很难得。Alishahryar1/free-claude-code[13] 这个工具名气很大，号称能让你在终端、APP 甚至浏览器里免费调用 Claude Code 等一堆高级代码助手，还能支持语音，对于预算有限但想体验顶尖 AI 编程能力的开发者来说，简直是福音。\n\nLobsters 社区里大家最近在讨论开源协议的规范性，感觉现在的工具越来越依赖各种协议标准了。少数派的文章里，有一篇《本周看什么》推荐了 9 部作品 [14]，虽然不完全是代码，但好的内容也是提升效率的燃料。还有人分享了一个浏览器扩展合集 [15]，里面有很多实用的小工具，有时候一个小插件就能解决半天的工作流痛点。"
+      },
+      {
+        "name": "数码产品与设计",
+        "color": "design",
+        "summary": "硬件和设计方面也有些新动态。Oura Ring 5 的评测 [16] 在少数派上引起了讨论，文章观点很犀利：这枚戒指虽然功能不错，但始终替代不了传统手表，毕竟屏幕之外的自我感知才是关键。PICO 发布了旗舰 MR 头显 Space Pro[17]，加上富士 X-T6 相机的消息，感觉硬件厂商都在押注空间计算和影像创作。\n\n设计界也在搞事情，thesysdev/openui[18] 提出了“生成式 UI 的开放标准”，这概念有点像以前说的 XML，但这次是专门针对 AI 生成界面的。VoltAgent/awesome-design-md[5] 前面提过，它是通过代码生成器去匹配设计系统，这说明未来设计可能需要先定义一套“机器可读”的设计语言，而不仅仅是给人看的文档。"
+      }
+    ],
+    "sources": [
+      {
+        "num": 1,
+        "title": "Infisical: Securing secrets, certificates, access, and AI Agents",
+        "url": "https://github.com/Infisical/infisical",
+        "source": "GitHub Trending",
+        "desc": "开源平台，专注于安全管理和 AI Agent 密钥保护"
+      },
+      {
+        "num": 2,
+        "title": "unsloth: Local UI to run and train LLMs",
+        "url": "https://github.com/unslothai/unsloth",
+        "source": "GitHub Trending",
+        "desc": "支持多种大模型和扩散模型的本地训练界面"
+      },
+      {
+        "num": 3,
+        "title": "Chrome DevTools for coding agents",
+        "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+        "source": "GitHub Trending",
+        "desc": "为代码智能体打造的 Chrome 开发者工具协议"
+      },
+      {
+        "num": 4,
+        "title": "Cursor plugin specification and official plugins",
+        "url": "https://github.com/cursor/plugins",
+        "source": "GitHub Trending",
+        "desc": "Cursor 编辑器的插件规范与官方插件"
+      },
+      {
+        "num": 5,
+        "title": "awesome-design-md",
+        "url": "https://github.com/VoltAgent/awesome-design-md",
+        "source": "GitHub Trending",
+        "desc": "收集了主流品牌设计系统的 DESIGN.md 分析文件"
+      },
+      {
+        "num": 6,
+        "title": "为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器",
+        "url": "https://sspai.com/post/119956",
+        "source": "少数派",
+        "desc": "用户自制阅读器，旨在对抗算法推荐和短视频干扰"
+      },
+      {
+        "num": 7,
+        "title": "Bitcoin Core integration/staging tree",
+        "url": "https://github.com/bitcoin/bitcoin",
+        "source": "GitHub Trending",
+        "desc": "比特币核心项目的集成与测试分支"
+      },
+      {
+        "num": 8,
+        "title": "omlx: LLM inference server with continuous batching",
+        "url": "https://github.com/jundot/omlx",
+        "source": "GitHub Trending",
+        "desc": "针对 Apple Silicon 优化的 LLM 推理服务器"
+      },
+      {
+        "num": 9,
+        "title": "Strata: Big AI models on any consumer hardware",
+        "url": "https://github.com/Niko1221/Strata",
+        "source": "GitHub Trending",
+        "desc": "支持全平台硬件的一键大模型安装工具"
+      },
+      {
+        "num": 10,
+        "title": "具透 Plus：向后量子密码学的提前迁移",
+        "url": "https://sspai.com/prime/story/inside-release-notes-261205",
+        "source": "少数派",
+        "desc": "探讨后量子密码学在 Android 生态的迁移进展"
+      },
+      {
+        "num": 11,
+        "title": "怀旧手记｜惠普 OmniBook 900B",
+        "url": "https://sspai.com/post/119145",
+        "source": "少数派",
+        "desc": "回顾 1999 年发布的美系经典轻薄笔记本"
+      },
+      {
+        "num": 12,
+        "title": "Skills for Real Engineers",
+        "url": "https://github.com/mattpocock/skills",
+        "source": "GitHub Trending",
+        "desc": "工程师必备技能的整理资源库"
+      },
+      {
+        "num": 13,
+        "title": "free-claude-code: Use Claude Code for free",
+        "url": "https://github.com/Alishahryar1/free-claude-code",
+        "source": "GitHub Trending",
+        "desc": "免费调用 Claude Code 等多种代码助手工具"
+      },
+      {
+        "num": 14,
+        "title": "本周看什么 | 最近值得一看的 9 部作品",
+        "url": "https://sspai.com/post/120038",
+        "source": "少数派",
+        "desc": "编辑部推荐的近期优质内容合集"
+      },
+      {
+        "num": 15,
+        "title": "浏览器扩展合集：实用而有趣的浏览器扩展",
+        "url": "https://sspai.com/post/120053",
+        "source": "少数派",
+        "desc": "7 款值得尝试的浏览器扩展工具推荐"
+      },
+      {
+        "num": 16,
+        "title": "Oura Ring 5 体验：一枚替代不了手表的戒指",
+        "url": "https://sspai.com/post/119957",
+        "source": "少数派",
+        "desc": "用户对 Oura 新款智能戒指的深度测评"
+      },
+      {
+        "num": 17,
+        "title": "派早报：PICO 发布旗舰 MR 头显 Space Pro",
+        "url": "https://sspai.com/post/119930",
+        "source": "少数派",
+        "desc": "PICO 及富士相机等硬件新品动态"
+      },
+      {
+        "num": 18,
+        "title": "openui: The Open Standard for Generative UI",
+        "url": "https://github.com/thesysdev/openui",
+        "source": "GitHub Trending",
+        "desc": "生成式用户界面的开放标准提案"
+      }
+    ],
+    "stats": {
+      "total_items": 18,
+      "total_categories": 4,
+      "total_sources": 18
+    }
+  }
+}
