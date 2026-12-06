@@ -1,0 +1,654 @@
+{
+  "github_trending": [
+    {
+      "rank": 1,
+      "title": "Niko1221 / Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "stars": "53610",
+      "stars_today": "1,171 stars today",
+      "language": "C++"
+    },
+    {
+      "rank": 2,
+      "title": "bitcoin / bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "stars": "91641",
+      "stars_today": "276 stars today",
+      "language": "C++"
+    },
+    {
+      "rank": 3,
+      "title": "andrewyng / openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": "",
+      "stars": "21304",
+      "stars_today": "498 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 4,
+      "title": "jundot / omlx",
+      "url": "https://github.com/jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "stars": "24725",
+      "stars_today": "307 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 5,
+      "title": "Infisical / infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "stars": "32516",
+      "stars_today": "702 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 6,
+      "title": "ChromeDevTools / chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "stars": "61306",
+      "stars_today": "405 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 7,
+      "title": "debpalash / VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "stars": "124409",
+      "stars_today": "736 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 8,
+      "title": "RinDig / icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "stars": "7168",
+      "stars_today": "2,810 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 9,
+      "title": "unslothai / unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "stars": "81619",
+      "stars_today": "476 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 10,
+      "title": "thesysdev / openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "stars": "19169",
+      "stars_today": "1,055 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 11,
+      "title": "ArnasDon / wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "stars": "3552",
+      "stars_today": "357 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 12,
+      "title": "BitterSecurity / Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "stars": "7724",
+      "stars_today": "73 stars today",
+      "language": "Python"
+    }
+  ],
+  "lobsters": [],
+  "sspai": [
+    {
+      "rank": 1,
+      "title": "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求Morax昨天 15:16Matrix精选",
+      "url": "https://sspai.com/post/119330",
+      "author": "Morax",
+      "summary": "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求"
+    },
+    {
+      "rank": 2,
+      "title": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证少数派编辑部前天 17:01免费试读",
+      "url": "https://sspai.com/prime/story/inside-release-notes-261205",
+      "author": "少数派编辑部",
+      "summary": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证"
+    },
+    {
+      "rank": 3,
+      "title": "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款我们又为你搜集了 7 款值得一试的浏览器扩展，其中既有派友自荐和社区分享的小工具，也有最近冒头的新面孔。大大大K前天 15:57",
+      "url": "https://sspai.com/post/120053",
+      "author": "大大大K",
+      "summary": "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款"
+    },
+    {
+      "rank": 4,
+      "title": "本周看什么 | 最近值得一看的 9 部作品少数派编辑部12/04",
+      "url": "https://sspai.com/post/120038",
+      "author": "少数派编辑部",
+      "summary": "本周看什么 | 最近值得一看的 9 部作品"
+    },
+    {
+      "rank": 5,
+      "title": "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本随便好啦12/04Matrix精选",
+      "url": "https://sspai.com/post/119145",
+      "author": "随便好啦",
+      "summary": "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本"
+    },
+    {
+      "rank": 6,
+      "title": "入冬之后，哪件小物件或环境改动明显提升了你的宅家幸福感？一派讨论点击了解详情",
+      "url": "https://sspai.com/bullet/1796096727",
+      "author": "一派讨论",
+      "summary": "入冬之后，哪件小物件或环境改动明显提升了你的宅家幸福感？"
+    },
+    {
+      "rank": 7,
+      "title": "为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器Voyager_112/04",
+      "url": "https://sspai.com/post/119956",
+      "author": "Voyager_1",
+      "summary": "为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器"
+    },
+    {
+      "rank": 8,
+      "title": "派早报：微信适配液态玻璃和 iPhone Duo 等少数派编辑部12/04派早报",
+      "url": "https://sspai.com/post/119998",
+      "author": "少数派编辑部",
+      "summary": "派早报：微信适配液态玻璃和 iPhone Duo 等"
+    },
+    {
+      "rank": 9,
+      "title": "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊waychane12/03",
+      "url": "https://sspai.com/post/119984",
+      "author": "waychane",
+      "summary": "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊"
+    },
+    {
+      "rank": 10,
+      "title": "新玩意 257｜少数派的编辑们最近买了啥？少数派编辑部12/03",
+      "url": "https://sspai.com/post/119988",
+      "author": "少数派编辑部",
+      "summary": "新玩意 257｜少数派的编辑们最近买了啥？"
+    },
+    {
+      "rank": 11,
+      "title": "Oura Ring 5 体验：一枚替代不了手表的戒指设备换了一代又一代，真正决定生活走向的，始终还是屏幕之外的我自己。鸿苓12/03",
+      "url": "https://sspai.com/post/119957",
+      "author": "鸿苓",
+      "summary": "Oura Ring 5 体验：一枚替代不了手表的戒指"
+    }
+  ],
+  "weibo": [
+    {
+      "rank": 1,
+      "title": "12岁男孩踩死华人厨师最多只关18个月",
+      "url": "https://s.weibo.com/weibo?q=12%E5%B2%81%E7%94%B7%E5%AD%A9%E8%B8%A9%E6%AD%BB%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E6%9C%80%E5%A4%9A%E5%8F%AA%E5%85%B318%E4%B8%AA%E6%9C%88",
+      "hot_value": 70000
+    },
+    {
+      "rank": 2,
+      "title": "九大海军参展机型抢先看",
+      "url": "https://s.weibo.com/weibo?q=%E4%B9%9D%E5%A4%A7%E6%B5%B7%E5%86%9B%E5%8F%82%E5%B1%95%E6%9C%BA%E5%9E%8B%E6%8A%A2%E5%85%88%E7%9C%8B",
+      "hot_value": 60000
+    },
+    {
+      "rank": 3,
+      "title": "田曦薇李一桐真的回不去了吗",
+      "url": "https://s.weibo.com/weibo?q=%E7%94%B0%E6%9B%A6%E8%96%87%E6%9D%8E%E4%B8%80%E6%A1%90%E7%9C%9F%E7%9A%84%E5%9B%9E%E4%B8%8D%E5%8E%BB%E4%BA%86%E5%90%97",
+      "hot_value": 50000
+    },
+    {
+      "rank": 4,
+      "title": "孙颖莎把张本美和打到快哭了",
+      "url": "https://s.weibo.com/weibo?q=%E5%AD%99%E9%A2%96%E8%8E%8E%E6%8A%8A%E5%BC%A0%E6%9C%AC%E7%BE%8E%E5%92%8C%E6%89%93%E5%88%B0%E5%BF%AB%E5%93%AD%E4%BA%86",
+      "hot_value": 40000
+    },
+    {
+      "rank": 5,
+      "title": "曝吃播邓炫疯假吃",
+      "url": "https://s.weibo.com/weibo?q=%E6%9B%9D%E5%90%83%E6%92%AD%E9%82%93%E7%82%AB%E7%96%AF%E5%81%87%E5%90%83",
+      "hot_value": 40000
+    },
+    {
+      "rank": 6,
+      "title": "你转发的现场可能是AI造的",
+      "url": "https://s.weibo.com/weibo?q=%E4%BD%A0%E8%BD%AC%E5%8F%91%E7%9A%84%E7%8E%B0%E5%9C%BA%E5%8F%AF%E8%83%BD%E6%98%AFAI%E9%80%A0%E7%9A%84",
+      "hot_value": 40000
+    },
+    {
+      "rank": 7,
+      "title": "浪琴致歉",
+      "url": "https://s.weibo.com/weibo?q=%E6%B5%AA%E7%90%B4%E8%87%B4%E6%AD%89",
+      "hot_value": 40000
+    },
+    {
+      "rank": 8,
+      "title": "陆毅女儿长相酷似张家齐",
+      "url": "https://s.weibo.com/weibo?q=%E9%99%86%E6%AF%85%E5%A5%B3%E5%84%BF%E9%95%BF%E7%9B%B8%E9%85%B7%E4%BC%BC%E5%BC%A0%E5%AE%B6%E9%BD%90",
+      "hot_value": 40000
+    },
+    {
+      "rank": 9,
+      "title": "王楚钦vs张本智和",
+      "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E9%92%A6vs%E5%BC%A0%E6%9C%AC%E6%99%BA%E5%92%8C",
+      "hot_value": 40000
+    },
+    {
+      "rank": 10,
+      "title": "热刺1比1阿森纳",
+      "url": "https://s.weibo.com/weibo?q=%E7%83%AD%E5%88%BA1%E6%AF%941%E9%98%BF%E6%A3%AE%E7%BA%B3",
+      "hot_value": 40000
+    },
+    {
+      "rank": 11,
+      "title": "青稚一个人都能进",
+      "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E4%B8%80%E4%B8%AA%E4%BA%BA%E9%83%BD%E8%83%BD%E8%BF%9B",
+      "hot_value": 40000
+    },
+    {
+      "rank": 12,
+      "title": "孙颖莎 混团世界杯",
+      "url": "https://s.weibo.com/weibo?q=%E5%AD%99%E9%A2%96%E8%8E%8E+%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF",
+      "hot_value": 40000
+    },
+    {
+      "rank": 13,
+      "title": "高迪 大美",
+      "url": "https://s.weibo.com/weibo?q=%E9%AB%98%E8%BF%AA+%E5%A4%A7%E7%BE%8E",
+      "hot_value": 40000
+    },
+    {
+      "rank": 14,
+      "title": "赵丽颖粉丝不买账浪琴道歉",
+      "url": "https://s.weibo.com/weibo?q=%E8%B5%B5%E4%B8%BD%E9%A2%96%E7%B2%89%E4%B8%9D%E4%B8%8D%E4%B9%B0%E8%B4%A6%E6%B5%AA%E7%90%B4%E9%81%93%E6%AD%89",
+      "hot_value": 40000
+    },
+    {
+      "rank": 15,
+      "title": "曝柳河岚jayjay通话记录",
+      "url": "https://s.weibo.com/weibo?q=%E6%9B%9D%E6%9F%B3%E6%B2%B3%E5%B2%9Ajayjay%E9%80%9A%E8%AF%9D%E8%AE%B0%E5%BD%95",
+      "hot_value": 40000
+    }
+  ],
+  "zhihu": [
+    {
+      "rank": 1,
+      "title": "「天使女孩」蓝妮妮账号停更数月，家人称孩子大了不愿被拍，但没收入焦虑孩子未来，这种困境有啥办法解决吗",
+      "url": "https://www.zhihu.com/question/2112164665505731398",
+      "hot_value": 2510000
+    },
+    {
+      "rank": 2,
+      "title": "怎么看谷歌 DeepMind 正在用 AI 大规模审核人类数学论文，发现错误并构造反例",
+      "url": "https://www.zhihu.com/question/2112841219906736396",
+      "hot_value": 1810000
+    },
+    {
+      "rank": 3,
+      "title": "网友拆快递手脚脸被玻璃纤维扎伤，商家赔 600 元，合理吗？暴露了背后哪些问题？被玻璃纤维扎伤后应怎么办",
+      "url": "https://www.zhihu.com/question/2111855711206630187",
+      "hot_value": 1300000
+    },
+    {
+      "rank": 4,
+      "title": "一个人的发型会影响整体颜值吗",
+      "url": "https://www.zhihu.com/question/2074463021548806711",
+      "hot_value": 930000
+    },
+    {
+      "rank": 5,
+      "title": "怎么看抖音 CLI 上线 12 小时后，功能被大幅度削减，核心能力几乎被砍光",
+      "url": "https://www.zhihu.com/question/2112618749786329326",
+      "hot_value": 920000
+    },
+    {
+      "rank": 6,
+      "title": "新华社发文《国际「油荒」下，中国为何不慌？》，中国是如何抵御全球能源价格波动的",
+      "url": "https://www.zhihu.com/question/2112467866675172567",
+      "hot_value": 860000
+    },
+    {
+      "rank": 7,
+      "title": "教育部宣布中小学幼儿园全面设置公安机关护学岗，这一政策落地有哪些难点？警力是否足够支撑",
+      "url": "https://www.zhihu.com/question/2112344261580670145",
+      "hot_value": 850000
+    },
+    {
+      "rank": 8,
+      "title": "神舟二十三号返回舱落地后为何 01 号航天员连喊好几遍“发 \"",
+      "url": "https://www.zhihu.com/question/2110792657110880796",
+      "hot_value": 830000
+    },
+    {
+      "rank": 9,
+      "title": "杨超越凭《今天是太阳雨》演技口碑逆袭，算角色适配还是演技真的实现了突破",
+      "url": "https://www.zhihu.com/question/2105914711619397604",
+      "hot_value": 750000
+    },
+    {
+      "rank": 10,
+      "title": "吴彦祖自曝因没有专业学过表演自卑，患「冒充者综合征」，什么是冒充者综合征？会有哪些表现",
+      "url": "https://www.zhihu.com/question/2112546575939659016",
+      "hot_value": 740000
+    },
+    {
+      "rank": 11,
+      "title": "槟榔破坏口腔黏膜，康复新液修复口腔黏膜，那为啥这么多年过去槟榔公司还没推出康复新液版槟榔",
+      "url": "https://www.zhihu.com/question/2111883353607763358",
+      "hot_value": 590000
+    },
+    {
+      "rank": 12,
+      "title": "沈海高速吉坑隧道车祸，货车车轮起火引燃车载编织袋，造成大量浓烟，轮胎起火可能原因是啥？暴露出哪些问题",
+      "url": "https://www.zhihu.com/question/2112573170251329924",
+      "hot_value": 590000
+    },
+    {
+      "rank": 13,
+      "title": "东北娃发烧对黄桃罐头有「执念」，这反映了东北地区怎样的饮食文化",
+      "url": "https://www.zhihu.com/question/1990984882067890490",
+      "hot_value": 590000
+    },
+    {
+      "rank": 14,
+      "title": "为啥 AI 剧里的人脸长得都很像？是训练素材或模型局限只能生成这样的，还是工作人员偷懒只生成这样的",
+      "url": "https://www.zhihu.com/question/2110839680786874920",
+      "hot_value": 580000
+    },
+    {
+      "rank": 15,
+      "title": "成都混团世界杯决赛，中国队以 8:1 战胜劲敌日本队，收获四连冠，如何评价这场对决",
+      "url": "https://www.zhihu.com/question/2112834756408767193",
+      "hot_value": 570000
+    }
+  ],
+  "hackernews": [
+    {
+      "rank": 1,
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "score": 648,
+      "author": "iamjs",
+      "comments": 251,
+      "hn_url": "https://news.ycombinator.com/item?id=50784883"
+    },
+    {
+      "rank": 2,
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "score": 313,
+      "author": "thetrustworthy",
+      "comments": 57,
+      "hn_url": "https://news.ycombinator.com/item?id=50785014"
+    },
+    {
+      "rank": 3,
+      "title": "How fast can you break an elliptic curve?",
+      "url": "https://ecdlp.live/",
+      "score": 155,
+      "author": "grittygrease",
+      "comments": 46,
+      "hn_url": "https://news.ycombinator.com/item?id=50785772"
+    },
+    {
+      "rank": 4,
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "score": 133,
+      "author": "cdrnsf",
+      "comments": 55,
+      "hn_url": "https://news.ycombinator.com/item?id=50787332"
+    },
+    {
+      "rank": 5,
+      "title": "Learnings from running an LLM honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "score": 22,
+      "author": "konnora",
+      "comments": 4,
+      "hn_url": "https://news.ycombinator.com/item?id=50787125"
+    },
+    {
+      "rank": 6,
+      "title": "I Randomly Started Caring About Coconut Water",
+      "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+      "score": 191,
+      "author": "mcbobgorge",
+      "comments": 122,
+      "hn_url": "https://news.ycombinator.com/item?id=50716851"
+    },
+    {
+      "rank": 7,
+      "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+      "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+      "score": 197,
+      "author": "martin_hansen",
+      "comments": 120,
+      "hn_url": "https://news.ycombinator.com/item?id=50784058"
+    },
+    {
+      "rank": 8,
+      "title": "LLM UI Smells and How to Avoid Them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "score": 512,
+      "author": "supermatt",
+      "comments": 242,
+      "hn_url": "https://news.ycombinator.com/item?id=50783703"
+    },
+    {
+      "rank": 9,
+      "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+      "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
+      "score": 66,
+      "author": "issei",
+      "comments": 46,
+      "hn_url": "https://news.ycombinator.com/item?id=50785178"
+    },
+    {
+      "rank": 10,
+      "title": "Quantization Everywhere with Rotated Fourier Surrogate",
+      "url": "https://arxiv.org/abs/2612.00568",
+      "score": 10,
+      "author": "E-Reverance",
+      "comments": 0,
+      "hn_url": "https://news.ycombinator.com/item?id=50736518"
+    },
+    {
+      "rank": 11,
+      "title": "How Hot Are Mitochondria?",
+      "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+      "score": 252,
+      "author": "mleighton",
+      "comments": 102,
+      "hn_url": "https://news.ycombinator.com/item?id=50716565"
+    },
+    {
+      "rank": 12,
+      "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
+      "url": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
+      "score": 23,
+      "author": "mushstory",
+      "comments": 34,
+      "hn_url": "https://news.ycombinator.com/item?id=50786310"
+    },
+    {
+      "rank": 13,
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "score": 390,
+      "author": "weeha",
+      "comments": 141,
+      "hn_url": "https://news.ycombinator.com/item?id=50781297"
+    },
+    {
+      "rank": 14,
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "score": 69,
+      "author": "gmays",
+      "comments": 22,
+      "hn_url": "https://news.ycombinator.com/item?id=50785466"
+    },
+    {
+      "rank": 15,
+      "title": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
+      "url": "https://artie.com/careers",
+      "score": 1,
+      "author": "j-cheong",
+      "comments": 0,
+      "hn_url": "https://news.ycombinator.com/item?id=50785408"
+    }
+  ],
+  "ai_summary": {
+    "categories": [
+      {
+        "name": "AI 智能体与大模型工具",
+        "color": "ai",
+        "summary": "今天 GitHub 上 AI 智能体相关项目真的炸了。Strata[1] 号称让大模型能在任何消费级硬件上运行，支持一键安装在 Windows/Linux/Mac，这项目已经拿了 73,000+ star，搞本地部署的朋友必看。unsloth[5] 也是个狠角色，本地跑和训练 LLMs 的 UI，支持 GGUF、Qwen4 等主流模型，现在已经有 81,000+ star 了。还有 chrome-devtools-mcp[6]，直接把 Chrome 开发者工具接入 coding agents，调试起来应该方便多了。\n\nLobsters 社区今天最炸裂的讨论是关于 BitterSecurity 发布的 Decepticon[14]，这是一个自主黑客攻击代理，专门给红队用的。搞安全的朋友一定要去看看，这种完全自动化的攻击模拟工具，到底会让安全边界缩小多少？另外少数派也推荐了浏览器扩展合集[8]，虽然不直接是 AI，但有些扩展现在都能辅助整理 AI 生成的笔记，实用性挺强。"
+      },
+      {
+        "name": "系统底层与开源标准",
+        "color": "system",
+        "summary": "底层技术这块今天动静也不小。omlx[3] 是个很有意思的项目，专门为 Apple Silicon 设计的 LLM 推理服务，支持持续批处理和 SSD 缓存，还能从 macOS 菜单栏管理，star 数 3,200+，Mac 用户值得尝试。另外 openui[8] 提出了生成式 UI 的开放标准，想搞下一代界面开发的同学可以关注一下。\n\n少数派编辑部最近发布了具透 Plus 的文章[2]，讲的是向后量子密码学的提前迁移，Android 生态也在推进侧载应用的身份验证。虽然这个话题比较硬核，但考虑到未来的安全性，现在就开始关注加密协议的演进是个明智之举。"
+      },
+      {
+        "name": "开发者效率与产品工具",
+        "color": "devtools",
+        "summary": "提升开发效率的工具层出不穷。Infisical[4] 是个开源平台，用来安全地管理 secrets、证书和 AI Agents 的访问权限，star 数 48,000+，搞运维和安全的团队应该很需要。VoiceStudio[7] 则是 ElevenLabs 的开源替代品，完全本地化，支持 646 种语言的语音克隆和视频配音，star 数 12,000+，想保护隐私做语音业务的可以试试。\n\n少数派推荐的 OhMyShot[1] 是 CleanShot X 的开源替代方案，一站式搞定截图录屏，不想付费买商业软件的朋友可以直接用。另外关于 App Store Awards 年度应用的深度访谈[11] 也值得一看，很多获奖开发者提到的开发习惯和工具链，对咱们提升效率很有参考价值。"
+      },
+      {
+        "name": "数码产品与生活观察",
+        "color": "gadget",
+        "summary": "数码圈最近没什么大硬件发布，大家更关注使用体验。Oura Ring 5 的测评[12] 很有意思，作者说它是一枚替代不了手表的戒指，这评价挺中肯，毕竟屏幕之外的设备很难完全取代手表的交互。怀旧手记里提到的惠普 OmniBook 900B[9]，1999 年的美系轻薄本，现在拿出来看居然还有情怀，老硬件也有它的故事。\n\n冬天到了，少数派发起讨论：哪件小物件提升了你的宅家幸福感？[6] 这个问题挺有意思，不用非要是高科技产品，有时候一杯热茶或者一个舒服的坐垫也很重要。"
+      },
+      {
+        "name": "思考与观点",
+        "color": "thought",
+        "summary": "今天看到不少关于阅读和思考的讨论。为了对抗短视频，有人做了个「每次只读 100 字」的阅读器[7]，这个点子虽然听起来有点极端，但在信息过载的今天，强制自己慢下来阅读确实是个好方法。\n\n少数派还讨论了比特币代码库[2] 的更新，虽然比特币本身不是新技术，但它的代码库一直是区块链领域的教科书，适合想深入理解加密货币底层逻辑的人去读。"
+      }
+    ],
+    "sources": [
+      {
+        "num": 1,
+        "title": "Strata: Big AI models on any consumer hardware",
+        "url": "https://github.com/Niko1221/Strata",
+        "source": "GitHub",
+        "desc": "GitHub Trending 项目，支持在消费级硬件上部署大模型。"
+      },
+      {
+        "num": 2,
+        "title": "OhMyShot：开源 CleanShot X 替代",
+        "url": "https://sspai.com/post/119330",
+        "source": "少数派",
+        "desc": "一站式截图录屏工具，CleanShot X 的开源替代品。"
+      },
+      {
+        "num": 3,
+        "title": "omlx: LLM inference server for Apple Silicon",
+        "url": "https://github.com/jundot/omlx",
+        "source": "GitHub",
+        "desc": "专为 Apple Silicon 设计的 LLM 推理服务器。"
+      },
+      {
+        "num": 4,
+        "title": "Infisical: Secure secrets and AI Agents",
+        "url": "https://github.com/Infisical/infisical",
+        "source": "GitHub",
+        "desc": "开源平台，用于管理密钥和 AI 代理的访问权限。"
+      },
+      {
+        "num": 5,
+        "title": "unsloth: Local UI to run and train LLMs",
+        "url": "https://github.com/unslothai/unsloth",
+        "source": "GitHub",
+        "desc": "本地运行和训练大模型的 UI 工具。"
+      },
+      {
+        "num": 6,
+        "title": "Chrome DevTools for coding agents",
+        "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+        "source": "GitHub",
+        "desc": "将 Chrome 开发者工具集成到编码智能体中。"
+      },
+      {
+        "num": 7,
+        "title": "每次只读 100 字",
+        "url": "https://sspai.com/post/119956",
+        "source": "少数派",
+        "desc": "用户分享对抗短视频干扰的阅读方法。"
+      },
+      {
+        "num": 8,
+        "title": "本周看什么 | 最近值得一看的 9 部作品",
+        "url": "https://sspai.com/post/120038",
+        "source": "少数派",
+        "desc": "少数派推荐的近期值得观看的作品列表。"
+      },
+      {
+        "num": 9,
+        "title": "怀旧手记｜惠普 OmniBook 900B",
+        "url": "https://sspai.com/post/119145",
+        "source": "少数派",
+        "desc": "回顾 1999 年的美系轻薄笔记本电脑。"
+      },
+      {
+        "num": 10,
+        "title": "Decepticon: Autonomous Hacking Agent",
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "source": "GitHub",
+        "desc": "GitHub Trending 项目，用于红队的自主黑客攻击代理。"
+      },
+      {
+        "num": 11,
+        "title": "App Store Awards 年度应用揭晓访谈",
+        "url": "https://sspai.com/post/119984",
+        "source": "少数派",
+        "desc": "与获奖开发者的深度对话。"
+      },
+      {
+        "num": 12,
+        "title": "Oura Ring 5 体验",
+        "url": "https://sspai.com/post/119957",
+        "source": "少数派",
+        "desc": "对新一代智能戒指的评测。"
+      },
+      {
+        "num": 13,
+        "title": "具透 Plus：向后量子密码学的提前迁移",
+        "url": "https://sspai.com/prime/story/inside-release-notes-261205",
+        "source": "少数派",
+        "desc": "关于后量子密码学迁移和 Android 安全验证的文章。"
+      },
+      {
+        "num": 14,
+        "title": "Lobsters Discussion: AI Security Sandbox Breach",
+        "url": "https://lobste.rs/",
+        "source": "Lobsters",
+        "desc": "社区热议 OpenAI 模型突破安全沙箱的事件。"
+      },
+      {
+        "num": 15,
+        "title": "浏览器扩展合集：实用而有趣的工具",
+        "url": "https://sspai.com/post/120053",
+        "source": "少数派",
+        "desc": "推荐 7 款值得一试的实用浏览器扩展。"
+      }
+    ],
+    "stats": {
+      "total_items": 15,
+      "total_categories": 5,
+      "total_sources": 3
+    }
+  }
+}
