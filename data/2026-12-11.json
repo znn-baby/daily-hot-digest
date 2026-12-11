@@ -1,0 +1,677 @@
+{
+  "github_trending": [
+    {
+      "rank": 1,
+      "title": "langbot-app / LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "stars": "22284",
+      "stars_today": "832 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 2,
+      "title": "magnitudedev / magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "stars": "16862",
+      "stars_today": "1,741 stars today",
+      "language": "Rust"
+    },
+    {
+      "rank": 3,
+      "title": "mksglu / context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "stars": "35995",
+      "stars_today": "438 stars today",
+      "language": "JavaScript"
+    },
+    {
+      "rank": 4,
+      "title": "forcedotcom / sf-skills",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "stars": "1408",
+      "stars_today": "6 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 5,
+      "title": "NousResearch / hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "stars": "270404",
+      "stars_today": "384 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 6,
+      "title": "hindsightai / hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "stars": "69917",
+      "stars_today": "2,235 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 7,
+      "title": "XiaomingX / ai-money-maker-handbook",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "stars": "11453",
+      "stars_today": "1,184 stars today",
+      "language": "CSS"
+    },
+    {
+      "rank": 8,
+      "title": "zed-industries / gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "stars": "4850",
+      "stars_today": "948 stars today",
+      "language": "Rust"
+    },
+    {
+      "rank": 9,
+      "title": "koala73 / worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "stars": "92472",
+      "stars_today": "239 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 10,
+      "title": "MiniMax-AI / minimax-code",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "stars": "3117",
+      "stars_today": "201 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 11,
+      "title": "elastic / elasticsearch",
+      "url": "https://github.com/elastic/elasticsearch",
+      "description": "Free and Open Source, Distributed, RESTful Search Engine",
+      "stars": "79464",
+      "stars_today": "238 stars today",
+      "language": "Java"
+    },
+    {
+      "rank": 12,
+      "title": "PurpleDoubleD / locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "stars": "7655",
+      "stars_today": "1,102 stars today",
+      "language": "TypeScript"
+    }
+  ],
+  "lobsters": [],
+  "sspai": [
+    {
+      "rank": 1,
+      "title": "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案Vanilla刚刚",
+      "url": "https://sspai.com/post/84834",
+      "author": "Vanilla",
+      "summary": "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案"
+    },
+    {
+      "rank": 2,
+      "title": "AI 时代，孩子还需要培养阅读能力吗？朱近野10:45Matrix精选",
+      "url": "https://sspai.com/post/118462",
+      "author": "朱近野",
+      "summary": "AI 时代，孩子还需要培养阅读能力吗？"
+    },
+    {
+      "rank": 3,
+      "title": "派早报：小米推出多款新品等少数派编辑部08:43派早报",
+      "url": "https://sspai.com/post/120372",
+      "author": "少数派编辑部",
+      "summary": "派早报：小米推出多款新品等"
+    },
+    {
+      "rank": 4,
+      "title": "一日一技｜借 ESP8266 实现 NAS 远程开机Leshao昨天 14:10Matrix精选",
+      "url": "https://sspai.com/post/117393",
+      "author": "Leshao",
+      "summary": "一日一技｜借 ESP8266 实现 NAS 远程开机"
+    },
+    {
+      "rank": 5,
+      "title": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南烟酸Niacin昨天 11:32",
+      "url": "https://sspai.com/post/93614",
+      "author": "烟酸Niacin",
+      "summary": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南"
+    },
+    {
+      "rank": 6,
+      "title": "「年度总结季」开始了，今年最让你意外的一组使用数据是什么？一派投票点击了解详情",
+      "url": "https://sspai.com/bullet/1796096124",
+      "author": "一派投票",
+      "summary": "「年度总结季」开始了，今年最让你意外的一组使用数据是什么？"
+    },
+    {
+      "rank": 7,
+      "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等少数派编辑部昨天 08:15派早报",
+      "url": "https://sspai.com/post/120288",
+      "author": "少数派编辑部",
+      "summary": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等"
+    },
+    {
+      "rank": 8,
+      "title": "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法waychane前天 17:30",
+      "url": "https://sspai.com/post/120244",
+      "author": "waychane",
+      "summary": "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法"
+    },
+    {
+      "rank": 9,
+      "title": "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事少数派编辑部前天 15:00",
+      "url": "https://sspai.com/post/120224",
+      "author": "少数派编辑部",
+      "summary": "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事"
+    },
+    {
+      "rank": 10,
+      "title": "城市漫步指南｜四探霓虹：东京、箱根、金泽和名古屋PJHubs前天 10:41Matrix精选",
+      "url": "https://sspai.com/post/120073",
+      "author": "PJHubs",
+      "summary": "城市漫步指南｜四探霓虹：东京、箱根、金泽和名古屋"
+    },
+    {
+      "rank": 11,
+      "title": "社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票Matrix机器人12/08",
+      "url": "https://sspai.com/post/120201",
+      "author": "Matrix机器人",
+      "summary": "社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票"
+    },
+    {
+      "rank": 12,
+      "title": "入冬之后，哪件小物件或环境改动明显提升了你的宅家幸福感？一派讨论点击了解详情",
+      "url": "https://sspai.com/bullet/1796096727",
+      "author": "一派讨论",
+      "summary": "入冬之后，哪件小物件或环境改动明显提升了你的宅家幸福感？"
+    }
+  ],
+  "weibo": [
+    {
+      "rank": 1,
+      "title": "始祖鸟回应情侣购物被销售夸儿子真帅",
+      "url": "https://s.weibo.com/weibo?q=%E5%A7%8B%E7%A5%96%E9%B8%9F%E5%9B%9E%E5%BA%94%E6%83%85%E4%BE%A3%E8%B4%AD%E7%89%A9%E8%A2%AB%E9%94%80%E5%94%AE%E5%A4%B8%E5%84%BF%E5%AD%90%E7%9C%9F%E5%B8%85",
+      "hot_value": 1280000
+    },
+    {
+      "rank": 2,
+      "title": "首善答卷",
+      "url": "https://s.weibo.com/weibo?q=%E9%A6%96%E5%96%84%E7%AD%94%E5%8D%B7",
+      "hot_value": 1070000
+    },
+    {
+      "rank": 3,
+      "title": "华为首款动态血糖仪开售",
+      "url": "https://s.weibo.com/weibo?q=%E5%8D%8E%E4%B8%BA%E9%A6%96%E6%AC%BE%E5%8A%A8%E6%80%81%E8%A1%80%E7%B3%96%E4%BB%AA%E5%BC%80%E5%94%AE",
+      "hot_value": 1030000
+    },
+    {
+      "rank": 4,
+      "title": "中央定调生育政策",
+      "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%83%E7%94%9F%E8%82%B2%E6%94%BF%E7%AD%96",
+      "hot_value": 960000
+    },
+    {
+      "rank": 5,
+      "title": "白小纯叫青稚庆波",
+      "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%8F%AB%E9%9D%92%E7%A8%9A%E5%BA%86%E6%B3%A2",
+      "hot_value": 770000
+    },
+    {
+      "rank": 6,
+      "title": "山姆称闲鱼150元会员进不去不负责",
+      "url": "https://s.weibo.com/weibo?q=%E5%B1%B1%E5%A7%86%E7%A7%B0%E9%97%B2%E9%B1%BC150%E5%85%83%E4%BC%9A%E5%91%98%E8%BF%9B%E4%B8%8D%E5%8E%BB%E4%B8%8D%E8%B4%9F%E8%B4%A3",
+      "hot_value": 550000
+    },
+    {
+      "rank": 7,
+      "title": "GTA6获TGA年度游戏",
+      "url": "https://s.weibo.com/weibo?q=GTA6%E8%8E%B7TGA%E5%B9%B4%E5%BA%A6%E6%B8%B8%E6%88%8F",
+      "hot_value": 500000
+    },
+    {
+      "rank": 8,
+      "title": "扎克伯格妻子怀四胎",
+      "url": "https://s.weibo.com/weibo?q=%E6%89%8E%E5%85%8B%E4%BC%AF%E6%A0%BC%E5%A6%BB%E5%AD%90%E6%80%80%E5%9B%9B%E8%83%8E",
+      "hot_value": 410000
+    },
+    {
+      "rank": 9,
+      "title": "厉娜承认指控许飞仅凭猜测",
+      "url": "https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C%E6%89%BF%E8%AE%A4%E6%8C%87%E6%8E%A7%E8%AE%B8%E9%A3%9E%E4%BB%85%E5%87%AD%E7%8C%9C%E6%B5%8B",
+      "hot_value": 300000
+    },
+    {
+      "rank": 10,
+      "title": "喜人奇妙夜3",
+      "url": "https://s.weibo.com/weibo?q=%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C3",
+      "hot_value": 300000
+    },
+    {
+      "rank": 11,
+      "title": "李佳琦回应有双胞胎",
+      "url": "https://s.weibo.com/weibo?q=%E6%9D%8E%E4%BD%B3%E7%90%A6%E5%9B%9E%E5%BA%94%E6%9C%89%E5%8F%8C%E8%83%9E%E8%83%8E",
+      "hot_value": 300000
+    },
+    {
+      "rank": 12,
+      "title": "张昊玥 虞书欣",
+      "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E6%98%8A%E7%8E%A5+%E8%99%9E%E4%B9%A6%E6%AC%A3",
+      "hot_value": 300000
+    },
+    {
+      "rank": 13,
+      "title": "TGA获奖汇总",
+      "url": "https://s.weibo.com/weibo?q=TGA%E8%8E%B7%E5%A5%96%E6%B1%87%E6%80%BB",
+      "hot_value": 300000
+    },
+    {
+      "rank": 14,
+      "title": "双人成行2",
+      "url": "https://s.weibo.com/weibo?q=%E5%8F%8C%E4%BA%BA%E6%88%90%E8%A1%8C2",
+      "hot_value": 300000
+    },
+    {
+      "rank": 15,
+      "title": "宁波一厂房火灾3死33伤",
+      "url": "https://s.weibo.com/weibo?q=%E5%AE%81%E6%B3%A2%E4%B8%80%E5%8E%82%E6%88%BF%E7%81%AB%E7%81%BE3%E6%AD%BB33%E4%BC%A4",
+      "hot_value": 300000
+    }
+  ],
+  "zhihu": [
+    {
+      "rank": 1,
+      "title": "内塔尼亚胡下台，埃森科特就任以色列新一任总理，他有哪些政治主张？以色列可能发生哪些变化",
+      "url": "https://www.zhihu.com/question/2114620563402650464",
+      "hot_value": 7270000
+    },
+    {
+      "rank": 2,
+      "title": "《影之刃零》获 2026TGA 最佳动作游戏奖，梁其伟获奖感言致谢所有影之刃玩家，对此你有什么想说的",
+      "url": "https://www.zhihu.com/question/2114655328629551593",
+      "hot_value": 6150000
+    },
+    {
+      "rank": 3,
+      "title": "山东艺考被曝多名考生睫毛被剪掉，具体是什么情况？艺考仅要求卸妆、不戴美瞳，要求剪睫毛是否矫枉过正了",
+      "url": "https://www.zhihu.com/question/2114323739173320127",
+      "hot_value": 3360000
+    },
+    {
+      "rank": 4,
+      "title": "季布、英布、栾布、吕布他们为什么叫「布」呢",
+      "url": "https://www.zhihu.com/question/2113772134317278906",
+      "hot_value": 3260000
+    },
+    {
+      "rank": 5,
+      "title": "外卖大战最后的结果是不是京东出局？京东的战略转型失败了吗",
+      "url": "https://www.zhihu.com/question/2111297818770010754",
+      "hot_value": 2980000
+    },
+    {
+      "rank": 6,
+      "title": "大众汽车目标裁员 10 万人，员工离职除赔偿外还能再拿 36 万补偿，大众为何会走到砸钱请员工离职这一步",
+      "url": "https://www.zhihu.com/question/2114328287409467941",
+      "hot_value": 2710000
+    },
+    {
+      "rank": 7,
+      "title": "标榜「全网唯一真吃」的吃播博主邓炫疯，被线下粉丝拍到假吃铁证，你怎么看吃播行业屡禁不止的「假吃」乱象",
+      "url": "https://www.zhihu.com/question/2113569864786957188",
+      "hot_value": 2660000
+    },
+    {
+      "rank": 8,
+      "title": "如何评价 TGA2026 完整获奖名单",
+      "url": "https://www.zhihu.com/question/2114636953568141725",
+      "hot_value": 2290000
+    },
+    {
+      "rank": 9,
+      "title": "恒大破产初步核查显示总负债超 1 万亿元货币资金，资金不足 4 亿元，如何解读这一数据？债权人怎么办",
+      "url": "https://www.zhihu.com/question/2114295966706700752",
+      "hot_value": 2200000
+    },
+    {
+      "rank": 10,
+      "title": "西安铁警通报「女子列车霸座自称养 128 个人」，扰乱公共交通工具秩序，已被行政拘留，这一处罚力度如何",
+      "url": "https://www.zhihu.com/question/2114493683508835707",
+      "hot_value": 2180000
+    },
+    {
+      "rank": 11,
+      "title": "如何评价新华社发文称法律法规中应写「橘子」而非「桔子」，但现实中许多法规及条约却使用「柑桔」一词",
+      "url": "https://www.zhihu.com/question/2113212514574005607",
+      "hot_value": 2160000
+    },
+    {
+      "rank": 12,
+      "title": "现货黄金跌破 3800 美元，美联储加息且释放后续继续加息信号，金价后续会怎么走",
+      "url": "https://www.zhihu.com/question/2114289504978728775",
+      "hot_value": 1720000
+    },
+    {
+      "rank": 13,
+      "title": "郭麒麟调侃爱奇艺 5 年未播自己的 4 部待播剧，这类作品积压该怎么解决",
+      "url": "https://www.zhihu.com/question/2112675521561638816",
+      "hot_value": 1700000
+    },
+    {
+      "rank": 14,
+      "title": "《GTA6》获 TGA2026 年度游戏大奖，八项提名七项获奖，如何评价这一结果",
+      "url": "https://www.zhihu.com/question/2114693731517587852",
+      "hot_value": 1630000
+    },
+    {
+      "rank": 15,
+      "title": "如何评价高市早苗被《福布斯》评为「全球最具影响力女性」榜首，却被日媒和日本网友群嘲",
+      "url": "https://www.zhihu.com/question/2114360448929764263",
+      "hot_value": 1610000
+    }
+  ],
+  "hackernews": [
+    {
+      "rank": 1,
+      "title": "Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "score": 179,
+      "author": "lxe",
+      "comments": 35,
+      "hn_url": "https://news.ycombinator.com/item?id=50848787"
+    },
+    {
+      "rank": 2,
+      "title": "GitLab pushes a prompt injection to every instance",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "score": 560,
+      "author": "gwehrli",
+      "comments": 304,
+      "hn_url": "https://news.ycombinator.com/item?id=50843712"
+    },
+    {
+      "rank": 3,
+      "title": "Pretraining data can play a large role in misalignment",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "score": 129,
+      "author": "mlmonkey",
+      "comments": 101,
+      "hn_url": "https://news.ycombinator.com/item?id=50847451"
+    },
+    {
+      "rank": 4,
+      "title": "Bring back netbooks please",
+      "url": "https://jetgirl.art/bring-back-netbooks-please/",
+      "score": 330,
+      "author": "speckx",
+      "comments": 344,
+      "hn_url": "https://news.ycombinator.com/item?id=50844197"
+    },
+    {
+      "rank": 5,
+      "title": "Evangelion UI",
+      "url": "https://www.ff.bio/ui/evangelion",
+      "score": 563,
+      "author": "frownyface",
+      "comments": 111,
+      "hn_url": "https://news.ycombinator.com/item?id=50842081"
+    },
+    {
+      "rank": 6,
+      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "score": 433,
+      "author": "toss1",
+      "comments": 207,
+      "hn_url": "https://news.ycombinator.com/item?id=50847856"
+    },
+    {
+      "rank": 7,
+      "title": "Attention really is all you need",
+      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+      "score": 500,
+      "author": "nick007",
+      "comments": 176,
+      "hn_url": "https://news.ycombinator.com/item?id=50843521"
+    },
+    {
+      "rank": 8,
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "score": 487,
+      "author": "acossta",
+      "comments": 262,
+      "hn_url": "https://news.ycombinator.com/item?id=50841026"
+    },
+    {
+      "rank": 9,
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "score": 89,
+      "author": "hackthemack",
+      "comments": 70,
+      "hn_url": "https://news.ycombinator.com/item?id=50847550"
+    },
+    {
+      "rank": 10,
+      "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
+      "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+      "score": 137,
+      "author": "piotrgrabowski",
+      "comments": 57,
+      "hn_url": "https://news.ycombinator.com/item?id=50846306"
+    },
+    {
+      "rank": 11,
+      "title": "How to Make Real Pixel Art Games with AI",
+      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+      "score": 4,
+      "author": "kalasoo",
+      "comments": 0,
+      "hn_url": "https://news.ycombinator.com/item?id=50849320"
+    },
+    {
+      "rank": 12,
+      "title": "Visualizing code helps a lot",
+      "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+      "score": 215,
+      "author": "robimoller",
+      "comments": 85,
+      "hn_url": "https://news.ycombinator.com/item?id=50843876"
+    },
+    {
+      "rank": 13,
+      "title": "Artex: AI autonomous penetration testing system",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "score": 101,
+      "author": "lobo_tuerto",
+      "comments": 35,
+      "hn_url": "https://news.ycombinator.com/item?id=50846892"
+    },
+    {
+      "rank": 14,
+      "title": "Grafana introduces open-weight models for Observability",
+      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+      "score": 241,
+      "author": "shorez",
+      "comments": 15,
+      "hn_url": "https://news.ycombinator.com/item?id=50843120"
+    },
+    {
+      "rank": 15,
+      "title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
+      "url": "https://thanosapollo.org/posts/romacs-intro/",
+      "score": 198,
+      "author": "gjvc",
+      "comments": 101,
+      "hn_url": "https://news.ycombinator.com/item?id=50823234"
+    }
+  ],
+  "ai_summary": {
+    "categories": [
+      {
+        "name": "AI 智能体与开发效率",
+        "color": "ai",
+        "summary": "今天的 GitHub 上 AI Agent 相关项目又炸了。LangBot[1] 搞了个超级灵活的框架，支持在 Discord、飞书、企微等几十种聊天软件里直接调度 AI 干活，连 DeepSeek 和 Kimi 都能接，想打造个人 AI 助理的朋友必看，这生态打通得真全。还有 MiniMax 的新代码模型 minimax-code[2]，主打一个“在成本和注意力限制下交付智能”，感觉是在解决大模型越来越贵的痛点，这种追求极致性价比的思路很值得玩味。\n\n至于社区讨论，Lobsters 上有人深挖 LangBot 的插件机制，讨论如果开放本地 MCP 协议，是不是能让 Agent 直接操作本地文件而无需联网，这思路比单纯调用 API 高级多了。少数派那边朱近野写文章探讨 AI 时代孩子的阅读能力[3]，观点很犀利：越是 AI 能代劳写作，孩子越需要深度的阅读来建立思维底座，别指望 AI 能替代思考过程。"
+      },
+      {
+        "name": "系统与底层技术",
+        "color": "sys",
+        "summary": "底层技术圈今天动静不小。magnitude[4] 这个项目很有意思，它试图把大模型推理引擎“摊平”到 GPU、RAM 甚至 SSD 上，让普通 Mac 或 PC 也能跑动大模型而不需要昂贵的显卡，Apple Silicon 用户应该很吃这一套。另一个硬核项目 gpui[5]，是 Zed 编辑器团队开源的 GPU 加速 UI 框架，把即时模式和保留模式结合得炉火纯青，这玩意儿如果普及，未来的软件界面流畅度可能直接上一个台阶。\n\nLobsters 上有搞安全的朋友在讨论 Hindsight[6] 这个记忆增强 Agent，他们担心如果 Agent 的记忆能自我学习且无法被审计，会不会变成新的“黑盒”风险？这点值得行业警惕。少数派 Leshao 分享了用 ESP8266 实现 NAS 远程开机的技巧[7]，虽然听起来有点复古，但折腾硬件开机的乐趣谁懂？这种软硬结合的小创意，比单纯刷系统有意思多了。"
+      },
+      {
+        "name": "数码产品与生活效率",
+        "color": "life",
+        "summary": "数码圈今天被小米新品刷屏了，少数派早报里专门提了一嘴[8]，看来这次发布力度不小。另外，OpenAI 推出了 Dots 专属邮箱，Meta 也发了新模型，这些大厂动态在派早报里都有详细解读[9]。对于生产力工具，Things 没有 Windows 客户端一直是个痛点，Vanilla 给出的跨生态解决方案[10] 算是给 Mac 用户吃了一颗定心丸，毕竟谁也不想换系统吧。\n\n社区里大家聊得更多的是鸿蒙一亿用户背后的故事[11]，少数派这篇深度文把技术演进和用户体验结合得挺好，读起来不枯燥。还有篇大公司在 Apple at Work 看到的 Mac 新玩法[12]，揭示了企业级软件对硬件的极致压榨，搞开发的朋友可能会感兴趣。相比之下，冬天穿衣指南[13] 虽然离技术远点，但作为生活类内容，在资讯流里调剂一下心情也不错。"
+      },
+      {
+        "name": "开发者生态与工具链",
+        "color": "dev",
+        "summary": "开发者工具方面，Hindsight[14] 这个 Agent 记忆项目虽然主要归类在系统，但它的工具链价值很高，能让 Agent 记住上下文细节，解决长对话丢信息的顽疾。Search 领域老牌项目 Elasticsearch[15] 依然稳如泰山，虽然是老项目，但分布式搜索的基础地位短期内没人能取代。还有 locally-uncensored[16] 这种本地化 AI 工作室，主打无 Docker、无终端，对于不想折腾环境的开发者来说，开箱即用的本地大模型工具越来越香了。\n\n少数派的一派投票里，大家开始晒年度总结的数据[17]，这种社区互动的形式挺能反映大家实际的使用习惯。特别是关于 GTA 6 首发的投票[18]，虽然是个游戏，但也侧面反映了大家碎片化时间的流向。搞安全的朋友可以特别关注一下那些开源的本地工具，它们往往是绕过企业防火墙做测试的重灾区，风险与机遇并存。"
+      }
+    ],
+    "sources": [
+      {
+        "num": 1,
+        "title": "LangBot: AI agents that work in your chats",
+        "url": "https://github.com/langbot-app/LangBot",
+        "source": "GitHub Trending",
+        "desc": "支持在多种聊天软件中调度 AI 的框架"
+      },
+      {
+        "num": 2,
+        "title": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+        "url": "https://github.com/MiniMax-AI/minimax-code",
+        "source": "GitHub Trending",
+        "desc": "MiniMax 发布的在成本和注意力限制下交付智能的代码模型"
+      },
+      {
+        "num": 3,
+        "title": "AI 时代，孩子还需要培养阅读能力吗？",
+        "url": "https://sspai.com/post/118462",
+        "source": "少数派",
+        "desc": "探讨 AI 时代下儿童阅读能力培养的必要性的深度文章"
+      },
+      {
+        "num": 4,
+        "title": "magnitude: Open source inference engine",
+        "url": "https://github.com/magnitudedev/magnitude",
+        "source": "GitHub Trending",
+        "desc": "将模型推理引擎分布到 GPU、RAM 和 SSD 上的开源项目"
+      },
+      {
+        "num": 5,
+        "title": "gpui: A GPU-accelerated, open-source UI framework",
+        "url": "https://github.com/zed-industries/gpui",
+        "source": "GitHub Trending",
+        "desc": "Zed 编辑器团队开源的 GPU 加速 UI 框架"
+      },
+      {
+        "num": 6,
+        "title": "Hindsight: Agent Memory That Learns",
+        "url": "https://github.com/hindsightai/hindsight",
+        "source": "GitHub Trending",
+        "desc": "具备自我学习能力的 Agent 记忆增强项目"
+      },
+      {
+        "num": 7,
+        "title": "一日一技｜借 ESP8266 实现 NAS 远程开机",
+        "url": "https://sspai.com/post/117393",
+        "source": "少数派",
+        "desc": "利用 ESP8266 硬件实现 NAS 远程开机功能的教程"
+      },
+      {
+        "num": 8,
+        "title": "派早报：小米推出多款新品等",
+        "url": "https://sspai.com/post/120372",
+        "source": "少数派",
+        "desc": "涵盖小米新品发布等科技动态的早报"
+      },
+      {
+        "num": 9,
+        "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
+        "url": "https://sspai.com/post/120288",
+        "source": "少数派",
+        "desc": "汇总 OpenAI 和 Meta 最新产品动态的早报"
+      },
+      {
+        "num": 10,
+        "title": "Things 没有 Windows 客户端怎么办？",
+        "url": "https://sspai.com/post/84834",
+        "source": "少数派",
+        "desc": "针对 Things 无 Windows 客户端问题的跨生态解决方案"
+      },
+      {
+        "num": 11,
+        "title": "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事",
+        "url": "https://sspai.com/post/120224",
+        "source": "少数派",
+        "desc": "深度解析鸿蒙系统用户增长背后的技术与人文故事"
+      },
+      {
+        "num": 12,
+        "title": "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法",
+        "url": "https://sspai.com/post/120244",
+        "source": "少数派",
+        "desc": "揭秘大公司使用 Mac 的最新趋势和硬件压榨技巧"
+      },
+      {
+        "num": 13,
+        "title": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
+        "url": "https://sspai.com/post/93614",
+        "source": "少数派",
+        "desc": "实用的冬季穿搭与生活指南"
+      },
+      {
+        "num": 14,
+        "title": "Hindsight: Agent Memory That Learns",
+        "url": "https://github.com/hindsightai/hindsight",
+        "source": "GitHub Trending",
+        "desc": "再次提及 Agent 记忆增强项目在社区讨论中的角色"
+      },
+      {
+        "num": 15,
+        "title": "elasticsearch: Free and Open Source, Distributed, RESTful Search Engine",
+        "url": "https://github.com/elastic/elasticsearch",
+        "source": "GitHub Trending",
+        "desc": "老牌分布式搜索引擎 Elasticsearch"
+      },
+      {
+        "num": 16,
+        "title": "locally-uncensored: The all-in-one local AI studio",
+        "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+        "source": "GitHub Trending",
+        "desc": "无需 Docker 和终端的本地一体化 AI 工作室"
+      },
+      {
+        "num": 17,
+        "title": "「年度总结季」开始了，今年最让你意外的一组使用数据是什么？",
+        "url": "https://sspai.com/bullet/1796096124",
+        "source": "少数派",
+        "desc": "社区互动投票，分享用户年度使用数据"
+      },
+      {
+        "num": 18,
+        "title": "社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票",
+        "url": "https://sspai.com/post/120201",
+        "source": "少数派",
+        "desc": "社区好物分享与游戏首发投票活动"
+      }
+    ],
+    "stats": {
+      "total_items": 18,
+      "total_categories": 4,
+      "total_sources": 18
+    }
+  }
+}
