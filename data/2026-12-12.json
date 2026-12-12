@@ -1,0 +1,547 @@
+{
+  "github_trending": [
+    {
+      "rank": 1,
+      "title": "mksglu / context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "stars": "37088",
+      "stars_today": "468 stars today",
+      "language": "JavaScript"
+    },
+    {
+      "rank": 2,
+      "title": "cloudflare / security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "stars": "85542",
+      "stars_today": "462 stars today",
+      "language": "JavaScript"
+    },
+    {
+      "rank": 3,
+      "title": "langbot-app / LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "stars": "23289",
+      "stars_today": "1,556 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 4,
+      "title": "koala73 / worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "stars": "93098",
+      "stars_today": "675 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 5,
+      "title": "KKKKhazix / khazix-skills",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+      "stars": "23553",
+      "stars_today": "178 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 6,
+      "title": "hindsightai / hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "stars": "71004",
+      "stars_today": "1,279 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 7,
+      "title": "forcedotcom / sf-skills",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "stars": "1554",
+      "stars_today": "213 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 8,
+      "title": "MiniMax-AI / minimax-code",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "stars": "3410",
+      "stars_today": "413 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 9,
+      "title": "MervinPraison / PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "stars": "10093",
+      "stars_today": "24 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 10,
+      "title": "DietrichGebert / ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars": "209653",
+      "stars_today": "643 stars today",
+      "language": "JavaScript"
+    },
+    {
+      "rank": 11,
+      "title": "weave-os / router",
+      "url": "https://github.com/weave-os/router",
+      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "stars": "6088",
+      "stars_today": "33 stars today",
+      "language": "Go"
+    },
+    {
+      "rank": 12,
+      "title": "PathOfBuildingCommunity / PathOfBuilding-PoE2",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "description": "",
+      "stars": "2121",
+      "stars_today": "17 stars today",
+      "language": "Lua"
+    },
+    {
+      "rank": 13,
+      "title": "XiaomingX / ai-money-maker-handbook",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "stars": "12312",
+      "stars_today": "1,312 stars today",
+      "language": "CSS"
+    },
+    {
+      "rank": 14,
+      "title": "zed-industries / gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "stars": "5564",
+      "stars_today": "1,080 stars today",
+      "language": "Rust"
+    },
+    {
+      "rank": 15,
+      "title": "xtool-org / xtool",
+      "url": "https://github.com/xtool-org/xtool",
+      "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "stars": "17595",
+      "stars_today": "530 stars today",
+      "language": "Swift"
+    }
+  ],
+  "lobsters": [],
+  "sspai": [
+    {
+      "rank": 1,
+      "title": "2026 全球主流 AI 大模型实测盘点潦草学者14:40Matrix精选",
+      "url": "https://sspai.com/post/120297",
+      "author": "潦草学者",
+      "summary": "2026 全球主流 AI 大模型实测盘点"
+    },
+    {
+      "rank": 2,
+      "title": "本周看什么 | 最近值得一看的 11 部作品少数派编辑部昨天 18:43",
+      "url": "https://sspai.com/post/120420",
+      "author": "少数派编辑部",
+      "summary": "本周看什么 | 最近值得一看的 11 部作品"
+    },
+    {
+      "rank": 3,
+      "title": "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案Vanilla昨天 15:00",
+      "url": "https://sspai.com/post/84834",
+      "author": "Vanilla",
+      "summary": "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案"
+    },
+    {
+      "rank": 4,
+      "title": "AI 时代，孩子还需要培养阅读能力吗？朱近野昨天 10:45Matrix精选",
+      "url": "https://sspai.com/post/118462",
+      "author": "朱近野",
+      "summary": "AI 时代，孩子还需要培养阅读能力吗？"
+    },
+    {
+      "rank": 5,
+      "title": "「年度总结季」开始了，今年最让你意外的一组使用数据是什么？一派投票点击了解详情",
+      "url": "https://sspai.com/bullet/1796096124",
+      "author": "一派投票",
+      "summary": "「年度总结季」开始了，今年最让你意外的一组使用数据是什么？"
+    },
+    {
+      "rank": 6,
+      "title": "派早报：小米推出多款新品等少数派编辑部昨天 08:43派早报",
+      "url": "https://sspai.com/post/120372",
+      "author": "少数派编辑部",
+      "summary": "派早报：小米推出多款新品等"
+    },
+    {
+      "rank": 7,
+      "title": "一日一技｜借 ESP8266 实现 NAS 远程开机Leshao前天 14:10Matrix精选",
+      "url": "https://sspai.com/post/117393",
+      "author": "Leshao",
+      "summary": "一日一技｜借 ESP8266 实现 NAS 远程开机"
+    },
+    {
+      "rank": 8,
+      "title": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南烟酸Niacin前天 11:32",
+      "url": "https://sspai.com/post/93614",
+      "author": "烟酸Niacin",
+      "summary": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南"
+    },
+    {
+      "rank": 9,
+      "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等少数派编辑部前天 08:15派早报",
+      "url": "https://sspai.com/post/120288",
+      "author": "少数派编辑部",
+      "summary": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等"
+    },
+    {
+      "rank": 10,
+      "title": "入冬之后，哪件小物件或环境改动明显提升了你的宅家幸福感？一派讨论点击了解详情",
+      "url": "https://sspai.com/bullet/1796096727",
+      "author": "一派讨论",
+      "summary": "入冬之后，哪件小物件或环境改动明显提升了你的宅家幸福感？"
+    },
+    {
+      "rank": 11,
+      "title": "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法waychane12/09",
+      "url": "https://sspai.com/post/120244",
+      "author": "waychane",
+      "summary": "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法"
+    },
+    {
+      "rank": 12,
+      "title": "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事少数派编辑部12/09",
+      "url": "https://sspai.com/post/120224",
+      "author": "少数派编辑部",
+      "summary": "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事"
+    }
+  ],
+  "weibo": [
+    {
+      "rank": 1,
+      "title": "四级 催婚",
+      "url": "https://s.weibo.com/weibo?q=%E5%9B%9B%E7%BA%A7+%E5%82%AC%E5%A9%9A",
+      "hot_value": 2040000
+    },
+    {
+      "rank": 2,
+      "title": "青知讲说人",
+      "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%9F%A5%E8%AE%B2%E8%AF%B4%E4%BA%BA",
+      "hot_value": 1620000
+    },
+    {
+      "rank": 3,
+      "title": "爆闪团就在淘宝闪购",
+      "url": "https://s.weibo.com/weibo?q=%E7%88%86%E9%97%AA%E5%9B%A2%E5%B0%B1%E5%9C%A8%E6%B7%98%E5%AE%9D%E9%97%AA%E8%B4%AD",
+      "hot_value": 1590000
+    },
+    {
+      "rank": 4,
+      "title": "四级作文",
+      "url": "https://s.weibo.com/weibo?q=%E5%9B%9B%E7%BA%A7%E4%BD%9C%E6%96%87",
+      "hot_value": 1380000
+    },
+    {
+      "rank": 5,
+      "title": "近十年真爆剧仅15部",
+      "url": "https://s.weibo.com/weibo?q=%E8%BF%91%E5%8D%81%E5%B9%B4%E7%9C%9F%E7%88%86%E5%89%A7%E4%BB%8515%E9%83%A8",
+      "hot_value": 1270000
+    },
+    {
+      "rank": 6,
+      "title": "师生互扇事件舆论为何一边倒",
+      "url": "https://s.weibo.com/weibo?q=%E5%B8%88%E7%94%9F%E4%BA%92%E6%89%87%E4%BA%8B%E4%BB%B6%E8%88%86%E8%AE%BA%E4%B8%BA%E4%BD%95%E4%B8%80%E8%BE%B9%E5%80%92",
+      "hot_value": 670000
+    },
+    {
+      "rank": 7,
+      "title": "入手领克900L拿下百万豪车配置",
+      "url": "https://s.weibo.com/weibo?q=%E5%85%A5%E6%89%8B%E9%A2%86%E5%85%8B900L%E6%8B%BF%E4%B8%8B%E7%99%BE%E4%B8%87%E8%B1%AA%E8%BD%A6%E9%85%8D%E7%BD%AE",
+      "hot_value": 560000
+    },
+    {
+      "rank": 8,
+      "title": "六级",
+      "url": "https://s.weibo.com/weibo?q=%E5%85%AD%E7%BA%A7",
+      "hot_value": 500000
+    },
+    {
+      "rank": 9,
+      "title": "第一个反对奶茶店苹果糖的人真好",
+      "url": "https://s.weibo.com/weibo?q=%E7%AC%AC%E4%B8%80%E4%B8%AA%E5%8F%8D%E5%AF%B9%E5%A5%B6%E8%8C%B6%E5%BA%97%E8%8B%B9%E6%9E%9C%E7%B3%96%E7%9A%84%E4%BA%BA%E7%9C%9F%E5%A5%BD",
+      "hot_value": 440000
+    },
+    {
+      "rank": 10,
+      "title": "胡锡进谈波司登被曝下架谷爱凌物料",
+      "url": "https://s.weibo.com/weibo?q=%E8%83%A1%E9%94%A1%E8%BF%9B%E8%B0%88%E6%B3%A2%E5%8F%B8%E7%99%BB%E8%A2%AB%E6%9B%9D%E4%B8%8B%E6%9E%B6%E8%B0%B7%E7%88%B1%E5%87%8C%E7%89%A9%E6%96%99",
+      "hot_value": 430000
+    },
+    {
+      "rank": 11,
+      "title": "网友总结近十年真爆剧",
+      "url": "https://s.weibo.com/weibo?q=%E7%BD%91%E5%8F%8B%E6%80%BB%E7%BB%93%E8%BF%91%E5%8D%81%E5%B9%B4%E7%9C%9F%E7%88%86%E5%89%A7",
+      "hot_value": 420000
+    },
+    {
+      "rank": 12,
+      "title": "四级答案",
+      "url": "https://s.weibo.com/weibo?q=%E5%9B%9B%E7%BA%A7%E7%AD%94%E6%A1%88",
+      "hot_value": 410000
+    },
+    {
+      "rank": 13,
+      "title": "谷爱凌曾呼吁面对歧视要为亚裔站出来",
+      "url": "https://s.weibo.com/weibo?q=%E8%B0%B7%E7%88%B1%E5%87%8C%E6%9B%BE%E5%91%BC%E5%90%81%E9%9D%A2%E5%AF%B9%E6%AD%A7%E8%A7%86%E8%A6%81%E4%B8%BA%E4%BA%9A%E8%A3%94%E7%AB%99%E5%87%BA%E6%9D%A5",
+      "hot_value": 390000
+    },
+    {
+      "rank": 14,
+      "title": "闲鱼拼多多月入六万",
+      "url": "https://s.weibo.com/weibo?q=%E9%97%B2%E9%B1%BC%E6%8B%BC%E5%A4%9A%E5%A4%9A%E6%9C%88%E5%85%A5%E5%85%AD%E4%B8%87",
+      "hot_value": 370000
+    },
+    {
+      "rank": 15,
+      "title": "张萌吃鱼生感染肝吸虫",
+      "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E8%90%8C%E5%90%83%E9%B1%BC%E7%94%9F%E6%84%9F%E6%9F%93%E8%82%9D%E5%90%B8%E8%99%AB",
+      "hot_value": 360000
+    }
+  ],
+  "zhihu": [
+    {
+      "rank": 1,
+      "title": "B 站因电诈问题被约谈，被指反诈主体责任落实不力、涉诈风险持续外溢，什么情况？诈骗分子是如何实施诈骗的",
+      "url": "https://www.zhihu.com/question/2114786999534215368",
+      "hot_value": 5950000
+    },
+    {
+      "rank": 2,
+      "title": "网友喊话茶百道下架苹果糖，称苹果糖工艺繁琐却不给员工加薪，你觉得这算不算品牌跟风营销翻车了",
+      "url": "https://www.zhihu.com/question/2114986194962609072",
+      "hot_value": 4060000
+    },
+    {
+      "rank": 3,
+      "title": "2627 赛季 NBA 杯决赛马刺 84:94 凯尔特人，如何评价这场比赛",
+      "url": "https://www.zhihu.com/question/2115012359408316924",
+      "hot_value": 1650000
+    },
+    {
+      "rank": 4,
+      "title": "《鸣潮》4.0 版本前瞻通讯已结束，直播中公布了什么重点内容",
+      "url": "https://www.zhihu.com/question/2114821195619227412",
+      "hot_value": 1600000
+    },
+    {
+      "rank": 5,
+      "title": "如何看待演员胡军儿子胡皓康选择不进娱乐圈，而是想当战斗机飞行员的梦想",
+      "url": "https://www.zhihu.com/question/2114728640000832816",
+      "hot_value": 1500000
+    },
+    {
+      "rank": 6,
+      "title": "为什么哈登明明每次转会都是打算当辅助的，却总是莫名其妙变成老大，然后队友变菜，球队战绩突然血崩",
+      "url": "https://www.zhihu.com/question/2114674643848259098",
+      "hot_value": 1400000
+    },
+    {
+      "rank": 7,
+      "title": "中欧论坛讨论「中国冲击」双方各执一词，中欧贸易顺差该如何客观解读",
+      "url": "https://www.zhihu.com/question/2113577801207096104",
+      "hot_value": 1360000
+    },
+    {
+      "rank": 8,
+      "title": "各地街头苹果糖悄然走红，改良传统糖葫芦痛点且适合拍照出片，你觉得这种网红甜品能火多久",
+      "url": "https://www.zhihu.com/question/2113215075091857805",
+      "hot_value": 1310000
+    },
+    {
+      "rank": 9,
+      "title": "高速上遇到障碍物时，正确的处理方式是什么？我和岳父因此争执，应该怎么判断谁的做法更合理",
+      "url": "https://www.zhihu.com/question/2112215297834983872",
+      "hot_value": 1310000
+    },
+    {
+      "rank": 10,
+      "title": "学号不吉利、没及时回消息等成为举报理由，有老师为自证清白含泪写下三万字材料，为何投诉老师现象越来越多",
+      "url": "https://www.zhihu.com/question/2114730157055407408",
+      "hot_value": 1300000
+    },
+    {
+      "rank": 11,
+      "title": "MiniMax 因 M4 模型密码学能力出众而限制其公开使用，如何理解这一做法",
+      "url": "https://www.zhihu.com/question/2114759018904303444",
+      "hot_value": 1260000
+    },
+    {
+      "rank": 12,
+      "title": "WTT 香港总决赛男单 1/8 决赛，王楚钦 4-1 A 勒布伦，晋级八强，如何评价本场比赛",
+      "url": "https://www.zhihu.com/question/2114815701974381247",
+      "hot_value": 1250000
+    },
+    {
+      "rank": 13,
+      "title": "如何评价 2026 年 12 月英语四级考试？你考得怎么样",
+      "url": "https://www.zhihu.com/question/2115024139501299382",
+      "hot_value": 1030000
+    },
+    {
+      "rank": 14,
+      "title": "为什么年轻人都挤破头皮去大厂当螺丝钉，而不是去中小企业全面锻炼自己的能力",
+      "url": "https://www.zhihu.com/question/2104662232210714858",
+      "hot_value": 1010000
+    },
+    {
+      "rank": 15,
+      "title": "徐冬冬宣布明年退出演员行业，转型做自媒体和导演，如何看待她的选择",
+      "url": "https://www.zhihu.com/question/2112974706269743056",
+      "hot_value": 990000
+    }
+  ],
+  "hackernews": [
+    {
+      "rank": 1,
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "score": 1331,
+      "author": "sfkgtbor",
+      "comments": 741,
+      "hn_url": "https://news.ycombinator.com/item?id=50857431"
+    },
+    {
+      "rank": 2,
+      "title": "Notes on the TRACE Act",
+      "url": "https://neilmacintyre.com/posts/trace-act/",
+      "score": 26,
+      "author": "neil_macintyre",
+      "comments": 4,
+      "hn_url": "https://news.ycombinator.com/item?id=50862859"
+    },
+    {
+      "rank": 3,
+      "title": "Cosmopolitan v5.0",
+      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "score": 239,
+      "author": "rowbin",
+      "comments": 50,
+      "hn_url": "https://news.ycombinator.com/item?id=50860580"
+    },
+    {
+      "rank": 4,
+      "title": "Portable Markdown – A PDF Alternative",
+      "url": "https://portablemarkdown.com",
+      "score": 329,
+      "author": "tilt",
+      "comments": 145,
+      "hn_url": "https://news.ycombinator.com/item?id=50859578"
+    },
+    {
+      "rank": 5,
+      "title": "Show HN: I built a retro game console for my kids",
+      "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+      "score": 204,
+      "author": "simedw",
+      "comments": 49,
+      "hn_url": "https://news.ycombinator.com/item?id=50838363"
+    },
+    {
+      "rank": 6,
+      "title": "Detecting unreported random number generation in scientific papers",
+      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "score": 257,
+      "author": "RachelF",
+      "comments": 43,
+      "hn_url": "https://news.ycombinator.com/item?id=50859662"
+    },
+    {
+      "rank": 7,
+      "title": "How Diplomats See the World",
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "score": 151,
+      "author": "jdjxicndkso",
+      "comments": 38,
+      "hn_url": "https://news.ycombinator.com/item?id=50861500"
+    },
+    {
+      "rank": 8,
+      "title": "Jank is being renamed to ClojureNative",
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "score": 353,
+      "author": "sourdecor",
+      "comments": 68,
+      "hn_url": "https://news.ycombinator.com/item?id=50857365"
+    },
+    {
+      "rank": 9,
+      "title": "A kind thing more people should do",
+      "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+      "score": 173,
+      "author": "lioeters",
+      "comments": 45,
+      "hn_url": "https://news.ycombinator.com/item?id=50859459"
+    },
+    {
+      "rank": 10,
+      "title": "TensorFlow Enters Maintenance Mode",
+      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+      "score": 80,
+      "author": "bear_with_me",
+      "comments": 19,
+      "hn_url": "https://news.ycombinator.com/item?id=50860741"
+    },
+    {
+      "rank": 11,
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "url": "https://eraofai.org/",
+      "score": 45,
+      "author": "baursha",
+      "comments": 18,
+      "hn_url": "https://news.ycombinator.com/item?id=50861666"
+    },
+    {
+      "rank": 12,
+      "title": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet",
+      "url": "https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html",
+      "score": 56,
+      "author": "louwrentius",
+      "comments": 61,
+      "hn_url": "https://news.ycombinator.com/item?id=50825488"
+    },
+    {
+      "rank": 13,
+      "title": "Crush v1.0",
+      "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+      "score": 214,
+      "author": "andreynering",
+      "comments": 129,
+      "hn_url": "https://news.ycombinator.com/item?id=50856699"
+    },
+    {
+      "rank": 14,
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "score": 370,
+      "author": "waximabbax",
+      "comments": 161,
+      "hn_url": "https://news.ycombinator.com/item?id=50859326"
+    },
+    {
+      "rank": 15,
+      "title": "A Statement from Cryptography Researchers",
+      "url": "https://cryptography-letter.ai",
+      "score": 407,
+      "author": "johnwards",
+      "comments": 119,
+      "hn_url": "https://news.ycombinator.com/item?id=50852427"
+    }
+  ]
+}
