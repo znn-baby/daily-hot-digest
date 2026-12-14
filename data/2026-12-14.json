@@ -1,0 +1,520 @@
+{
+  "github_trending": [
+    {
+      "rank": 1,
+      "title": "mksglu / context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "stars": "39360",
+      "stars_today": "1,059 stars today",
+      "language": "JavaScript"
+    },
+    {
+      "rank": 2,
+      "title": "DietrichGebert / ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars": "212280",
+      "stars_today": "1,316 stars today",
+      "language": "JavaScript"
+    },
+    {
+      "rank": 3,
+      "title": "cloudflare / security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "stars": "87186",
+      "stars_today": "820 stars today",
+      "language": "JavaScript"
+    },
+    {
+      "rank": 4,
+      "title": "twobirdsfly / Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "stars": "12431",
+      "stars_today": "1,646 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 5,
+      "title": "koala73 / worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "stars": "94337",
+      "stars_today": "604 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 6,
+      "title": "KeygraphHQ / shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "stars": "53555",
+      "stars_today": "83 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 7,
+      "title": "AlexsJones / llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "stars": "40322",
+      "stars_today": "202 stars today",
+      "language": "Rust"
+    },
+    {
+      "rank": 8,
+      "title": "NousResearch / hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "stars": "271777",
+      "stars_today": "576 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 9,
+      "title": "shiyu-coder / Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "stars": "49143",
+      "stars_today": "67 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 10,
+      "title": "MervinPraison / PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "stars": "10371",
+      "stars_today": "31 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 11,
+      "title": "antoniaci / blackbird",
+      "url": "https://github.com/antoniaci/blackbird",
+      "description": "An OSINT tool to search for accounts by username and email in social networks.",
+      "stars": "10987",
+      "stars_today": "67 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 12,
+      "title": "abhinavxd / libredesk",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "stars": "4344",
+      "stars_today": "134 stars today",
+      "language": "Go"
+    }
+  ],
+  "lobsters": [],
+  "sspai": [
+    {
+      "rank": 1,
+      "title": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感Microhoo10:00",
+      "url": "https://sspai.com/post/120610",
+      "author": "Microhoo",
+      "summary": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感"
+    },
+    {
+      "rank": 2,
+      "title": "派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班少数派编辑部07:31派早报",
+      "url": "https://sspai.com/post/120643",
+      "author": "少数派编辑部",
+      "summary": "派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班"
+    },
+    {
+      "rank": 3,
+      "title": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告纳兰音韵昨天 10:48Matrix精选",
+      "url": "https://sspai.com/post/118271",
+      "author": "纳兰音韵",
+      "summary": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告"
+    },
+    {
+      "rank": 4,
+      "title": "如何看待可穿戴设备给出的健康建议？鸿苓前天 15:53会员内容",
+      "url": "https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices",
+      "author": "鸿苓",
+      "summary": "如何看待可穿戴设备给出的健康建议？"
+    },
+    {
+      "rank": 5,
+      "title": "入冬之后，哪件小物件或环境改动明显提升了你的宅家幸福感？一派讨论点击了解详情",
+      "url": "https://sspai.com/bullet/1796096727",
+      "author": "一派讨论",
+      "summary": "入冬之后，哪件小物件或环境改动明显提升了你的宅家幸福感？"
+    },
+    {
+      "rank": 6,
+      "title": "2026 全球主流 AI 大模型实测盘点潦草学者前天 14:40Matrix精选",
+      "url": "https://sspai.com/post/120297",
+      "author": "潦草学者",
+      "summary": "2026 全球主流 AI 大模型实测盘点"
+    },
+    {
+      "rank": 7,
+      "title": "本周看什么 | 最近值得一看的 11 部作品少数派编辑部12/11",
+      "url": "https://sspai.com/post/120420",
+      "author": "少数派编辑部",
+      "summary": "本周看什么 | 最近值得一看的 11 部作品"
+    },
+    {
+      "rank": 8,
+      "title": "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案Vanilla12/11",
+      "url": "https://sspai.com/post/84834",
+      "author": "Vanilla",
+      "summary": "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案"
+    },
+    {
+      "rank": 9,
+      "title": "AI 时代，孩子还需要培养阅读能力吗？朱近野12/11Matrix精选",
+      "url": "https://sspai.com/post/118462",
+      "author": "朱近野",
+      "summary": "AI 时代，孩子还需要培养阅读能力吗？"
+    },
+    {
+      "rank": 10,
+      "title": "派早报：小米推出多款新品等少数派编辑部12/11派早报",
+      "url": "https://sspai.com/post/120372",
+      "author": "少数派编辑部",
+      "summary": "派早报：小米推出多款新品等"
+    },
+    {
+      "rank": 11,
+      "title": "「年度总结季」开始了，今年最让你意外的一组使用数据是什么？一派投票点击了解详情",
+      "url": "https://sspai.com/bullet/1796096124",
+      "author": "一派投票",
+      "summary": "「年度总结季」开始了，今年最让你意外的一组使用数据是什么？"
+    },
+    {
+      "rank": 12,
+      "title": "一日一技｜借 ESP8266 实现 NAS 远程开机Leshao12/10Matrix精选",
+      "url": "https://sspai.com/post/117393",
+      "author": "Leshao",
+      "summary": "一日一技｜借 ESP8266 实现 NAS 远程开机"
+    }
+  ],
+  "weibo": [
+    {
+      "rank": 1,
+      "title": "特朗普发文欢迎后补充专机抵达画面",
+      "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E5%8F%91%E6%96%87%E6%AC%A2%E8%BF%8E%E5%90%8E%E8%A1%A5%E5%85%85%E4%B8%93%E6%9C%BA%E6%8A%B5%E8%BE%BE%E7%94%BB%E9%9D%A2",
+      "hot_value": 1320000
+    },
+    {
+      "rank": 2,
+      "title": "一起看今天的G20峰会举办地",
+      "url": "https://s.weibo.com/weibo?q=%E4%B8%80%E8%B5%B7%E7%9C%8B%E4%BB%8A%E5%A4%A9%E7%9A%84G20%E5%B3%B0%E4%BC%9A%E4%B8%BE%E5%8A%9E%E5%9C%B0",
+      "hot_value": 1000000
+    },
+    {
+      "rank": 3,
+      "title": "甘肃省委书记省长赶赴震区",
+      "url": "https://s.weibo.com/weibo?q=%E7%94%98%E8%82%83%E7%9C%81%E5%A7%94%E4%B9%A6%E8%AE%B0%E7%9C%81%E9%95%BF%E8%B5%B6%E8%B5%B4%E9%9C%87%E5%8C%BA",
+      "hot_value": 390000
+    },
+    {
+      "rank": 4,
+      "title": "特斯拉FSD遭俄罗斯车主破解",
+      "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%96%AF%E6%8B%89FSD%E9%81%AD%E4%BF%84%E7%BD%97%E6%96%AF%E8%BD%A6%E4%B8%BB%E7%A0%B4%E8%A7%A3",
+      "hot_value": 350000
+    },
+    {
+      "rank": 5,
+      "title": "法拉第未来正式退出整车制造业务",
+      "url": "https://s.weibo.com/weibo?q=%E6%B3%95%E6%8B%89%E7%AC%AC%E6%9C%AA%E6%9D%A5%E6%AD%A3%E5%BC%8F%E9%80%80%E5%87%BA%E6%95%B4%E8%BD%A6%E5%88%B6%E9%80%A0%E4%B8%9A%E5%8A%A1",
+      "hot_value": 320000
+    },
+    {
+      "rank": 6,
+      "title": "领克900L标配900V及后轮转向",
+      "url": "https://s.weibo.com/weibo?q=%E9%A2%86%E5%85%8B900L%E6%A0%87%E9%85%8D900V%E5%8F%8A%E5%90%8E%E8%BD%AE%E8%BD%AC%E5%90%91",
+      "hot_value": 320000
+    },
+    {
+      "rank": 7,
+      "title": "孙颖莎夺冠后庆祝表现",
+      "url": "https://s.weibo.com/weibo?q=%E5%AD%99%E9%A2%96%E8%8E%8E%E5%A4%BA%E5%86%A0%E5%90%8E%E5%BA%86%E7%A5%9D%E8%A1%A8%E7%8E%B0",
+      "hot_value": 320000
+    },
+    {
+      "rank": 8,
+      "title": "浙江跨年首波阵容官宣",
+      "url": "https://s.weibo.com/weibo?q=%E6%B5%99%E6%B1%9F%E8%B7%A8%E5%B9%B4%E9%A6%96%E6%B3%A2%E9%98%B5%E5%AE%B9%E5%AE%98%E5%AE%A3",
+      "hot_value": 320000
+    },
+    {
+      "rank": 9,
+      "title": "国产人形机器人规模占全球90%",
+      "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E4%BA%A7%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%A7%84%E6%A8%A1%E5%8D%A0%E5%85%A8%E7%90%8390%25",
+      "hot_value": 320000
+    },
+    {
+      "rank": 10,
+      "title": "黄子韬亲了王鹤棣刘耀文懵",
+      "url": "https://s.weibo.com/weibo?q=%E9%BB%84%E5%AD%90%E9%9F%AC%E4%BA%B2%E4%BA%86%E7%8E%8B%E9%B9%A4%E6%A3%A3%E5%88%98%E8%80%80%E6%96%87%E6%87%B5",
+      "hot_value": 310000
+    },
+    {
+      "rank": 11,
+      "title": "王嘉尔发长文道歉",
+      "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E5%98%89%E5%B0%94%E5%8F%91%E9%95%BF%E6%96%87%E9%81%93%E6%AD%89",
+      "hot_value": 310000
+    },
+    {
+      "rank": 12,
+      "title": "现发5王楚然常驻金晨不在常驻名单",
+      "url": "https://s.weibo.com/weibo?q=%E7%8E%B0%E5%8F%915%E7%8E%8B%E6%A5%9A%E7%84%B6%E5%B8%B8%E9%A9%BB%E9%87%91%E6%99%A8%E4%B8%8D%E5%9C%A8%E5%B8%B8%E9%A9%BB%E5%90%8D%E5%8D%95",
+      "hot_value": 310000
+    },
+    {
+      "rank": 13,
+      "title": "班级群接龙驱逐9岁学生",
+      "url": "https://s.weibo.com/weibo?q=%E7%8F%AD%E7%BA%A7%E7%BE%A4%E6%8E%A5%E9%BE%99%E9%A9%B1%E9%80%909%E5%B2%81%E5%AD%A6%E7%94%9F",
+      "hot_value": 310000
+    },
+    {
+      "rank": 14,
+      "title": "曝郭宇欣顶替周洁琼出演野兔嘶叫",
+      "url": "https://s.weibo.com/weibo?q=%E6%9B%9D%E9%83%AD%E5%AE%87%E6%AC%A3%E9%A1%B6%E6%9B%BF%E5%91%A8%E6%B4%81%E7%90%BC%E5%87%BA%E6%BC%94%E9%87%8E%E5%85%94%E5%98%B6%E5%8F%AB",
+      "hot_value": 300000
+    },
+    {
+      "rank": 15,
+      "title": "娜然脸上没有色情谄媚感",
+      "url": "https://s.weibo.com/weibo?q=%E5%A8%9C%E7%84%B6%E8%84%B8%E4%B8%8A%E6%B2%A1%E6%9C%89%E8%89%B2%E6%83%85%E8%B0%84%E5%AA%9A%E6%84%9F",
+      "hot_value": 300000
+    }
+  ],
+  "zhihu": [
+    {
+      "rank": 1,
+      "title": "如何看待高中生买「i9 级处理器」电脑，发现问题并起诉到法院，法院判商家退款并赔偿六千元",
+      "url": "https://www.zhihu.com/question/2114981466127995868",
+      "hot_value": 7460000
+    },
+    {
+      "rank": 2,
+      "title": "为什么三国后期人才凋零",
+      "url": "https://www.zhihu.com/question/20488335",
+      "hot_value": 2890000
+    },
+    {
+      "rank": 3,
+      "title": "骆驼祥子早餐是油条豆浆，为什么很多老人说他们八十年代才第一次吃上豆浆油条",
+      "url": "https://www.zhihu.com/question/2063389711398450224",
+      "hot_value": 2450000
+    },
+    {
+      "rank": 4,
+      "title": "母亲吐槽 178 厘米儿子不到 14 岁还得挂儿科，医生称儿科就诊看年龄不看身高，这背后有啥医学依据",
+      "url": "https://www.zhihu.com/question/2113961924429869956",
+      "hot_value": 2120000
+    },
+    {
+      "rank": 5,
+      "title": "李连江痛批「非升即走」是毁灭人才：为什么国内的预聘制变成了 1 个坑招 20 个人",
+      "url": "https://www.zhihu.com/question/2113225323785490771",
+      "hot_value": 2070000
+    },
+    {
+      "rank": 6,
+      "title": "甘肃会宁 5.8 级地震已致 39 人遇难，目前救援进展如何？还有哪些信息值得关注",
+      "url": "https://www.zhihu.com/question/2115708293750583412",
+      "hot_value": 2040000
+    },
+    {
+      "rank": 7,
+      "title": "12 年花掉近 40 亿美元，贾跃亭宣布不再造车，转攻具身机器人，造车为何做不下去了？新赛道优势有多大",
+      "url": "https://www.zhihu.com/question/2115736236908351496",
+      "hot_value": 2010000
+    },
+    {
+      "rank": 8,
+      "title": "如何看待中科院官网撤下陈学思、徐红星两名院士的简历",
+      "url": "https://www.zhihu.com/question/2115526323699453975",
+      "hot_value": 1990000
+    },
+    {
+      "rank": 9,
+      "title": "2026 的哪个瞬间，让你重新认识了世界，重新认识了自己",
+      "url": "https://www.zhihu.com/question/2108257018284700598",
+      "hot_value": 1980000
+    },
+    {
+      "rank": 10,
+      "title": "如何看待福建漳州要求农村白事聚餐提前 5 个工作日报备，后因「无法预知死亡时间」引发争议并删除文章",
+      "url": "https://www.zhihu.com/question/2115371578422736561",
+      "hot_value": 1970000
+    },
+    {
+      "rank": 11,
+      "title": "怎么看 GPT-6.2 在 GitHub 三家大客户同期支出暴跌 95%，OpenAI 紧急推出 GPT-6.3",
+      "url": "https://www.zhihu.com/question/2115017996183790325",
+      "hot_value": 1970000
+    },
+    {
+      "rank": 12,
+      "title": "深圳恒大首轮债权清偿率仅 0.027% ，欠 1 万还 2.7 元，对普通债权人意味着什么",
+      "url": "https://www.zhihu.com/question/2114668642109617343",
+      "hot_value": 1970000
+    },
+    {
+      "rank": 13,
+      "title": "如何看 MiniMax 订阅接入并推荐 DeepSeek，搭配 M4 可降低 72% 的成本",
+      "url": "https://www.zhihu.com/question/2115564864575952713",
+      "hot_value": 1960000
+    },
+    {
+      "rank": 14,
+      "title": "为什么本科生明明没接受过论文写作训练，却被要求写论文",
+      "url": "https://www.zhihu.com/question/2105458643873293433",
+      "hot_value": 1850000
+    },
+    {
+      "rank": 15,
+      "title": "东北三省为何能成为低物价的天堂",
+      "url": "https://www.zhihu.com/question/2113058340708282990",
+      "hot_value": 1740000
+    }
+  ],
+  "hackernews": [
+    {
+      "rank": 1,
+      "title": "Young viewers are losing interest in AI-made content",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "score": 222,
+      "author": "randycupertino",
+      "comments": 218,
+      "hn_url": "https://news.ycombinator.com/item?id=50883914"
+    },
+    {
+      "rank": 2,
+      "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+      "score": 182,
+      "author": "cyphar",
+      "comments": 55,
+      "hn_url": "https://news.ycombinator.com/item?id=50883369"
+    },
+    {
+      "rank": 3,
+      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+      "url": "https://vurt.org/articles/leaving-canonical/",
+      "score": 225,
+      "author": "lumpa",
+      "comments": 46,
+      "hn_url": "https://news.ycombinator.com/item?id=50882876"
+    },
+    {
+      "rank": 4,
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "score": 423,
+      "author": "ADevWithAnIdea",
+      "comments": 193,
+      "hn_url": "https://news.ycombinator.com/item?id=50880229"
+    },
+    {
+      "rank": 5,
+      "title": "Ask HN: What are you working on? (December 2026)",
+      "url": "https://news.ycombinator.com/item?id=50880426",
+      "score": 206,
+      "author": "david927",
+      "comments": 681,
+      "hn_url": "https://news.ycombinator.com/item?id=50880426"
+    },
+    {
+      "rank": 6,
+      "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+      "url": "https://colo.to/vtv.html",
+      "score": 50,
+      "author": "Eric_Gullichsen",
+      "comments": 9,
+      "hn_url": "https://news.ycombinator.com/item?id=50883499"
+    },
+    {
+      "rank": 7,
+      "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+      "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+      "score": 121,
+      "author": "vintagedave",
+      "comments": 53,
+      "hn_url": "https://news.ycombinator.com/item?id=50851402"
+    },
+    {
+      "rank": 8,
+      "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+      "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+      "score": 277,
+      "author": "leephillips",
+      "comments": 127,
+      "hn_url": "https://news.ycombinator.com/item?id=50839932"
+    },
+    {
+      "rank": 9,
+      "title": "Native macOS on OnePlus Pad 2 Pro",
+      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+      "score": 151,
+      "author": "subtlemuffins",
+      "comments": 55,
+      "hn_url": "https://news.ycombinator.com/item?id=50881180"
+    },
+    {
+      "rank": 10,
+      "title": "Be sure to clean up your SPF records when moving hosts",
+      "url": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
+      "score": 33,
+      "author": "dherbst",
+      "comments": 10,
+      "hn_url": "https://news.ycombinator.com/item?id=50883376"
+    },
+    {
+      "rank": 11,
+      "title": "The Tiny Chip That Powers Montreal Subway Tickets (2024)",
+      "url": "https://www.righto.com/2024/06/montreal-mifare-ultralight-nfc.html",
+      "score": 23,
+      "author": "at1as",
+      "comments": 1,
+      "hn_url": "https://news.ycombinator.com/item?id=50798138"
+    },
+    {
+      "rank": 12,
+      "title": "A guide through civil court for people who show up alone",
+      "url": "https://free.law/justice-initiatives/litigant-portal/",
+      "score": 135,
+      "author": "mooreds",
+      "comments": 31,
+      "hn_url": "https://news.ycombinator.com/item?id=50872748"
+    },
+    {
+      "rank": 13,
+      "title": "First steps on a new server",
+      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "score": 446,
+      "author": "dalvrosa",
+      "comments": 213,
+      "hn_url": "https://news.ycombinator.com/item?id=50876802"
+    },
+    {
+      "rank": 14,
+      "title": "Ask HN: Best podcasts of 2026?",
+      "url": "https://news.ycombinator.com/item?id=50876124",
+      "score": 259,
+      "author": "adriancooney",
+      "comments": 332,
+      "hn_url": "https://news.ycombinator.com/item?id=50876124"
+    },
+    {
+      "rank": 15,
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "score": 495,
+      "author": "xnx",
+      "comments": 171,
+      "hn_url": "https://news.ycombinator.com/item?id=50869724"
+    }
+  ]
+}
