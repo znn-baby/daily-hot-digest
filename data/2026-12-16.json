@@ -1,0 +1,504 @@
+{
+  "github_trending": [
+    {
+      "rank": 1,
+      "title": "BitterSecurity / Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "stars": "16687",
+      "stars_today": "1,685 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 2,
+      "title": "heygen-com / hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "stars": "107312",
+      "stars_today": "3,193 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 3,
+      "title": "NousResearch / hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "stars": "273200",
+      "stars_today": "672 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 4,
+      "title": "horizon-rust / horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "stars": "14241",
+      "stars_today": "1,216 stars today",
+      "language": "Rust"
+    },
+    {
+      "rank": 5,
+      "title": "twobirdsfly / Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "stars": "17819",
+      "stars_today": "2,654 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 6,
+      "title": "obra / superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "stars": "338740",
+      "stars_today": "588 stars today",
+      "language": "Shell"
+    },
+    {
+      "rank": 7,
+      "title": "mksglu / context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "stars": "41393",
+      "stars_today": "968 stars today",
+      "language": "JavaScript"
+    },
+    {
+      "rank": 8,
+      "title": "shiyu-coder / Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "stars": "49557",
+      "stars_today": "76 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 9,
+      "title": "mattpocock / skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": "348651",
+      "stars_today": "953 stars today",
+      "language": "Shell"
+    },
+    {
+      "rank": 10,
+      "title": "danieldaeschle / rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "stars": "2045",
+      "stars_today": "621 stars today",
+      "language": "Rust"
+    },
+    {
+      "rank": 11,
+      "title": "openai / plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "stars": "9367",
+      "stars_today": "106 stars today",
+      "language": "JavaScript"
+    }
+  ],
+  "lobsters": [],
+  "sspai": [
+    {
+      "rank": 1,
+      "title": "在寒冷的冬天，来一碗热乎乎的汤面吧谷丰8 分钟前",
+      "url": "https://sspai.com/post/94969",
+      "author": "谷丰",
+      "summary": "在寒冷的冬天，来一碗热乎乎的汤面吧"
+    },
+    {
+      "rank": 2,
+      "title": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全CG艺术实验室11:08Matrix精选",
+      "url": "https://sspai.com/post/118379",
+      "author": "CG艺术实验室",
+      "summary": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全"
+    },
+    {
+      "rank": 3,
+      "title": "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等少数派编辑部09:30派早报",
+      "url": "https://sspai.com/post/120800",
+      "author": "少数派编辑部",
+      "summary": "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等"
+    },
+    {
+      "rank": 4,
+      "title": "社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物Matrix机器人昨天 17:03",
+      "url": "https://sspai.com/post/120727",
+      "author": "Matrix机器人",
+      "summary": "社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物"
+    },
+    {
+      "rank": 5,
+      "title": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性Vanilla昨天 15:37",
+      "url": "https://sspai.com/post/120587",
+      "author": "Vanilla",
+      "summary": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性"
+    },
+    {
+      "rank": 6,
+      "title": "入冬之后，哪件小物件或环境改动明显提升了你的宅家幸福感？一派讨论点击了解详情",
+      "url": "https://sspai.com/bullet/1796096727",
+      "author": "一派讨论",
+      "summary": "入冬之后，哪件小物件或环境改动明显提升了你的宅家幸福感？"
+    },
+    {
+      "rank": 7,
+      "title": "这个跨年夜，来贵阳和科技一起过节听歌的水獭昨天 11:57",
+      "url": "https://sspai.com/post/120730",
+      "author": "听歌的水獭",
+      "summary": "这个跨年夜，来贵阳和科技一起过节"
+    },
+    {
+      "rank": 8,
+      "title": "国行 Apple 智能正式发布：这些功能已经准备好iOS 27.3 Beta 带来了姗姗来迟的国行版 Apple 智能，这些细节你值得了解。宛潼昨天 10:45",
+      "url": "https://sspai.com/post/118404",
+      "author": "宛潼",
+      "summary": "国行 Apple 智能正式发布：这些功能已经准备好"
+    },
+    {
+      "rank": 9,
+      "title": "派早报：vivo 发布 vivo S70 系列新机等少数派编辑部昨天 08:20派早报",
+      "url": "https://sspai.com/post/120722",
+      "author": "少数派编辑部",
+      "summary": "派早报：vivo 发布 vivo S70 系列新机等"
+    },
+    {
+      "rank": 10,
+      "title": "派评 | 近期值得关注的 App少数派编辑部前天 17:40",
+      "url": "https://sspai.com/post/120675",
+      "author": "少数派编辑部",
+      "summary": "派评 | 近期值得关注的 App"
+    },
+    {
+      "rank": 11,
+      "title": "从 iPhone Duo 到触摸屏 Mac，听开发者聊 Apple 游戏体验waychane前天 16:12",
+      "url": "https://sspai.com/post/120661",
+      "author": "waychane",
+      "summary": "从 iPhone Duo 到触摸屏 Mac，听开发者聊 Apple 游戏体验"
+    }
+  ],
+  "weibo": [
+    {
+      "rank": 1,
+      "title": "美国一公司宣布复活了灭绝万年的恐狼",
+      "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E4%B8%80%E5%85%AC%E5%8F%B8%E5%AE%A3%E5%B8%83%E5%A4%8D%E6%B4%BB%E4%BA%86%E7%81%AD%E7%BB%9D%E4%B8%87%E5%B9%B4%E7%9A%84%E6%81%90%E7%8B%BC",
+      "hot_value": 800000
+    },
+    {
+      "rank": 2,
+      "title": "2026大国重器名场面",
+      "url": "https://s.weibo.com/weibo?q=2026%E5%A4%A7%E5%9B%BD%E9%87%8D%E5%99%A8%E5%90%8D%E5%9C%BA%E9%9D%A2",
+      "hot_value": 670000
+    },
+    {
+      "rank": 3,
+      "title": "2027NBA全明星投票",
+      "url": "https://s.weibo.com/weibo?q=2027NBA%E5%85%A8%E6%98%8E%E6%98%9F%E6%8A%95%E7%A5%A8",
+      "hot_value": 670000
+    },
+    {
+      "rank": 4,
+      "title": "咸鱼飞升",
+      "url": "https://s.weibo.com/weibo?q=%E5%92%B8%E9%B1%BC%E9%A3%9E%E5%8D%87",
+      "hot_value": 660000
+    },
+    {
+      "rank": 5,
+      "title": "美国家犬代孕生下灭绝1万多年恐狼",
+      "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E5%AE%B6%E7%8A%AC%E4%BB%A3%E5%AD%95%E7%94%9F%E4%B8%8B%E7%81%AD%E7%BB%9D1%E4%B8%87%E5%A4%9A%E5%B9%B4%E6%81%90%E7%8B%BC",
+      "hot_value": 660000
+    },
+    {
+      "rank": 6,
+      "title": "白小纯怎么感觉我变菜了",
+      "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E6%80%8E%E4%B9%88%E6%84%9F%E8%A7%89%E6%88%91%E5%8F%98%E8%8F%9C%E4%BA%86",
+      "hot_value": 650000
+    },
+    {
+      "rank": 7,
+      "title": "在全世界偶遇中国符号",
+      "url": "https://s.weibo.com/weibo?q=%E5%9C%A8%E5%85%A8%E4%B8%96%E7%95%8C%E5%81%B6%E9%81%87%E4%B8%AD%E5%9B%BD%E7%AC%A6%E5%8F%B7",
+      "hot_value": 650000
+    },
+    {
+      "rank": 8,
+      "title": "隐秘的角落",
+      "url": "https://s.weibo.com/weibo?q=%E9%9A%90%E7%A7%98%E7%9A%84%E8%A7%92%E8%90%BD",
+      "hot_value": 640000
+    },
+    {
+      "rank": 9,
+      "title": "2027KPL春季赛大名单",
+      "url": "https://s.weibo.com/weibo?q=2027KPL%E6%98%A5%E5%AD%A3%E8%B5%9B%E5%A4%A7%E5%90%8D%E5%8D%95",
+      "hot_value": 630000
+    },
+    {
+      "rank": 10,
+      "title": "中国人把毛乌素沙漠种没了",
+      "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%8A%8A%E6%AF%9B%E4%B9%8C%E7%B4%A0%E6%B2%99%E6%BC%A0%E7%A7%8D%E6%B2%A1%E4%BA%86",
+      "hot_value": 620000
+    },
+    {
+      "rank": 11,
+      "title": "中美元首达成重要共识",
+      "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E8%BE%BE%E6%88%90%E9%87%8D%E8%A6%81%E5%85%B1%E8%AF%86",
+      "hot_value": 610000
+    },
+    {
+      "rank": 12,
+      "title": "金晨和王楚然同上节目黄景瑜的态度",
+      "url": "https://s.weibo.com/weibo?q=%E9%87%91%E6%99%A8%E5%92%8C%E7%8E%8B%E6%A5%9A%E7%84%B6%E5%90%8C%E4%B8%8A%E8%8A%82%E7%9B%AE%E9%BB%84%E6%99%AF%E7%91%9C%E7%9A%84%E6%80%81%E5%BA%A6",
+      "hot_value": 610000
+    },
+    {
+      "rank": 13,
+      "title": "全红婵滑雪天赋有多炸裂",
+      "url": "https://s.weibo.com/weibo?q=%E5%85%A8%E7%BA%A2%E5%A9%B5%E6%BB%91%E9%9B%AA%E5%A4%A9%E8%B5%8B%E6%9C%89%E5%A4%9A%E7%82%B8%E8%A3%82",
+      "hot_value": 590000
+    },
+    {
+      "rank": 14,
+      "title": "花2万矫正儿子跳河两月父母才知情",
+      "url": "https://s.weibo.com/weibo?q=%E8%8A%B12%E4%B8%87%E7%9F%AB%E6%AD%A3%E5%84%BF%E5%AD%90%E8%B7%B3%E6%B2%B3%E4%B8%A4%E6%9C%88%E7%88%B6%E6%AF%8D%E6%89%8D%E7%9F%A5%E6%83%85",
+      "hot_value": 590000
+    },
+    {
+      "rank": 15,
+      "title": "60万的保时捷卖13万都没人要",
+      "url": "https://s.weibo.com/weibo?q=60%E4%B8%87%E7%9A%84%E4%BF%9D%E6%97%B6%E6%8D%B7%E5%8D%9613%E4%B8%87%E9%83%BD%E6%B2%A1%E4%BA%BA%E8%A6%81",
+      "hot_value": 500000
+    }
+  ],
+  "zhihu": [
+    {
+      "rank": 1,
+      "title": "红果短剧试推「1.9 元免广告 1 天」，折算每月花费近 60 元，远高其他平台，这个收费你能接受吗",
+      "url": "https://www.zhihu.com/question/2116234623311206103",
+      "hot_value": 6710000
+    },
+    {
+      "rank": 2,
+      "title": "湖北一企业拟用 AI 降低员工工作时长，称不降薪不减员，鼓励大家少工作多旅游，这个做法咋样？能长期落地吗",
+      "url": "https://www.zhihu.com/question/2115849021113775607",
+      "hot_value": 2390000
+    },
+    {
+      "rank": 3,
+      "title": "于东来称胖东来保洁月薪达到八、九千元，最低员工工资可能在六千元，为啥胖东来能给保洁开这么高的工资",
+      "url": "https://www.zhihu.com/question/2116220169064390694",
+      "hot_value": 1870000
+    },
+    {
+      "rank": 4,
+      "title": "如何评价电影《复仇者联盟 5：毁灭之日》（Avengers: Doomsday）",
+      "url": "https://www.zhihu.com/question/2115435359433769225",
+      "hot_value": 1590000
+    },
+    {
+      "rank": 5,
+      "title": "女儿高一物化学得很吃力，政史地靠听课分却挺高，我让女儿学文，老公坚决反对让学理，女儿没主意，怎么办",
+      "url": "https://www.zhihu.com/question/2113292158740572090",
+      "hot_value": 1450000
+    },
+    {
+      "rank": 6,
+      "title": "《欢迎来龙餐馆》进入 2027 奥斯卡国际影片初选短名单，你觉得最终入围的概率有多大",
+      "url": "https://www.zhihu.com/question/2116401260458988120",
+      "hot_value": 1380000
+    },
+    {
+      "rank": 7,
+      "title": "英伟达暂停对华出货 L20 、 RTX Pro 5000 等四款合规芯片，合规型号为什么也要停",
+      "url": "https://www.zhihu.com/question/2116175132351910211",
+      "hot_value": 1360000
+    },
+    {
+      "rank": 8,
+      "title": "媒体四问「濒死病猪宰销」事件，为何能获得合格证，早就有人曝光为什么没有彻查，暴露出了背后哪些问题",
+      "url": "https://www.zhihu.com/question/2116212930073191320",
+      "hot_value": 1340000
+    },
+    {
+      "rank": 9,
+      "title": "《复联 5》首波口碑释出，疑似反馈不佳，如果口碑崩溃，对该片票房和漫威的未来会有何影响",
+      "url": "https://www.zhihu.com/question/2116224957357282946",
+      "hot_value": 1330000
+    },
+    {
+      "rank": 10,
+      "title": "马丽艾伦魏翔都是好演员，为何离了沈腾票房就是不行",
+      "url": "https://www.zhihu.com/question/2022350806599434830",
+      "hot_value": 1330000
+    },
+    {
+      "rank": 11,
+      "title": "怎么看待 deepseek v4.1 flash 1214 在 AA 榜单拿下 41 分？符合你心理预期吗",
+      "url": "https://www.zhihu.com/question/2116459641458668892",
+      "hot_value": 1320000
+    },
+    {
+      "rank": 12,
+      "title": "意大利乒乓球教练撰文分析国乒，里面提到中国队的技术落后，和无法享受比赛背后的心理问题，对此你怎么看",
+      "url": "https://www.zhihu.com/question/2116134059453837721",
+      "hot_value": 1320000
+    },
+    {
+      "rank": 13,
+      "title": "如何看待反霸凌被羁押 336 天无罪释放的当事人，拒绝检察院「先表态接受」的迟到道歉",
+      "url": "https://www.zhihu.com/question/2116082185757316699",
+      "hot_value": 1320000
+    },
+    {
+      "rank": 14,
+      "title": "那些听起来高大上的营销黑话，究竟是真技术、真升级，还是换个说法让消费者多花钱",
+      "url": "https://www.zhihu.com/roundtable/2026jmyxhh",
+      "hot_value": 1320000
+    },
+    {
+      "rank": 15,
+      "title": "5090 显卡从 4 万多跌至 2 万 8，中端显卡普遍降价 2000 元，现在适合入手显卡吗",
+      "url": "https://www.zhihu.com/question/2108245176665760611",
+      "hot_value": 1320000
+    }
+  ],
+  "hackernews": [
+    {
+      "rank": 1,
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "score": 499,
+      "author": "zdw",
+      "comments": 102,
+      "hn_url": "https://news.ycombinator.com/item?id=50912948"
+    },
+    {
+      "rank": 2,
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "score": 2032,
+      "author": "edent",
+      "comments": 1045,
+      "hn_url": "https://news.ycombinator.com/item?id=50906571"
+    },
+    {
+      "rank": 3,
+      "title": "OpenPilot 1.0",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "score": 759,
+      "author": "aghuang",
+      "comments": 291,
+      "hn_url": "https://news.ycombinator.com/item?id=50909348"
+    },
+    {
+      "rank": 4,
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "score": 363,
+      "author": "sklargh",
+      "comments": 103,
+      "hn_url": "https://news.ycombinator.com/item?id=50910525"
+    },
+    {
+      "rank": 5,
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "score": 127,
+      "author": "notfried",
+      "comments": 82,
+      "hn_url": "https://news.ycombinator.com/item?id=50914441"
+    },
+    {
+      "rank": 6,
+      "title": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "score": 346,
+      "author": "ravenical",
+      "comments": 101,
+      "hn_url": "https://news.ycombinator.com/item?id=50911482"
+    },
+    {
+      "rank": 7,
+      "title": "Way faster lossless compression with LLMs",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "score": 98,
+      "author": "fzliu",
+      "comments": 34,
+      "hn_url": "https://news.ycombinator.com/item?id=50913660"
+    },
+    {
+      "rank": 8,
+      "title": "The 'magical' Shell history: Atuin",
+      "url": "https://swissmakers.ch/en/shell-history-atuin/",
+      "score": 29,
+      "author": "ankitg12",
+      "comments": 7,
+      "hn_url": "https://news.ycombinator.com/item?id=50900295"
+    },
+    {
+      "rank": 9,
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "score": 653,
+      "author": "blueSky1989",
+      "comments": 240,
+      "hn_url": "https://news.ycombinator.com/item?id=50913048"
+    },
+    {
+      "rank": 10,
+      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+      "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+      "score": 40,
+      "author": "vedanshbhartia",
+      "comments": 12,
+      "hn_url": "https://news.ycombinator.com/item?id=50914594"
+    },
+    {
+      "rank": 11,
+      "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+      "url": "https://sparkyniner.github.io/undertone/",
+      "score": 23,
+      "author": "1sairajbalaji",
+      "comments": 7,
+      "hn_url": "https://news.ycombinator.com/item?id=50914988"
+    },
+    {
+      "rank": 12,
+      "title": "Al Leong, 'Most Killed Man in Hollywood,' Dies at 74",
+      "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/12/al-leong-lethal-weapon-death/93209494007/",
+      "score": 22,
+      "author": "canucker2016",
+      "comments": 5,
+      "hn_url": "https://news.ycombinator.com/item?id=50869955"
+    },
+    {
+      "rank": 13,
+      "title": "I Don't Want to Brag but I Solved Cell Phones in the Classroom",
+      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "score": 80,
+      "author": "SLHamlet",
+      "comments": 36,
+      "hn_url": "https://news.ycombinator.com/item?id=50915069"
+    },
+    {
+      "rank": 14,
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "score": 392,
+      "author": "technics256",
+      "comments": 136,
+      "hn_url": "https://news.ycombinator.com/item?id=50905666"
+    },
+    {
+      "rank": 15,
+      "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+      "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+      "score": 92,
+      "author": "brandonb",
+      "comments": 69,
+      "hn_url": "https://news.ycombinator.com/item?id=50912733"
+    }
+  ]
+}
