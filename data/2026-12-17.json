@@ -1,0 +1,520 @@
+{
+  "github_trending": [
+    {
+      "rank": 1,
+      "title": "openai / plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "stars": "10006",
+      "stars_today": "621 stars today",
+      "language": "JavaScript"
+    },
+    {
+      "rank": 2,
+      "title": "danieldaeschle / rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "stars": "2552",
+      "stars_today": "830 stars today",
+      "language": "Rust"
+    },
+    {
+      "rank": 3,
+      "title": "heygen-com / hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "stars": "108447",
+      "stars_today": "2,126 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 4,
+      "title": "shanraisshan / claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "stars": "71192",
+      "stars_today": "899 stars today",
+      "language": "HTML"
+    },
+    {
+      "rank": 5,
+      "title": "mattpocock / skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": "349502",
+      "stars_today": "1,313 stars today",
+      "language": "Shell"
+    },
+    {
+      "rank": 6,
+      "title": "BitterSecurity / Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "stars": "17783",
+      "stars_today": "2,615 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 7,
+      "title": "Zaneris / passenger",
+      "url": "https://github.com/Zaneris/passenger",
+      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "stars": "1856",
+      "stars_today": "521 stars today",
+      "language": "C#"
+    },
+    {
+      "rank": 8,
+      "title": "horizon-rust / horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "stars": "14770",
+      "stars_today": "1,040 stars today",
+      "language": "Rust"
+    },
+    {
+      "rank": 9,
+      "title": "jamwithai / production-agentic-rag-course",
+      "url": "https://github.com/jamwithai/production-agentic-rag-course",
+      "description": "",
+      "stars": "10861",
+      "stars_today": "170 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 10,
+      "title": "vllm-project / vllm-ascend",
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "stars": "3345",
+      "stars_today": "6 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 11,
+      "title": "aquasecurity / trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "stars": "40453",
+      "stars_today": "77 stars today",
+      "language": "Go"
+    },
+    {
+      "rank": 12,
+      "title": "gofiber / fiber",
+      "url": "https://github.com/gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "stars": "40642",
+      "stars_today": "124 stars today",
+      "language": "Go"
+    }
+  ],
+  "lobsters": [],
+  "sspai": [
+    {
+      "rank": 1,
+      "title": "有关后量子加密，你值得了解的这些事广陵止息昨天 15:23会员内容",
+      "url": "https://sspai.com/prime/story/post-quantum-migration-under-the-hood",
+      "author": "广陵止息",
+      "summary": "有关后量子加密，你值得了解的这些事"
+    },
+    {
+      "rank": 2,
+      "title": "在寒冷的冬天，来一碗热乎乎的汤面吧谷丰昨天 14:47",
+      "url": "https://sspai.com/post/94969",
+      "author": "谷丰",
+      "summary": "在寒冷的冬天，来一碗热乎乎的汤面吧"
+    },
+    {
+      "rank": 3,
+      "title": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全CG艺术实验室昨天 11:08Matrix精选",
+      "url": "https://sspai.com/post/118379",
+      "author": "CG艺术实验室",
+      "summary": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全"
+    },
+    {
+      "rank": 4,
+      "title": "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等少数派编辑部昨天 09:30派早报",
+      "url": "https://sspai.com/post/120800",
+      "author": "少数派编辑部",
+      "summary": "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等"
+    },
+    {
+      "rank": 5,
+      "title": "入冬之后，哪件小物件或环境改动明显提升了你的宅家幸福感？一派讨论点击了解详情",
+      "url": "https://sspai.com/bullet/1796096727",
+      "author": "一派讨论",
+      "summary": "入冬之后，哪件小物件或环境改动明显提升了你的宅家幸福感？"
+    },
+    {
+      "rank": 6,
+      "title": "社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物Matrix机器人前天 17:03",
+      "url": "https://sspai.com/post/120727",
+      "author": "Matrix机器人",
+      "summary": "社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物"
+    },
+    {
+      "rank": 7,
+      "title": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性Vanilla前天 15:37",
+      "url": "https://sspai.com/post/120587",
+      "author": "Vanilla",
+      "summary": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性"
+    },
+    {
+      "rank": 8,
+      "title": "这个跨年夜，来贵阳和科技一起过节听歌的水獭前天 11:57",
+      "url": "https://sspai.com/post/120730",
+      "author": "听歌的水獭",
+      "summary": "这个跨年夜，来贵阳和科技一起过节"
+    },
+    {
+      "rank": 9,
+      "title": "国行 Apple 智能正式发布：这些功能已经准备好iOS 27.3 Beta 带来了姗姗来迟的国行版 Apple 智能，这些细节你值得了解。宛潼前天 10:45",
+      "url": "https://sspai.com/post/118404",
+      "author": "宛潼",
+      "summary": "国行 Apple 智能正式发布：这些功能已经准备好"
+    },
+    {
+      "rank": 10,
+      "title": "派早报：vivo 发布 vivo S70 系列新机等少数派编辑部前天 08:20派早报",
+      "url": "https://sspai.com/post/120722",
+      "author": "少数派编辑部",
+      "summary": "派早报：vivo 发布 vivo S70 系列新机等"
+    },
+    {
+      "rank": 11,
+      "title": "派评 | 近期值得关注的 App少数派编辑部12/14",
+      "url": "https://sspai.com/post/120675",
+      "author": "少数派编辑部",
+      "summary": "派评 | 近期值得关注的 App"
+    },
+    {
+      "rank": 12,
+      "title": "「年度总结季」开始了，今年最让你意外的一组使用数据是什么？一派投票点击了解详情",
+      "url": "https://sspai.com/bullet/1796096124",
+      "author": "一派投票",
+      "summary": "「年度总结季」开始了，今年最让你意外的一组使用数据是什么？"
+    }
+  ],
+  "weibo": [
+    {
+      "rank": 1,
+      "title": "台独遭当头暴击",
+      "url": "https://s.weibo.com/weibo?q=%E5%8F%B0%E7%8B%AC%E9%81%AD%E5%BD%93%E5%A4%B4%E6%9A%B4%E5%87%BB",
+      "hot_value": 50000
+    },
+    {
+      "rank": 2,
+      "title": "两场峰会中国主张如一",
+      "url": "https://s.weibo.com/weibo?q=%E4%B8%A4%E5%9C%BA%E5%B3%B0%E4%BC%9A%E4%B8%AD%E5%9B%BD%E4%B8%BB%E5%BC%A0%E5%A6%82%E4%B8%80",
+      "hot_value": 40000
+    },
+    {
+      "rank": 3,
+      "title": "甲亢哥弟弟沉迷中式零食吃不停",
+      "url": "https://s.weibo.com/weibo?q=%E7%94%B2%E4%BA%A2%E5%93%A5%E5%BC%9F%E5%BC%9F%E6%B2%89%E8%BF%B7%E4%B8%AD%E5%BC%8F%E9%9B%B6%E9%A3%9F%E5%90%83%E4%B8%8D%E5%81%9C",
+      "hot_value": 40000
+    },
+    {
+      "rank": 4,
+      "title": "复联5 滥用死亡",
+      "url": "https://s.weibo.com/weibo?q=%E5%A4%8D%E8%81%945+%E6%BB%A5%E7%94%A8%E6%AD%BB%E4%BA%A1",
+      "hot_value": 40000
+    },
+    {
+      "rank": 5,
+      "title": "向太透露霍启山娜然婚礼有几千人去",
+      "url": "https://s.weibo.com/weibo?q=%E5%90%91%E5%A4%AA%E9%80%8F%E9%9C%B2%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%A9%9A%E7%A4%BC%E6%9C%89%E5%87%A0%E5%8D%83%E4%BA%BA%E5%8E%BB",
+      "hot_value": 40000
+    },
+    {
+      "rank": 6,
+      "title": "李雪琴脸没什么变化只有身体瘦了",
+      "url": "https://s.weibo.com/weibo?q=%E6%9D%8E%E9%9B%AA%E7%90%B4%E8%84%B8%E6%B2%A1%E4%BB%80%E4%B9%88%E5%8F%98%E5%8C%96%E5%8F%AA%E6%9C%89%E8%BA%AB%E4%BD%93%E7%98%A6%E4%BA%86",
+      "hot_value": 40000
+    },
+    {
+      "rank": 7,
+      "title": "复仇者联盟5真是塑料感满满",
+      "url": "https://s.weibo.com/weibo?q=%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F5%E7%9C%9F%E6%98%AF%E5%A1%91%E6%96%99%E6%84%9F%E6%BB%A1%E6%BB%A1",
+      "hot_value": 40000
+    },
+    {
+      "rank": 8,
+      "title": "体坛超话",
+      "url": "https://s.weibo.com/weibo?q=%E4%BD%93%E5%9D%9B%E8%B6%85%E8%AF%9D",
+      "hot_value": 40000
+    },
+    {
+      "rank": 9,
+      "title": "年度精品国剧",
+      "url": "https://s.weibo.com/weibo?q=%E5%B9%B4%E5%BA%A6%E7%B2%BE%E5%93%81%E5%9B%BD%E5%89%A7",
+      "hot_value": 40000
+    },
+    {
+      "rank": 10,
+      "title": "女子带狗吃自助火锅门店永久关停",
+      "url": "https://s.weibo.com/weibo?q=%E5%A5%B3%E5%AD%90%E5%B8%A6%E7%8B%97%E5%90%83%E8%87%AA%E5%8A%A9%E7%81%AB%E9%94%85%E9%97%A8%E5%BA%97%E6%B0%B8%E4%B9%85%E5%85%B3%E5%81%9C",
+      "hot_value": 40000
+    },
+    {
+      "rank": 11,
+      "title": "33svan回应",
+      "url": "https://s.weibo.com/weibo?q=33svan%E5%9B%9E%E5%BA%94",
+      "hot_value": 40000
+    },
+    {
+      "rank": 12,
+      "title": "关晓彤被李佳琦的狗震惊了",
+      "url": "https://s.weibo.com/weibo?q=%E5%85%B3%E6%99%93%E5%BD%A4%E8%A2%AB%E6%9D%8E%E4%BD%B3%E7%90%A6%E7%9A%84%E7%8B%97%E9%9C%87%E6%83%8A%E4%BA%86",
+      "hot_value": 40000
+    },
+    {
+      "rank": 13,
+      "title": "外卖员回应雪天别点外卖",
+      "url": "https://s.weibo.com/weibo?q=%E5%A4%96%E5%8D%96%E5%91%98%E5%9B%9E%E5%BA%94%E9%9B%AA%E5%A4%A9%E5%88%AB%E7%82%B9%E5%A4%96%E5%8D%96",
+      "hot_value": 40000
+    },
+    {
+      "rank": 14,
+      "title": "3纯",
+      "url": "https://s.weibo.com/weibo?q=3%E7%BA%AF",
+      "hot_value": 30000
+    },
+    {
+      "rank": 15,
+      "title": "博主晒百万捐款截图实际捐一毛",
+      "url": "https://s.weibo.com/weibo?q=%E5%8D%9A%E4%B8%BB%E6%99%92%E7%99%BE%E4%B8%87%E6%8D%90%E6%AC%BE%E6%88%AA%E5%9B%BE%E5%AE%9E%E9%99%85%E6%8D%90%E4%B8%80%E6%AF%9B",
+      "hot_value": 30000
+    }
+  ],
+  "zhihu": [
+    {
+      "rank": 1,
+      "title": "G20 晚宴以蟹肉、牛柳配海鲈鱼、苹果甜点等菜品招待各国领导人，如何评价这份菜单？菜品搭配有哪些讲究",
+      "url": "https://www.zhihu.com/question/2116267446273438189",
+      "hot_value": 10200000
+    },
+    {
+      "rank": 2,
+      "title": "网红白虎「宫百万」在乌克兰遭举报带走，主人称后续可能把老虎带回中国，具体情况如何？带回中国可行吗",
+      "url": "https://www.zhihu.com/question/2116576005494137742",
+      "hot_value": 5500000
+    },
+    {
+      "rank": 3,
+      "title": "武汉这轮暴雪为什么下得又急又大",
+      "url": "https://www.zhihu.com/question/2116110195482943765",
+      "hot_value": 2800000
+    },
+    {
+      "rank": 4,
+      "title": "马斯克旗下 Grok 被指生成儿童性虐待及深度伪造色情内容，SpaceX 被起诉，股价跳水，具体情况如何",
+      "url": "https://www.zhihu.com/question/2108924074198033851",
+      "hot_value": 2400000
+    },
+    {
+      "rank": 5,
+      "title": "如何看待《复仇者联盟 5》豆瓣开分 6.3，系列最低，高了还是低了？实至名归吗",
+      "url": "https://www.zhihu.com/question/2116605824663556729",
+      "hot_value": 2380000
+    },
+    {
+      "rank": 6,
+      "title": "特朗普表示美方对台政策不变，不支持台湾地区领导人的想法和举动，如何理解这一表态",
+      "url": "https://www.zhihu.com/question/2116511518892356897",
+      "hot_value": 1850000
+    },
+    {
+      "rank": 7,
+      "title": "如何评价刚发布的 GPT（Skydive）在具身智能上展现出惊人的 zero-shot 泛化能力",
+      "url": "https://www.zhihu.com/question/2116227615560299565",
+      "hot_value": 1570000
+    },
+    {
+      "rank": 8,
+      "title": "怎样看待一年多内充电宝已迎三次标准变化，成了「年抛」，消费者只能被迫反复买单？商家该负责售后吗",
+      "url": "https://www.zhihu.com/question/2116285932609594302",
+      "hot_value": 1540000
+    },
+    {
+      "rank": 9,
+      "title": "如何评价《复仇者联盟 5》中的雷神",
+      "url": "https://www.zhihu.com/question/2116521912100844593",
+      "hot_value": 1320000
+    },
+    {
+      "rank": 10,
+      "title": "澳大利亚央行抛售 36 吨黄金，接近该行黄金持仓总量的一半，释放了什么信号",
+      "url": "https://www.zhihu.com/question/2116188993637332476",
+      "hot_value": 1310000
+    },
+    {
+      "rank": 11,
+      "title": "DeepSeek 逼近 500 tokens/s，人眼根本读不了这么快，大模型继续提速究竟有什么意义",
+      "url": "https://www.zhihu.com/question/2116243809835152317",
+      "hot_value": 1310000
+    },
+    {
+      "rank": 12,
+      "title": "莆田马拉松赛前 5 天封路被指扰民影响送娃上学，赛事管制该如何平衡办赛和民生需求",
+      "url": "https://www.zhihu.com/question/2116254490034697878",
+      "hot_value": 1170000
+    },
+    {
+      "rank": 13,
+      "title": "问界新 M7 上市 1 小时大定突破 5800 台，该车型热销的核心原因是什么",
+      "url": "https://www.zhihu.com/question/2116284249565294788",
+      "hot_value": 1110000
+    },
+    {
+      "rank": 14,
+      "title": "如何看待《原神》7.3 版本剧情",
+      "url": "https://www.zhihu.com/question/2116498720195986858",
+      "hot_value": 1010000
+    },
+    {
+      "rank": 15,
+      "title": "怎么看待 deepseek v4.1 flash 1214 在 AA 榜单拿下 41 分？符合你心理预期吗",
+      "url": "https://www.zhihu.com/question/2116459641458668892",
+      "hot_value": 960000
+    }
+  ],
+  "hackernews": [
+    {
+      "rank": 1,
+      "title": "The end of Anna's Archive",
+      "url": "https://annas-archive.gl/",
+      "score": 1517,
+      "author": "jarboot",
+      "comments": 347,
+      "hn_url": "https://news.ycombinator.com/item?id=50924202"
+    },
+    {
+      "rank": 2,
+      "title": "Own Your Phone Initiative",
+      "url": "https://www.ownyourphone.org/",
+      "score": 313,
+      "author": "todsacerdoti",
+      "comments": 89,
+      "hn_url": "https://news.ycombinator.com/item?id=50925154"
+    },
+    {
+      "rank": 3,
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "score": 132,
+      "author": "acossta",
+      "comments": 45,
+      "hn_url": "https://news.ycombinator.com/item?id=50925298"
+    },
+    {
+      "rank": 4,
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "score": 197,
+      "author": "MrFinch",
+      "comments": 62,
+      "hn_url": "https://news.ycombinator.com/item?id=50924548"
+    },
+    {
+      "rank": 5,
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "score": 153,
+      "author": "wondersky",
+      "comments": 44,
+      "hn_url": "https://news.ycombinator.com/item?id=50923985"
+    },
+    {
+      "rank": 6,
+      "title": "They're Made Out of Meat (1991)",
+      "url": "https://web.mit.edu/people/dpolicar/writing/prose/text/thinkingMeat.html",
+      "score": 38,
+      "author": "avgarrison",
+      "comments": 5,
+      "hn_url": "https://news.ycombinator.com/item?id=50926329"
+    },
+    {
+      "rank": 7,
+      "title": "AI undermines decades of research on effective problem solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "score": 272,
+      "author": "eigenBasis",
+      "comments": 117,
+      "hn_url": "https://news.ycombinator.com/item?id=50921804"
+    },
+    {
+      "rank": 8,
+      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+      "score": 84,
+      "author": "throwway262515",
+      "comments": 37,
+      "hn_url": "https://news.ycombinator.com/item?id=50924467"
+    },
+    {
+      "rank": 9,
+      "title": "Muse Ember 1.1",
+      "url": "https://dev.meta.ai/models/muse-ember",
+      "score": 46,
+      "author": "nthypes",
+      "comments": 16,
+      "hn_url": "https://news.ycombinator.com/item?id=50925648"
+    },
+    {
+      "rank": 10,
+      "title": "Xorg-Server 26.1.0",
+      "url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
+      "score": 66,
+      "author": "marmight",
+      "comments": 9,
+      "hn_url": "https://news.ycombinator.com/item?id=50925118"
+    },
+    {
+      "rank": 11,
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "score": 372,
+      "author": "frizlab",
+      "comments": 155,
+      "hn_url": "https://news.ycombinator.com/item?id=50920167"
+    },
+    {
+      "rank": 12,
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "score": 354,
+      "author": "alfanick",
+      "comments": 96,
+      "hn_url": "https://news.ycombinator.com/item?id=50920909"
+    },
+    {
+      "rank": 13,
+      "title": "ClickHouse: Add the `KDB` table engine and the `kdb` table function",
+      "url": "https://github.com/ClickHouse/ClickHouse/pull/140426",
+      "score": 19,
+      "author": "tosh",
+      "comments": 3,
+      "hn_url": "https://news.ycombinator.com/item?id=50924795"
+    },
+    {
+      "rank": 14,
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "score": 581,
+      "author": "acossta",
+      "comments": 277,
+      "hn_url": "https://news.ycombinator.com/item?id=50921547"
+    },
+    {
+      "rank": 15,
+      "title": "SDR32 – A Modern RTL-SDR Alternative",
+      "url": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
+      "score": 86,
+      "author": "zdw",
+      "comments": 25,
+      "hn_url": "https://news.ycombinator.com/item?id=50923155"
+    }
+  ]
+}
