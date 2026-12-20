@@ -1,0 +1,538 @@
+{
+  "github_trending": [
+    {
+      "rank": 1,
+      "title": "google / GNM",
+      "url": "https://github.com/google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "stars": "3876",
+      "stars_today": "1,241 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 2,
+      "title": "HiveForensics-AI / knolo-core",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "stars": "697",
+      "stars_today": "326 stars today",
+      "language": "JavaScript"
+    },
+    {
+      "rank": 3,
+      "title": "Leonxlnx / cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "stars": "6481",
+      "stars_today": "1,368 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 4,
+      "title": "ag-ui-protocol / ag-ui",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "stars": "23237",
+      "stars_today": "91 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 5,
+      "title": "1jehuang / jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "stars": "22958",
+      "stars_today": "180 stars today",
+      "language": "Rust"
+    },
+    {
+      "rank": 6,
+      "title": "antirez / ds4",
+      "url": "https://github.com/antirez/ds4",
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "stars": "24995",
+      "stars_today": "202 stars today",
+      "language": "C"
+    },
+    {
+      "rank": 7,
+      "title": "sickn33 / agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "stars": "52603",
+      "stars_today": "613 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 8,
+      "title": "google-research / harness2",
+      "url": "https://github.com/google-research/harness2",
+      "description": "",
+      "stars": "30738",
+      "stars_today": "357 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 9,
+      "title": "SnailSploit / Claude-Red",
+      "url": "https://github.com/SnailSploit/Claude-Red",
+      "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+      "stars": "12832",
+      "stars_today": "191 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 10,
+      "title": "fastrepl / anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "stars": "11528",
+      "stars_today": "532 stars today",
+      "language": "Rust"
+    },
+    {
+      "rank": 11,
+      "title": "immich-app / immich",
+      "url": "https://github.com/immich-app/immich",
+      "description": "High performance self-hosted photo and video management solution.",
+      "stars": "122803",
+      "stars_today": "684 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 12,
+      "title": "openhackai / OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "stars": "2676",
+      "stars_today": "512 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 13,
+      "title": "ZigZagBoi1 / V14.00-v14.23-Research",
+      "url": "https://github.com/ZigZagBoi1/V14.00-v14.23-Research",
+      "description": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
+      "stars": "898",
+      "stars_today": "42 stars today",
+      "language": "Assembly"
+    },
+    {
+      "rank": 14,
+      "title": "debpalash / VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "stars": "131112",
+      "stars_today": "656 stars today",
+      "language": "Python"
+    }
+  ],
+  "lobsters": [],
+  "sspai": [
+    {
+      "rank": 1,
+      "title": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点少数派编辑部前天 21:00",
+      "url": "https://sspai.com/post/121048",
+      "author": "少数派编辑部",
+      "summary": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点"
+    },
+    {
+      "rank": 2,
+      "title": "装了啥：少数派编辑部的年度应用少数派编辑部前天 15:59会员内容",
+      "url": "https://sspai.com/prime/story/zhuanglesha-261219",
+      "author": "少数派编辑部",
+      "summary": "装了啥：少数派编辑部的年度应用"
+    },
+    {
+      "rank": 3,
+      "title": "中国古代寺庙认神指南中天与大瓶子前天 15:45",
+      "url": "https://sspai.com/post/119975",
+      "author": "中天与大瓶子",
+      "summary": "中国古代寺庙认神指南"
+    },
+    {
+      "rank": 4,
+      "title": "本周看什么 | 最近值得一看的 9 部作品少数派编辑部12/18",
+      "url": "https://sspai.com/post/120995",
+      "author": "少数派编辑部",
+      "summary": "本周看什么 | 最近值得一看的 9 部作品"
+    },
+    {
+      "rank": 5,
+      "title": "2026 年你在 AI 上花了多少钱？一派投票点击了解详情",
+      "url": "https://sspai.com/bullet/657",
+      "author": "一派投票",
+      "summary": "2026 年你在 AI 上花了多少钱？"
+    },
+    {
+      "rank": 6,
+      "title": "具透 Plus：近期你可能感兴趣的小众硬件和外设北鸮12/18会员内容",
+      "url": "https://sspai.com/prime/story/inside-release-notes-261218",
+      "author": "北鸮",
+      "summary": "具透 Plus：近期你可能感兴趣的小众硬件和外设"
+    },
+    {
+      "rank": 7,
+      "title": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：LokeyKianuni12/18Matrix精选",
+      "url": "https://sspai.com/post/119798",
+      "author": "Kianuni",
+      "summary": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey"
+    },
+    {
+      "rank": 8,
+      "title": "11月音乐精选：听这6张专辑，开启新的缘分麻乐12/18",
+      "url": "https://sspai.com/post/120946",
+      "author": "麻乐",
+      "summary": "11月音乐精选：听这6张专辑，开启新的缘分"
+    },
+    {
+      "rank": 9,
+      "title": "派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等少数派编辑部12/18派早报",
+      "url": "https://sspai.com/post/120954",
+      "author": "少数派编辑部",
+      "summary": "派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等"
+    },
+    {
+      "rank": 10,
+      "title": "你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧Tp12/17",
+      "url": "https://sspai.com/post/99910",
+      "author": "Tp",
+      "summary": "你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧"
+    },
+    {
+      "rank": 11,
+      "title": "淘宝开店两年多，我开始用 AI 打理自己的生意老木曾雪菜12/17Matrix精选",
+      "url": "https://sspai.com/post/120090",
+      "author": "老木曾雪菜",
+      "summary": "淘宝开店两年多，我开始用 AI 打理自己的生意"
+    },
+    {
+      "rank": 12,
+      "title": "入冬之后，哪件小物件或环境改动明显提升了你的宅家幸福感？一派讨论点击了解详情",
+      "url": "https://sspai.com/bullet/1796096727",
+      "author": "一派讨论",
+      "summary": "入冬之后，哪件小物件或环境改动明显提升了你的宅家幸福感？"
+    }
+  ],
+  "weibo": [
+    {
+      "rank": 1,
+      "title": "十日终焉",
+      "url": "https://s.weibo.com/weibo?q=%E5%8D%81%E6%97%A5%E7%BB%88%E7%84%89",
+      "hot_value": 530000
+    },
+    {
+      "rank": 2,
+      "title": "持续筑牢农业农村发展基础",
+      "url": "https://s.weibo.com/weibo?q=%E6%8C%81%E7%BB%AD%E7%AD%91%E7%89%A2%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E5%8F%91%E5%B1%95%E5%9F%BA%E7%A1%80",
+      "hot_value": 530000
+    },
+    {
+      "rank": 3,
+      "title": "沈腾黄景瑜知道自己闯祸了吗",
+      "url": "https://s.weibo.com/weibo?q=%E6%B2%88%E8%85%BE%E9%BB%84%E6%99%AF%E7%91%9C%E7%9F%A5%E9%81%93%E8%87%AA%E5%B7%B1%E9%97%AF%E7%A5%B8%E4%BA%86%E5%90%97",
+      "hot_value": 520000
+    },
+    {
+      "rank": 4,
+      "title": "考研",
+      "url": "https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94",
+      "hot_value": 520000
+    },
+    {
+      "rank": 5,
+      "title": "林允摔倒台下艺人的反应",
+      "url": "https://s.weibo.com/weibo?q=%E6%9E%97%E5%85%81%E6%91%94%E5%80%92%E5%8F%B0%E4%B8%8B%E8%89%BA%E4%BA%BA%E7%9A%84%E5%8F%8D%E5%BA%94",
+      "hot_value": 520000
+    },
+    {
+      "rank": 6,
+      "title": "男子酒后报警谎称杀了100多人被拘5天",
+      "url": "https://s.weibo.com/weibo?q=%E7%94%B7%E5%AD%90%E9%85%92%E5%90%8E%E6%8A%A5%E8%AD%A6%E8%B0%8E%E7%A7%B0%E6%9D%80%E4%BA%86100%E5%A4%9A%E4%BA%BA%E8%A2%AB%E6%8B%985%E5%A4%A9",
+      "hot_value": 510000
+    },
+    {
+      "rank": 7,
+      "title": "87版红楼梦晴雯扮演者去世",
+      "url": "https://s.weibo.com/weibo?q=87%E7%89%88%E7%BA%A2%E6%A5%BC%E6%A2%A6%E6%99%B4%E9%9B%AF%E6%89%AE%E6%BC%94%E8%80%85%E5%8E%BB%E4%B8%96",
+      "hot_value": 510000
+    },
+    {
+      "rank": 8,
+      "title": "特朗普夫人发G20合影高市只露头发",
+      "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E5%A4%AB%E4%BA%BA%E5%8F%91G20%E5%90%88%E5%BD%B1%E9%AB%98%E5%B8%82%E5%8F%AA%E9%9C%B2%E5%A4%B4%E5%8F%91",
+      "hot_value": 510000
+    },
+    {
+      "rank": 9,
+      "title": "吴小姐韩代发文",
+      "url": "https://s.weibo.com/weibo?q=%E5%90%B4%E5%B0%8F%E5%A7%90%E9%9F%A9%E4%BB%A3%E5%8F%91%E6%96%87",
+      "hot_value": 510000
+    },
+    {
+      "rank": 10,
+      "title": "Anthropic引众怒",
+      "url": "https://s.weibo.com/weibo?q=Anthropic%E5%BC%95%E4%BC%97%E6%80%92",
+      "hot_value": 500000
+    },
+    {
+      "rank": 11,
+      "title": "PEL 领域",
+      "url": "https://s.weibo.com/weibo?q=PEL+%E9%A2%86%E5%9F%9F",
+      "hot_value": 500000
+    },
+    {
+      "rank": 12,
+      "title": "孙千走得太好看了",
+      "url": "https://s.weibo.com/weibo?q=%E5%AD%99%E5%8D%83%E8%B5%B0%E5%BE%97%E5%A4%AA%E5%A5%BD%E7%9C%8B%E4%BA%86",
+      "hot_value": 490000
+    },
+    {
+      "rank": 13,
+      "title": "2026星光大赏VIP之星",
+      "url": "https://s.weibo.com/weibo?q=2026%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8FVIP%E4%B9%8B%E6%98%9F",
+      "hot_value": 490000
+    },
+    {
+      "rank": 14,
+      "title": "胡先煦截爆星光小赏",
+      "url": "https://s.weibo.com/weibo?q=%E8%83%A1%E5%85%88%E7%85%A6%E6%88%AA%E7%88%86%E6%98%9F%E5%85%89%E5%B0%8F%E8%B5%8F",
+      "hot_value": 490000
+    },
+    {
+      "rank": 15,
+      "title": "花稚",
+      "url": "https://s.weibo.com/weibo?q=%E8%8A%B1%E7%A8%9A",
+      "hot_value": 450000
+    }
+  ],
+  "zhihu": [
+    {
+      "rank": 1,
+      "title": "如何看待 Blacklight 对中国工程院院士、清华信息科学技术学院院长戴琼海团队论文的造假质疑",
+      "url": "https://www.zhihu.com/question/2117593105037893837",
+      "hot_value": 17600000
+    },
+    {
+      "rank": 2,
+      "title": "DeepSeek 3FS 出来了，大伙咋评价",
+      "url": "https://www.zhihu.com/question/2117401071240990943",
+      "hot_value": 6090000
+    },
+    {
+      "rank": 3,
+      "title": "现在怎么没有 C919 的消息了",
+      "url": "https://www.zhihu.com/question/2116273621509337573",
+      "hot_value": 4360000
+    },
+    {
+      "rank": 4,
+      "title": "郭帆透露《流浪地球 3》还在赶工，此前发布的为正片片段，最晚上映前 11 天必须交片，这么赶吗",
+      "url": "https://www.zhihu.com/question/2117440171943663079",
+      "hot_value": 2770000
+    },
+    {
+      "rank": 5,
+      "title": "如何评价托比版蜘蛛侠在《复仇者联盟 5》中的谢幕？是否有复活的可能",
+      "url": "https://www.zhihu.com/question/2116950676517413877",
+      "hot_value": 1790000
+    },
+    {
+      "rank": 6,
+      "title": "有没有大佬能预测一下 3 年后的 AI",
+      "url": "https://www.zhihu.com/question/2103450588117726759",
+      "hot_value": 1680000
+    },
+    {
+      "rank": 7,
+      "title": "日本上空出现大量乌鸦，网友惊叹宛如末日，可能是受前几日北海道地震影响吗？乌鸦聚群可能还出于哪些原因",
+      "url": "https://www.zhihu.com/question/2117885096623727917",
+      "hot_value": 1660000
+    },
+    {
+      "rank": 8,
+      "title": "如何评价智谱预计将在 12 月推出约 3 万亿参数的 GLM-5.5",
+      "url": "https://www.zhihu.com/question/2108247722511943426",
+      "hot_value": 1520000
+    },
+    {
+      "rank": 9,
+      "title": "即将年满 42 岁的詹姆斯在 76 人还能高效砍下 21+7+6，他靠什么保持这种竞技状态",
+      "url": "https://www.zhihu.com/question/2117340632666657137",
+      "hot_value": 1490000
+    },
+    {
+      "rank": 10,
+      "title": "卢特尼克在国会接受质询后英伟达股价大涨，后续还将面临哪些监管与调查约束",
+      "url": "https://www.zhihu.com/question/2117507541655610897",
+      "hot_value": 1470000
+    },
+    {
+      "rank": 11,
+      "title": "高校要求学生直播带货到晚 10 点，这种「教学改革」真能学到知识吗？会带来哪些问题",
+      "url": "https://www.zhihu.com/question/2117712232524014122",
+      "hot_value": 1450000
+    },
+    {
+      "rank": 12,
+      "title": "歼 -20A 完成无战机实现过的垂直环形机动，该动作实战价值体现在哪些方面",
+      "url": "https://www.zhihu.com/question/2116598015242913551",
+      "hot_value": 1250000
+    },
+    {
+      "rank": 13,
+      "title": "AI 视频对日本动漫的冲击到底有多大",
+      "url": "https://www.zhihu.com/question/2117269577369391381",
+      "hot_value": 1050000
+    },
+    {
+      "rank": 14,
+      "title": "如果太阳熄灭 1 秒钟的话，地球上会在 8 分 20 秒后黑一秒钟吗",
+      "url": "https://www.zhihu.com/question/2116914100223604266",
+      "hot_value": 910000
+    },
+    {
+      "rank": 15,
+      "title": "《三十而已》第二十九集中小镇上的小张主任和王漫妮在现实相亲界中谁更吃香",
+      "url": "https://www.zhihu.com/question/411277374",
+      "hot_value": 830000
+    }
+  ],
+  "hackernews": [
+    {
+      "rank": 1,
+      "title": "It's already too late",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+      "score": 369,
+      "author": "aghuang",
+      "comments": 335,
+      "hn_url": "https://news.ycombinator.com/item?id=50978627"
+    },
+    {
+      "rank": 2,
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "score": 284,
+      "author": "johndamaia",
+      "comments": 147,
+      "hn_url": "https://news.ycombinator.com/item?id=50975131"
+    },
+    {
+      "rank": 3,
+      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+      "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+      "score": 16,
+      "author": "giuliomagnifico",
+      "comments": 8,
+      "hn_url": "https://news.ycombinator.com/item?id=50978800"
+    },
+    {
+      "rank": 4,
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "score": 1061,
+      "author": "ashbreaker",
+      "comments": 443,
+      "hn_url": "https://news.ycombinator.com/item?id=50976255"
+    },
+    {
+      "rank": 5,
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "score": 425,
+      "author": "colinmcd",
+      "comments": 111,
+      "hn_url": "https://news.ycombinator.com/item?id=50974454"
+    },
+    {
+      "rank": 6,
+      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+      "score": 31,
+      "author": "wallflower",
+      "comments": 6,
+      "hn_url": "https://news.ycombinator.com/item?id=50977830"
+    },
+    {
+      "rank": 7,
+      "title": "Moral Deskilling: How AI Weakens the People Who Decide",
+      "url": "https://smarterarticles.co.uk/moral-deskilling-how-ai-quietly-weakens-the-people-who-decide",
+      "score": 10,
+      "author": "dxs",
+      "comments": 2,
+      "hn_url": "https://news.ycombinator.com/item?id=50979008"
+    },
+    {
+      "rank": 8,
+      "title": "Rome: Rise and Fall – A new C64 strategy game",
+      "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
+      "score": 111,
+      "author": "ibobev",
+      "comments": 30,
+      "hn_url": "https://news.ycombinator.com/item?id=50937697"
+    },
+    {
+      "rank": 9,
+      "title": "We Still Need to Memorise",
+      "url": "https://www.dcaulfield.com/memorisation-chatgpt",
+      "score": 215,
+      "author": "cauliflower99",
+      "comments": 82,
+      "hn_url": "https://news.ycombinator.com/item?id=50945257"
+    },
+    {
+      "rank": 10,
+      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+      "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
+      "score": 74,
+      "author": "moyer",
+      "comments": 9,
+      "hn_url": "https://news.ycombinator.com/item?id=50965179"
+    },
+    {
+      "rank": 11,
+      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+      "url": "https://mightycamera.com/pro",
+      "score": 145,
+      "author": "asadm",
+      "comments": 46,
+      "hn_url": "https://news.ycombinator.com/item?id=50939404"
+    },
+    {
+      "rank": 12,
+      "title": "40C3 – Schedule Calendar",
+      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+      "score": 139,
+      "author": "qwertox",
+      "comments": 19,
+      "hn_url": "https://news.ycombinator.com/item?id=50975293"
+    },
+    {
+      "rank": 13,
+      "title": "What if the genie helped us experience beauty in code?",
+      "url": "https://newsletter.kentbeck.com/p/human-need-beauty",
+      "score": 22,
+      "author": "KentBeck",
+      "comments": 4,
+      "hn_url": "https://news.ycombinator.com/item?id=50940676"
+    },
+    {
+      "rank": 14,
+      "title": "The next version of Bluetooth will stream video",
+      "url": "https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/",
+      "score": 17,
+      "author": "DamnInteresting",
+      "comments": 6,
+      "hn_url": "https://news.ycombinator.com/item?id=50960527"
+    },
+    {
+      "rank": 15,
+      "title": "Was It Picasso's Work? Is It Yours?",
+      "url": "https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours",
+      "score": 31,
+      "author": "shagie",
+      "comments": 12,
+      "hn_url": "https://news.ycombinator.com/item?id=50945998"
+    }
+  ]
+}
