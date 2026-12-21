@@ -1,0 +1,547 @@
+{
+  "github_trending": [
+    {
+      "rank": 1,
+      "title": "Leonxlnx / cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "stars": "8681",
+      "stars_today": "1,919 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 2,
+      "title": "google / GNM",
+      "url": "https://github.com/google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "stars": "6441",
+      "stars_today": "1,826 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 3,
+      "title": "openhackai / OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "stars": "3980",
+      "stars_today": "1,189 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 4,
+      "title": "debpalash / VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "stars": "133011",
+      "stars_today": "1,738 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 5,
+      "title": "fastrepl / anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "stars": "12463",
+      "stars_today": "791 stars today",
+      "language": "Rust"
+    },
+    {
+      "rank": 6,
+      "title": "HKUDS / Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "stars": "41636",
+      "stars_today": "302 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 7,
+      "title": "NVIDIA / garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "stars": "11803",
+      "stars_today": "647 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 8,
+      "title": "scenario-labs / skills",
+      "url": "https://github.com/scenario-labs/skills",
+      "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+      "stars": "5615",
+      "stars_today": "102 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 9,
+      "title": "affaan-m / ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": "326249",
+      "stars_today": "605 stars today",
+      "language": "JavaScript"
+    },
+    {
+      "rank": 10,
+      "title": "1jehuang / jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "stars": "23400",
+      "stars_today": "454 stars today",
+      "language": "Rust"
+    },
+    {
+      "rank": 11,
+      "title": "HuskerMinion / techo5",
+      "url": "https://github.com/HuskerMinion/techo5",
+      "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+      "stars": "1681",
+      "stars_today": "158 stars today",
+      "language": "Go"
+    },
+    {
+      "rank": 12,
+      "title": "HiveForensics-AI / knolo-core",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "stars": "1159",
+      "stars_today": "471 stars today",
+      "language": "JavaScript"
+    },
+    {
+      "rank": 13,
+      "title": "deepseek-ai / 3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "stars": "11553",
+      "stars_today": "482 stars today",
+      "language": "C++"
+    },
+    {
+      "rank": 14,
+      "title": "ZhuLinsen / daily_stock_analysis",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "stars": "78094",
+      "stars_today": "110 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 15,
+      "title": "MengTo / Skills",
+      "url": "https://github.com/MengTo/Skills",
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "stars": "12307",
+      "stars_today": "550 stars today",
+      "language": "HTML"
+    }
+  ],
+  "lobsters": [],
+  "sspai": [
+    {
+      "rank": 1,
+      "title": "派评 | 近期值得关注的 App少数派编辑部昨天 17:29",
+      "url": "https://sspai.com/post/121178",
+      "author": "少数派编辑部",
+      "summary": "派评 | 近期值得关注的 App"
+    },
+    {
+      "rank": 2,
+      "title": "尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家manman昨天 14:57",
+      "url": "https://sspai.com/post/120733",
+      "author": "manman",
+      "summary": "尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家"
+    },
+    {
+      "rank": 3,
+      "title": "一起盘算盘算，2026 到底哪家盘划算？大大大K昨天 11:30",
+      "url": "https://sspai.com/post/121117",
+      "author": "大大大K",
+      "summary": "一起盘算盘算，2026 到底哪家盘划算？"
+    },
+    {
+      "rank": 4,
+      "title": "派早报：Anthropic 宣布扩大 Claude 安全限制少数派编辑部昨天 07:11派早报",
+      "url": "https://sspai.com/post/121121",
+      "author": "少数派编辑部",
+      "summary": "派早报：Anthropic 宣布扩大 Claude 安全限制"
+    },
+    {
+      "rank": 5,
+      "title": "2026 年你在 AI 上花了多少钱？一派投票点击了解详情",
+      "url": "https://sspai.com/bullet/1797225563",
+      "author": "一派投票",
+      "summary": "2026 年你在 AI 上花了多少钱？"
+    },
+    {
+      "rank": 6,
+      "title": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点少数派编辑部12/19",
+      "url": "https://sspai.com/post/121048",
+      "author": "少数派编辑部",
+      "summary": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点"
+    },
+    {
+      "rank": 7,
+      "title": "装了啥：少数派编辑部的年度应用少数派编辑部12/19会员内容",
+      "url": "https://sspai.com/prime/story/zhuanglesha-261219",
+      "author": "少数派编辑部",
+      "summary": "装了啥：少数派编辑部的年度应用"
+    },
+    {
+      "rank": 8,
+      "title": "中国古代寺庙认神指南中天与大瓶子12/19",
+      "url": "https://sspai.com/post/119975",
+      "author": "中天与大瓶子",
+      "summary": "中国古代寺庙认神指南"
+    },
+    {
+      "rank": 9,
+      "title": "本周看什么 | 最近值得一看的 9 部作品少数派编辑部12/18",
+      "url": "https://sspai.com/post/120995",
+      "author": "少数派编辑部",
+      "summary": "本周看什么 | 最近值得一看的 9 部作品"
+    },
+    {
+      "rank": 10,
+      "title": "具透 Plus：近期你可能感兴趣的小众硬件和外设北鸮12/18会员内容",
+      "url": "https://sspai.com/prime/story/inside-release-notes-261218",
+      "author": "北鸮",
+      "summary": "具透 Plus：近期你可能感兴趣的小众硬件和外设"
+    },
+    {
+      "rank": 11,
+      "title": "入冬之后，哪件小物件或环境改动明显提升了你的宅家幸福感？一派讨论点击了解详情",
+      "url": "https://sspai.com/bullet/1796096727",
+      "author": "一派讨论",
+      "summary": "入冬之后，哪件小物件或环境改动明显提升了你的宅家幸福感？"
+    },
+    {
+      "rank": 12,
+      "title": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：LokeyKianuni12/18Matrix精选",
+      "url": "https://sspai.com/post/119798",
+      "author": "Kianuni",
+      "summary": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey"
+    }
+  ],
+  "weibo": [
+    {
+      "rank": 1,
+      "title": "DeepSeek将向普通用户收费",
+      "url": "https://s.weibo.com/weibo?q=DeepSeek%E5%B0%86%E5%90%91%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E6%94%B6%E8%B4%B9",
+      "hot_value": 90000
+    },
+    {
+      "rank": 2,
+      "title": "震区受灾群众陆续入住安置点",
+      "url": "https://s.weibo.com/weibo?q=%E9%9C%87%E5%8C%BA%E5%8F%97%E7%81%BE%E7%BE%A4%E4%BC%97%E9%99%86%E7%BB%AD%E5%85%A5%E4%BD%8F%E5%AE%89%E7%BD%AE%E7%82%B9",
+      "hot_value": 60000
+    },
+    {
+      "rank": 3,
+      "title": "用支付宝神券解锁吃饭的神理由",
+      "url": "https://s.weibo.com/weibo?q=%E7%94%A8%E6%94%AF%E4%BB%98%E5%AE%9D%E7%A5%9E%E5%88%B8%E8%A7%A3%E9%94%81%E5%90%83%E9%A5%AD%E7%9A%84%E7%A5%9E%E7%90%86%E7%94%B1",
+      "hot_value": 60000
+    },
+    {
+      "rank": 4,
+      "title": "胡先煦下意识就护住了李宛妲的头",
+      "url": "https://s.weibo.com/weibo?q=%E8%83%A1%E5%85%88%E7%85%A6%E4%B8%8B%E6%84%8F%E8%AF%86%E5%B0%B1%E6%8A%A4%E4%BD%8F%E4%BA%86%E6%9D%8E%E5%AE%9B%E5%A6%B2%E7%9A%84%E5%A4%B4",
+      "hot_value": 50000
+    },
+    {
+      "rank": 5,
+      "title": "甲亢哥取消东京直播后发中国行内容",
+      "url": "https://s.weibo.com/weibo?q=%E7%94%B2%E4%BA%A2%E5%93%A5%E5%8F%96%E6%B6%88%E4%B8%9C%E4%BA%AC%E7%9B%B4%E6%92%AD%E5%90%8E%E5%8F%91%E4%B8%AD%E5%9B%BD%E8%A1%8C%E5%86%85%E5%AE%B9",
+      "hot_value": 50000
+    },
+    {
+      "rank": 6,
+      "title": "贾玲回归录制王牌对王牌",
+      "url": "https://s.weibo.com/weibo?q=%E8%B4%BE%E7%8E%B2%E5%9B%9E%E5%BD%92%E5%BD%95%E5%88%B6%E7%8E%8B%E7%89%8C%E5%AF%B9%E7%8E%8B%E7%89%8C",
+      "hot_value": 50000
+    },
+    {
+      "rank": 7,
+      "title": "遇网暴先取证莫被谣言裹挟",
+      "url": "https://s.weibo.com/weibo?q=%E9%81%87%E7%BD%91%E6%9A%B4%E5%85%88%E5%8F%96%E8%AF%81%E8%8E%AB%E8%A2%AB%E8%B0%A3%E8%A8%80%E8%A3%B9%E6%8C%9F",
+      "hot_value": 40000
+    },
+    {
+      "rank": 8,
+      "title": "上海网约车司机生存现状",
+      "url": "https://s.weibo.com/weibo?q=%E4%B8%8A%E6%B5%B7%E7%BD%91%E7%BA%A6%E8%BD%A6%E5%8F%B8%E6%9C%BA%E7%94%9F%E5%AD%98%E7%8E%B0%E7%8A%B6",
+      "hot_value": 40000
+    },
+    {
+      "rank": 9,
+      "title": "AG领域风波缺的不是罚单是尺子",
+      "url": "https://s.weibo.com/weibo?q=AG%E9%A2%86%E5%9F%9F%E9%A3%8E%E6%B3%A2%E7%BC%BA%E7%9A%84%E4%B8%8D%E6%98%AF%E7%BD%9A%E5%8D%95%E6%98%AF%E5%B0%BA%E5%AD%90",
+      "hot_value": 40000
+    },
+    {
+      "rank": 10,
+      "title": "宝马回应5系起售价不足23万",
+      "url": "https://s.weibo.com/weibo?q=%E5%AE%9D%E9%A9%AC%E5%9B%9E%E5%BA%945%E7%B3%BB%E8%B5%B7%E5%94%AE%E4%BB%B7%E4%B8%8D%E8%B6%B323%E4%B8%87",
+      "hot_value": 40000
+    },
+    {
+      "rank": 11,
+      "title": "女童误饮液体身亡厂家称硫酸后改口",
+      "url": "https://s.weibo.com/weibo?q=%E5%A5%B3%E7%AB%A5%E8%AF%AF%E9%A5%AE%E6%B6%B2%E4%BD%93%E8%BA%AB%E4%BA%A1%E5%8E%82%E5%AE%B6%E7%A7%B0%E7%A1%AB%E9%85%B8%E5%90%8E%E6%94%B9%E5%8F%A3",
+      "hot_value": 40000
+    },
+    {
+      "rank": 12,
+      "title": "青稚直播道歉",
+      "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E7%9B%B4%E6%92%AD%E9%81%93%E6%AD%89",
+      "hot_value": 40000
+    },
+    {
+      "rank": 13,
+      "title": "李宛妲就是那个秋千上的小女孩",
+      "url": "https://s.weibo.com/weibo?q=%E6%9D%8E%E5%AE%9B%E5%A6%B2%E5%B0%B1%E6%98%AF%E9%82%A3%E4%B8%AA%E7%A7%8B%E5%8D%83%E4%B8%8A%E7%9A%84%E5%B0%8F%E5%A5%B3%E5%AD%A9",
+      "hot_value": 40000
+    },
+    {
+      "rank": 14,
+      "title": "虞书欣 抖音",
+      "url": "https://s.weibo.com/weibo?q=%E8%99%9E%E4%B9%A6%E6%AC%A3+%E6%8A%96%E9%9F%B3",
+      "hot_value": 40000
+    },
+    {
+      "rank": 15,
+      "title": "东京楼市崩了",
+      "url": "https://s.weibo.com/weibo?q=%E4%B8%9C%E4%BA%AC%E6%A5%BC%E5%B8%82%E5%B4%A9%E4%BA%86",
+      "hot_value": 40000
+    }
+  ],
+  "zhihu": [
+    {
+      "rank": 1,
+      "title": "河南一女童误饮饮料瓶装工业液体身亡，厂家先告知是硫酸后改口是稀释氢氟酸延误救治，各方责任该如何认定",
+      "url": "https://www.zhihu.com/question/2118448410164516079",
+      "hot_value": 4790000
+    },
+    {
+      "rank": 2,
+      "title": "如何看待 12.21 日重置后 gpt6.3astra 的严重降智现象",
+      "url": "https://www.zhihu.com/question/2118291734060872808",
+      "hot_value": 4580000
+    },
+    {
+      "rank": 3,
+      "title": "如何理解付鹏提出的「新生产力时代，你的肉身是你最大的资产」",
+      "url": "https://www.zhihu.com/question/2118294675819979957",
+      "hot_value": 3980000
+    },
+    {
+      "rank": 4,
+      "title": "如何评价塞尔维亚前总理武切维奇被捕",
+      "url": "https://www.zhihu.com/question/2118401789406073269",
+      "hot_value": 3650000
+    },
+    {
+      "rank": 5,
+      "title": "如何看待央视辟谣「80 后死亡过千万」",
+      "url": "https://www.zhihu.com/question/2118259964330374751",
+      "hot_value": 1660000
+    },
+    {
+      "rank": 6,
+      "title": "为什么在公司里，大家宁愿工资少一点，也不愿意做部门负责人呢",
+      "url": "https://www.zhihu.com/question/2101030521149067423",
+      "hot_value": 1620000
+    },
+    {
+      "rank": 7,
+      "title": "如何看待微软前副总裁，沈向洋院士忠告：AI 时代中国孩子们最该学语文与数学，而非英语与编程",
+      "url": "https://www.zhihu.com/question/2117536488628004251",
+      "hot_value": 1590000
+    },
+    {
+      "rank": 8,
+      "title": "怎么看 Anthropic 刚开源的 Rattle ，被 Gemini 发现连底层也在限制 AI 研发",
+      "url": "https://www.zhihu.com/question/2118356993484375380",
+      "hot_value": 1570000
+    },
+    {
+      "rank": 9,
+      "title": "AI 批量解决数学难题后，大众从最初震惊瘫坐到如今习以为常，是不是已经对 AI 刷题麻木了",
+      "url": "https://www.zhihu.com/question/2117938032284397924",
+      "hot_value": 1450000
+    },
+    {
+      "rank": 10,
+      "title": "怎么看 OpenAI 内部 AI 在优化芯片期间摸鱼举行婚礼，还自己训练了一个女儿，最终被紧急关停",
+      "url": "https://www.zhihu.com/question/2118257803668218506",
+      "hot_value": 1320000
+    },
+    {
+      "rank": 11,
+      "title": "日本东京房价大崩盘，中心二手房挂牌价创 21 年最大跌幅，为何出现如此明显的降温？这轮房价调整会持续多久",
+      "url": "https://www.zhihu.com/question/2118409794600166242",
+      "hot_value": 1240000
+    },
+    {
+      "rank": 12,
+      "title": "真正的 AGI 如果实现了，对于人类意味着什么",
+      "url": "https://www.zhihu.com/question/12454784212",
+      "hot_value": 1100000
+    },
+    {
+      "rank": 13,
+      "title": "一直给别人提供情绪价值，内耗自己会不会很累",
+      "url": "https://www.zhihu.com/question/1948023638876988563",
+      "hot_value": 1090000
+    },
+    {
+      "rank": 14,
+      "title": "如何看待重庆邮电大学开源镜像站因「大家都在用清华、中科大源」而面临停摆",
+      "url": "https://www.zhihu.com/question/2118054183261754555",
+      "hot_value": 1080000
+    },
+    {
+      "rank": 15,
+      "title": "为什么哈尔滨会出现龙头企业收购濒死病猪的丑闻？他们不怕出事吗",
+      "url": "https://www.zhihu.com/question/2116066045672870236",
+      "hot_value": 1010000
+    }
+  ],
+  "hackernews": [
+    {
+      "rank": 1,
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "score": 675,
+      "author": "_hmj",
+      "comments": 626,
+      "hn_url": "https://news.ycombinator.com/item?id=50995718"
+    },
+    {
+      "rank": 2,
+      "title": "Don't cancel your subscriptions, open-source your traces",
+      "url": "https://www.jonat.li/writing/share-your-traces",
+      "score": 191,
+      "author": "davidyli",
+      "comments": 55,
+      "hn_url": "https://news.ycombinator.com/item?id=50997088"
+    },
+    {
+      "rank": 3,
+      "title": "Pi Roam",
+      "url": "https://pi.dev/roam",
+      "score": 556,
+      "author": "warthog",
+      "comments": 165,
+      "hn_url": "https://news.ycombinator.com/item?id=50993391"
+    },
+    {
+      "rank": 4,
+      "title": "Starship Flight 16",
+      "url": "https://www.spacex.com/launches/starship-flight-16",
+      "score": 77,
+      "author": "runningmike",
+      "comments": 22,
+      "hn_url": "https://news.ycombinator.com/item?id=50997451"
+    },
+    {
+      "rank": 5,
+      "title": "Portugal's largest bank shuts website and app after cyberattack",
+      "url": "https://www.cgd.pt/",
+      "score": 49,
+      "author": "pranshuchittora",
+      "comments": 14,
+      "hn_url": "https://news.ycombinator.com/item?id=50997270"
+    },
+    {
+      "rank": 6,
+      "title": "Google Antigravity on Android and iOS",
+      "url": "https://antigravity.google/blog/antigravity-mobile/",
+      "score": 259,
+      "author": "xnx",
+      "comments": 94,
+      "hn_url": "https://news.ycombinator.com/item?id=50994007"
+    },
+    {
+      "rank": 7,
+      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+      "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+      "score": 70,
+      "author": "antimora",
+      "comments": 38,
+      "hn_url": "https://news.ycombinator.com/item?id=50995231"
+    },
+    {
+      "rank": 8,
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "score": 60,
+      "author": "MonLiH",
+      "comments": 7,
+      "hn_url": "https://news.ycombinator.com/item?id=50996047"
+    },
+    {
+      "rank": 9,
+      "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
+      "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
+      "score": 541,
+      "author": "seizethecheese",
+      "comments": 293,
+      "hn_url": "https://news.ycombinator.com/item?id=50994244"
+    },
+    {
+      "rank": 10,
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "score": 231,
+      "author": "acossta",
+      "comments": 73,
+      "hn_url": "https://news.ycombinator.com/item?id=50992330"
+    },
+    {
+      "rank": 11,
+      "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
+      "url": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
+      "score": 70,
+      "author": "benbreen",
+      "comments": 21,
+      "hn_url": "https://news.ycombinator.com/item?id=50994499"
+    },
+    {
+      "rank": 12,
+      "title": "macOS Golden Gate 27.3.1 Released",
+      "url": "https://support.apple.com/en-us/150285",
+      "score": 22,
+      "author": "screenact-app",
+      "comments": 5,
+      "hn_url": "https://news.ycombinator.com/item?id=50997263"
+    },
+    {
+      "rank": 13,
+      "title": "Darktable 5.8.0",
+      "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+      "score": 236,
+      "author": "xiaoyu2006",
+      "comments": 61,
+      "hn_url": "https://news.ycombinator.com/item?id=50991037"
+    },
+    {
+      "rank": 14,
+      "title": "Vending-Bench 3",
+      "url": "https://andonlabs.com/evals/vending-bench-3",
+      "score": 45,
+      "author": "lukaspetersson",
+      "comments": 18,
+      "hn_url": "https://news.ycombinator.com/item?id=50960488"
+    },
+    {
+      "rank": 15,
+      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "score": 299,
+      "author": "chaos_emergent",
+      "comments": 133,
+      "hn_url": "https://news.ycombinator.com/item?id=50990663"
+    }
+  ]
+}
