@@ -1,0 +1,547 @@
+{
+  "github_trending": [
+    {
+      "rank": 1,
+      "title": "nextlevelbuilder / ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "stars": "169767",
+      "stars_today": "1,267 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 2,
+      "title": "google-gemini / demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "stars": "9257",
+      "stars_today": "550 stars today",
+      "language": "JavaScript"
+    },
+    {
+      "rank": 3,
+      "title": "google / skills",
+      "url": "https://github.com/google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "stars": "27361",
+      "stars_today": "265 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 4,
+      "title": "NVIDIA / NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "stars": "12125",
+      "stars_today": "1,654 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 5,
+      "title": "earendil-works / pi",
+      "url": "https://github.com/earendil-works/pi",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "stars": "129345",
+      "stars_today": "424 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 6,
+      "title": "stablyai / orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars": "210511",
+      "stars_today": "3,015 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 7,
+      "title": "kalil0321 / reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "stars": "9762",
+      "stars_today": "851 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 8,
+      "title": "f / prompts.chat",
+      "url": "https://github.com/f/prompts.chat",
+      "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "stars": "181008",
+      "stars_today": "146 stars today",
+      "language": "MDX"
+    },
+    {
+      "rank": 9,
+      "title": "hacksider / Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "stars": "101812",
+      "stars_today": "447 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 10,
+      "title": "alibaba / open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "stars": "60784",
+      "stars_today": "440 stars today",
+      "language": "Go"
+    },
+    {
+      "rank": 11,
+      "title": "BerriAI / litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "stars": "65750",
+      "stars_today": "80 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 12,
+      "title": "fastrepl / anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "stars": "14077",
+      "stars_today": "378 stars today",
+      "language": "Rust"
+    },
+    {
+      "rank": 13,
+      "title": "anthropics / skills",
+      "url": "https://github.com/anthropics/skills",
+      "description": "Public repository for Agent Skills",
+      "stars": "211780",
+      "stars_today": "417 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 14,
+      "title": "pingdotgg / t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "stars": "110785",
+      "stars_today": "1,050 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 15,
+      "title": "anthropics / sandbox-runtime",
+      "url": "https://github.com/anthropics/sandbox-runtime",
+      "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+      "stars": "8299",
+      "stars_today": "429 stars today",
+      "language": "TypeScript"
+    }
+  ],
+  "lobsters": [],
+  "sspai": [
+    {
+      "rank": 1,
+      "title": "30 岁开始的养老计划，为了 80 岁还能独立拉屎M00Nface昨天 17:30Matrix精选",
+      "url": "https://sspai.com/post/121231",
+      "author": "M00Nface",
+      "summary": "30 岁开始的养老计划，为了 80 岁还能独立拉屎"
+    },
+    {
+      "rank": 2,
+      "title": "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？如果你想收藏一部电影的蓝光碟，却纠结于买哪一个版本，这篇文章将带你了解不同厂牌的蓝光碟。李数昨天 15:00",
+      "url": "https://sspai.com/post/121329",
+      "author": "李数",
+      "summary": "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？"
+    },
+    {
+      "rank": 3,
+      "title": "震惊瘫坐之余，我们如何思考 AI「神迹」LOSSES昨天 11:08Matrix精选",
+      "url": "https://sspai.com/post/121024",
+      "author": "LOSSES",
+      "summary": "震惊瘫坐之余，我们如何思考 AI「神迹」"
+    },
+    {
+      "rank": 4,
+      "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等少数派编辑部昨天 08:33派早报",
+      "url": "https://sspai.com/post/121384",
+      "author": "少数派编辑部",
+      "summary": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等"
+    },
+    {
+      "rank": 5,
+      "title": "从习惯养成的视角，重新设计 2027 年的「年度计划」乔淼前天 17:31Matrix精选",
+      "url": "https://sspai.com/post/120381",
+      "author": "乔淼",
+      "summary": "从习惯养成的视角，重新设计 2027 年的「年度计划」"
+    },
+    {
+      "rank": 6,
+      "title": "怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」随便好啦前天 14:49Matrix精选",
+      "url": "https://sspai.com/post/119597",
+      "author": "随便好啦",
+      "summary": "怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」"
+    },
+    {
+      "rank": 7,
+      "title": "2026 年，有什么播客/书/影片让你安利给别人？一派投票点击了解详情",
+      "url": "https://sspai.com/bullet/1797903564",
+      "author": "一派投票",
+      "summary": "2026 年，有什么播客/书/影片让你安利给别人？"
+    },
+    {
+      "rank": 8,
+      "title": "使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad托马斯菌前天 11:01Matrix精选",
+      "url": "https://sspai.com/post/120623",
+      "author": "托马斯菌",
+      "summary": "使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad"
+    },
+    {
+      "rank": 9,
+      "title": "派早报：《塞尔达传说》真人电影预告公布等少数派编辑部前天 08:18派早报",
+      "url": "https://sspai.com/post/121293",
+      "author": "少数派编辑部",
+      "summary": "派早报：《塞尔达传说》真人电影预告公布等"
+    },
+    {
+      "rank": 10,
+      "title": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据Matrix机器人12/22",
+      "url": "https://sspai.com/post/121233",
+      "author": "Matrix机器人",
+      "summary": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据"
+    },
+    {
+      "rank": 11,
+      "title": "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔Ventuss12/22Matrix精选",
+      "url": "https://sspai.com/post/120416",
+      "author": "Ventuss",
+      "summary": "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔"
+    },
+    {
+      "rank": 12,
+      "title": "快速投票：国行 Apple 智能上线一周，「真香」还是「就这」？一派投票点击了解详情",
+      "url": "https://sspai.com/bullet/1797903501",
+      "author": "一派投票",
+      "summary": "快速投票：国行 Apple 智能上线一周，「真香」还是「就这」？"
+    }
+  ],
+  "weibo": [
+    {
+      "rank": 1,
+      "title": "退休副总两次申请返岗被拒",
+      "url": "https://s.weibo.com/weibo?q=%E9%80%80%E4%BC%91%E5%89%AF%E6%80%BB%E4%B8%A4%E6%AC%A1%E7%94%B3%E8%AF%B7%E8%BF%94%E5%B2%97%E8%A2%AB%E6%8B%92",
+      "hot_value": 170000
+    },
+    {
+      "rank": 2,
+      "title": "让世界看见我们的节日",
+      "url": "https://s.weibo.com/weibo?q=%E8%AE%A9%E4%B8%96%E7%95%8C%E7%9C%8B%E8%A7%81%E6%88%91%E4%BB%AC%E7%9A%84%E8%8A%82%E6%97%A5",
+      "hot_value": 160000
+    },
+    {
+      "rank": 3,
+      "title": "PEL补偿方案",
+      "url": "https://s.weibo.com/weibo?q=PEL%E8%A1%A5%E5%81%BF%E6%96%B9%E6%A1%88",
+      "hot_value": 150000
+    },
+    {
+      "rank": 4,
+      "title": "青稚国内赛21个MVP",
+      "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E5%9B%BD%E5%86%85%E8%B5%9B21%E4%B8%AAMVP",
+      "hot_value": 120000
+    },
+    {
+      "rank": 5,
+      "title": "金晨团队让她不要再提节目了",
+      "url": "https://s.weibo.com/weibo?q=%E9%87%91%E6%99%A8%E5%9B%A2%E9%98%9F%E8%AE%A9%E5%A5%B9%E4%B8%8D%E8%A6%81%E5%86%8D%E6%8F%90%E8%8A%82%E7%9B%AE%E4%BA%86",
+      "hot_value": 120000
+    },
+    {
+      "rank": 6,
+      "title": "胡先煦李宛妲做客刘畊宏直播间",
+      "url": "https://s.weibo.com/weibo?q=%E8%83%A1%E5%85%88%E7%85%A6%E6%9D%8E%E5%AE%9B%E5%A6%B2%E5%81%9A%E5%AE%A2%E5%88%98%E7%95%8A%E5%AE%8F%E7%9B%B4%E6%92%AD%E9%97%B4",
+      "hot_value": 120000
+    },
+    {
+      "rank": 7,
+      "title": "卫健局介入15岁少年做CT摔落后身亡",
+      "url": "https://s.weibo.com/weibo?q=%E5%8D%AB%E5%81%A5%E5%B1%80%E4%BB%8B%E5%85%A515%E5%B2%81%E5%B0%91%E5%B9%B4%E5%81%9ACT%E6%91%94%E8%90%BD%E5%90%8E%E8%BA%AB%E4%BA%A1",
+      "hot_value": 110000
+    },
+    {
+      "rank": 8,
+      "title": "PEL退票公告",
+      "url": "https://s.weibo.com/weibo?q=PEL%E9%80%80%E7%A5%A8%E5%85%AC%E5%91%8A",
+      "hot_value": 100000
+    },
+    {
+      "rank": 9,
+      "title": "难怪女明星无论多瘦脸都是饱满的",
+      "url": "https://s.weibo.com/weibo?q=%E9%9A%BE%E6%80%AA%E5%A5%B3%E6%98%8E%E6%98%9F%E6%97%A0%E8%AE%BA%E5%A4%9A%E7%98%A6%E8%84%B8%E9%83%BD%E6%98%AF%E9%A5%B1%E6%BB%A1%E7%9A%84",
+      "hot_value": 100000
+    },
+    {
+      "rank": 10,
+      "title": "现发4怎么能做到这么不体面",
+      "url": "https://s.weibo.com/weibo?q=%E7%8E%B0%E5%8F%914%E6%80%8E%E4%B9%88%E8%83%BD%E5%81%9A%E5%88%B0%E8%BF%99%E4%B9%88%E4%B8%8D%E4%BD%93%E9%9D%A2",
+      "hot_value": 100000
+    },
+    {
+      "rank": 11,
+      "title": "金靖生产后不让张凌赫探望自己",
+      "url": "https://s.weibo.com/weibo?q=%E9%87%91%E9%9D%96%E7%94%9F%E4%BA%A7%E5%90%8E%E4%B8%8D%E8%AE%A9%E5%BC%A0%E5%87%8C%E8%B5%AB%E6%8E%A2%E6%9C%9B%E8%87%AA%E5%B7%B1",
+      "hot_value": 100000
+    },
+    {
+      "rank": 12,
+      "title": "金晨 午餐肉怎么这么像假的",
+      "url": "https://s.weibo.com/weibo?q=%E9%87%91%E6%99%A8+%E5%8D%88%E9%A4%90%E8%82%89%E6%80%8E%E4%B9%88%E8%BF%99%E4%B9%88%E5%83%8F%E5%81%87%E7%9A%84",
+      "hot_value": 100000
+    },
+    {
+      "rank": 13,
+      "title": "中国女子印尼遭快艇螺旋桨切断身亡",
+      "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E5%A5%B3%E5%AD%90%E5%8D%B0%E5%B0%BC%E9%81%AD%E5%BF%AB%E8%89%87%E8%9E%BA%E6%97%8B%E6%A1%A8%E5%88%87%E6%96%AD%E8%BA%AB%E4%BA%A1",
+      "hot_value": 100000
+    },
+    {
+      "rank": 14,
+      "title": "辛芷蕾认出自己车急喊别刮",
+      "url": "https://s.weibo.com/weibo?q=%E8%BE%9B%E8%8A%B7%E8%95%BE%E8%AE%A4%E5%87%BA%E8%87%AA%E5%B7%B1%E8%BD%A6%E6%80%A5%E5%96%8A%E5%88%AB%E5%88%AE",
+      "hot_value": 100000
+    },
+    {
+      "rank": 15,
+      "title": "PEL年度评选将引入第三方公证",
+      "url": "https://s.weibo.com/weibo?q=PEL%E5%B9%B4%E5%BA%A6%E8%AF%84%E9%80%89%E5%B0%86%E5%BC%95%E5%85%A5%E7%AC%AC%E4%B8%89%E6%96%B9%E5%85%AC%E8%AF%81",
+      "hot_value": 80000
+    }
+  ],
+  "zhihu": [
+    {
+      "rank": 1,
+      "title": "收养「宫百万」的救助中心开通国内账号，发文称「从未索要钱财」，说法可信吗？白虎后续能得到妥善安置吗",
+      "url": "https://www.zhihu.com/question/2119492512750515596",
+      "hot_value": 5750000
+    },
+    {
+      "rank": 2,
+      "title": "如何看待 Deepseek 拿着最少的卡却被抱着最大的期望",
+      "url": "https://www.zhihu.com/question/2119460478824996971",
+      "hot_value": 4320000
+    },
+    {
+      "rank": 3,
+      "title": "腾讯版「龙虾」QClaw 正式停止运营，如何看待它的退场？为什么这款产品最终没能长期运营下去",
+      "url": "https://www.zhihu.com/question/2119392097870540933",
+      "hot_value": 4310000
+    },
+    {
+      "rank": 4,
+      "title": "东北方言「干啥」，是否已经在全国范围替代了「干什么」、「做什么」",
+      "url": "https://www.zhihu.com/question/1922216938060355088",
+      "hot_value": 3680000
+    },
+    {
+      "rank": 5,
+      "title": "从瑞幸到大宝，沈阳保洁大叔的时尚大片为什么如此出圈？为什么有些人不穿奢侈品也能自带贵气",
+      "url": "https://www.zhihu.com/question/2118789949931774972",
+      "hot_value": 3060000
+    },
+    {
+      "rank": 6,
+      "title": "雷军称手机市场竞争难度远超汽车，厂商市场份额相差无几，为什么手机行业这么卷，但消费者换机欲望越来越小",
+      "url": "https://www.zhihu.com/question/2119409275697227471",
+      "hot_value": 2070000
+    },
+    {
+      "rank": 7,
+      "title": "曝字节跳动前 AI 负责人吴永辉即将离职，理由为「个人原因」，为何选择在此时离职？可能将由谁接替他的职位",
+      "url": "https://www.zhihu.com/question/2119545259558564985",
+      "hot_value": 2030000
+    },
+    {
+      "rank": 8,
+      "title": "持续低温广东人仍坚持天天洗澡，这一习惯背后有哪些现实考量",
+      "url": "https://www.zhihu.com/question/2118402599531693419",
+      "hot_value": 1760000
+    },
+    {
+      "rank": 9,
+      "title": "混元正式发布并开源 Hy4.1 flash，称「更快，更强，价格不变」，实际体验如何",
+      "url": "https://www.zhihu.com/question/2119420080316605630",
+      "hot_value": 1490000
+    },
+    {
+      "rank": 10,
+      "title": "京东上线追觅「历史最低价」年终清仓专题页，1300 个 SKU 库存待消化以缓解资金压力，怎么看",
+      "url": "https://www.zhihu.com/question/2119368894221776093",
+      "hot_value": 1480000
+    },
+    {
+      "rank": 11,
+      "title": "初中生在校打羽毛球被同学击中眼睛，八级伤残索赔 28 万，法院判同学无责、学校承担 20% 责任，合理吗",
+      "url": "https://www.zhihu.com/question/2113381710788301374",
+      "hot_value": 1460000
+    },
+    {
+      "rank": 12,
+      "title": "多地乡镇理发店被英国公司起诉，有人直接赔钱和解，小学学历老板自学法律胜诉，案件带来哪些启示",
+      "url": "https://www.zhihu.com/question/2118726185161180064",
+      "hot_value": 1260000
+    },
+    {
+      "rank": 13,
+      "title": "字节跳动 23.32 亿元上海再拿地，规划建筑面积超 10 万㎡，字节为何再布局上海？此番大动作释放哪些信号",
+      "url": "https://www.zhihu.com/question/2118841398103502849",
+      "hot_value": 1260000
+    },
+    {
+      "rank": 14,
+      "title": "如果美国率先研发出 AGI，并因此引发真正意义上的工业革命，我们如何应对",
+      "url": "https://www.zhihu.com/question/2119101988713542385",
+      "hot_value": 1210000
+    },
+    {
+      "rank": 15,
+      "title": "中美就吉隆坡经贸磋商联合安排延期达成共识，同意相关安排延长 6 个月，释放哪些信号",
+      "url": "https://www.zhihu.com/question/2119413986898735972",
+      "hot_value": 1200000
+    }
+  ],
+  "hackernews": [
+    {
+      "rank": 1,
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "score": 290,
+      "author": "jorispeeters",
+      "comments": 94,
+      "hn_url": "https://news.ycombinator.com/item?id=51027595"
+    },
+    {
+      "rank": 2,
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "score": 285,
+      "author": "trollied",
+      "comments": 127,
+      "hn_url": "https://news.ycombinator.com/item?id=51039008"
+    },
+    {
+      "rank": 3,
+      "title": "Getting Started with Open Models",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "score": 124,
+      "author": "abalashov",
+      "comments": 11,
+      "hn_url": "https://news.ycombinator.com/item?id=50991550"
+    },
+    {
+      "rank": 4,
+      "title": "An Ode to Header Files",
+      "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+      "score": 42,
+      "author": "faresahmed",
+      "comments": 17,
+      "hn_url": "https://news.ycombinator.com/item?id=51041097"
+    },
+    {
+      "rank": 5,
+      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+      "score": 95,
+      "author": "Jimmc414",
+      "comments": 25,
+      "hn_url": "https://news.ycombinator.com/item?id=51040075"
+    },
+    {
+      "rank": 6,
+      "title": "The App Store and the end of software scarcity",
+      "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+      "score": 43,
+      "author": "ingve",
+      "comments": 21,
+      "hn_url": "https://news.ycombinator.com/item?id=51040683"
+    },
+    {
+      "rank": 7,
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "score": 446,
+      "author": "jacquesm",
+      "comments": 907,
+      "hn_url": "https://news.ycombinator.com/item?id=51036098"
+    },
+    {
+      "rank": 8,
+      "title": "Show HN: Say Sans – see how English sounds",
+      "url": "https://adam.am/saysans/",
+      "score": 53,
+      "author": "adammiribyan",
+      "comments": 30,
+      "hn_url": "https://news.ycombinator.com/item?id=51028540"
+    },
+    {
+      "rank": 9,
+      "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+      "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+      "score": 40,
+      "author": "toomuchtodo",
+      "comments": 21,
+      "hn_url": "https://news.ycombinator.com/item?id=51028723"
+    },
+    {
+      "rank": 10,
+      "title": "The IBM mainframe: How it runs and why it survives (2023)",
+      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+      "score": 27,
+      "author": "abixb",
+      "comments": 5,
+      "hn_url": "https://news.ycombinator.com/item?id=51032936"
+    },
+    {
+      "rank": 11,
+      "title": "A surgery could help prosthetics feel like a natural extension of the body",
+      "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/",
+      "score": 17,
+      "author": "Jimmc414",
+      "comments": 0,
+      "hn_url": "https://news.ycombinator.com/item?id=51031019"
+    },
+    {
+      "rank": 12,
+      "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
+      "url": "https://github.com/margelo/nitro-ui",
+      "score": 21,
+      "author": "ksec",
+      "comments": 12,
+      "hn_url": "https://news.ycombinator.com/item?id=51041036"
+    },
+    {
+      "rank": 13,
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "score": 926,
+      "author": "theanonymousone",
+      "comments": 562,
+      "hn_url": "https://news.ycombinator.com/item?id=51036170"
+    },
+    {
+      "rank": 14,
+      "title": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
+      "score": 1285,
+      "author": "samwho",
+      "comments": 163,
+      "hn_url": "https://news.ycombinator.com/item?id=51025885"
+    },
+    {
+      "rank": 15,
+      "title": "Tell HN: Merry Christmas",
+      "url": "https://news.ycombinator.com/item?id=51039205",
+      "score": 500,
+      "author": "Bluestein",
+      "comments": 148,
+      "hn_url": "https://news.ycombinator.com/item?id=51039205"
+    }
+  ]
+}
