@@ -1,0 +1,538 @@
+{
+  "github_trending": [
+    {
+      "rank": 1,
+      "title": "ccch1mneyyy / dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "stars": "77418",
+      "stars_today": "2,386 stars today",
+      "language": "Dart"
+    },
+    {
+      "rank": 2,
+      "title": "google-gemini / demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "stars": "10066",
+      "stars_today": "882 stars today",
+      "language": "JavaScript"
+    },
+    {
+      "rank": 3,
+      "title": "alibaba / open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "stars": "61202",
+      "stars_today": "455 stars today",
+      "language": "Go"
+    },
+    {
+      "rank": 4,
+      "title": "mlflow / mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "stars": "30249",
+      "stars_today": "95 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 5,
+      "title": "nextlevelbuilder / ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "stars": "171535",
+      "stars_today": "1,963 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 6,
+      "title": "kalil0321 / reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "stars": "11287",
+      "stars_today": "1,522 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 7,
+      "title": "Gamer92000 / echo-dot-assist",
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+      "stars": "3675",
+      "stars_today": "293 stars today",
+      "language": "C"
+    },
+    {
+      "rank": 8,
+      "title": "ccch1mneyyy / dsh-TUI",
+      "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+      "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+      "stars": "9609",
+      "stars_today": "55 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 9,
+      "title": "pydantic / monty",
+      "url": "https://github.com/pydantic/monty",
+      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "stars": "10150",
+      "stars_today": "281 stars today",
+      "language": "Rust"
+    },
+    {
+      "rank": 10,
+      "title": "armanlife / arman-vpn-client",
+      "url": "https://github.com/armanlife/arman-vpn-client",
+      "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+      "stars": "2393",
+      "stars_today": "396 stars today",
+      "language": "Go"
+    },
+    {
+      "rank": 11,
+      "title": "thesysdev / openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "stars": "25828",
+      "stars_today": "301 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 12,
+      "title": "BerriAI / litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "stars": "66006",
+      "stars_today": "267 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 13,
+      "title": "0x0funky / agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "stars": "7334",
+      "stars_today": "127 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 14,
+      "title": "pingdotgg / t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "stars": "112022",
+      "stars_today": "1,283 stars today",
+      "language": "TypeScript"
+    }
+  ],
+  "lobsters": [],
+  "sspai": [
+    {
+      "rank": 1,
+      "title": "本周看什么 | 最近值得一看的 10 部作品少数派编辑部昨天 18:03",
+      "url": "https://sspai.com/post/121577",
+      "author": "少数派编辑部",
+      "summary": "本周看什么 | 最近值得一看的 10 部作品"
+    },
+    {
+      "rank": 2,
+      "title": "城市漫步指南：如果在神户悠闲地「生活」一天程天冲昨天 15:00",
+      "url": "https://sspai.com/post/121353",
+      "author": "程天冲",
+      "summary": "城市漫步指南：如果在神户悠闲地「生活」一天"
+    },
+    {
+      "rank": 3,
+      "title": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm随便好啦昨天 10:24Matrix精选",
+      "url": "https://sspai.com/post/119962",
+      "author": "随便好啦",
+      "summary": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm"
+    },
+    {
+      "rank": 4,
+      "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等少数派编辑部昨天 08:49派早报",
+      "url": "https://sspai.com/post/121513",
+      "author": "少数派编辑部",
+      "summary": "派早报：腾讯混元发布 Hy4.1 flash 模型等"
+    },
+    {
+      "rank": 5,
+      "title": "30 岁开始的养老计划，为了 80 岁还能独立拉屎M00Nface前天 17:30Matrix精选",
+      "url": "https://sspai.com/post/121231",
+      "author": "M00Nface",
+      "summary": "30 岁开始的养老计划，为了 80 岁还能独立拉屎"
+    },
+    {
+      "rank": 6,
+      "title": "十二月买了什么好东西？一派讨论点击了解详情",
+      "url": "https://sspai.com/bullet/1797903631",
+      "author": "一派讨论",
+      "summary": "十二月买了什么好东西？"
+    },
+    {
+      "rank": 7,
+      "title": "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？如果你想收藏一部电影的蓝光碟，却纠结于买哪一个版本，这篇文章将带你了解不同厂牌的蓝光碟。李数前天 15:00",
+      "url": "https://sspai.com/post/121329",
+      "author": "李数",
+      "summary": "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？"
+    },
+    {
+      "rank": 8,
+      "title": "震惊瘫坐之余，我们如何思考 AI「神迹」LOSSES前天 11:08Matrix精选",
+      "url": "https://sspai.com/post/121024",
+      "author": "LOSSES",
+      "summary": "震惊瘫坐之余，我们如何思考 AI「神迹」"
+    },
+    {
+      "rank": 9,
+      "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等少数派编辑部前天 08:33派早报",
+      "url": "https://sspai.com/post/121384",
+      "author": "少数派编辑部",
+      "summary": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等"
+    },
+    {
+      "rank": 10,
+      "title": "从习惯养成的视角，重新设计 2027 年的「年度计划」乔淼12/23Matrix精选",
+      "url": "https://sspai.com/post/120381",
+      "author": "乔淼",
+      "summary": "从习惯养成的视角，重新设计 2027 年的「年度计划」"
+    },
+    {
+      "rank": 11,
+      "title": "2026 年，有什么播客/书/影片让你安利给别人？一派投票点击了解详情",
+      "url": "https://sspai.com/bullet/1797903564",
+      "author": "一派投票",
+      "summary": "2026 年，有什么播客/书/影片让你安利给别人？"
+    },
+    {
+      "rank": 12,
+      "title": "怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」随便好啦12/23Matrix精选",
+      "url": "https://sspai.com/post/119597",
+      "author": "随便好啦",
+      "summary": "怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」"
+    }
+  ],
+  "weibo": [
+    {
+      "rank": 1,
+      "title": "后会友期节目组太傲慢了",
+      "url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E8%8A%82%E7%9B%AE%E7%BB%84%E5%A4%AA%E5%82%B2%E6%85%A2%E4%BA%86",
+      "hot_value": 580000
+    },
+    {
+      "rank": 2,
+      "title": "麦当劳回应河南餐厅暂停营业",
+      "url": "https://s.weibo.com/weibo?q=%E9%BA%A6%E5%BD%93%E5%8A%B3%E5%9B%9E%E5%BA%94%E6%B2%B3%E5%8D%97%E9%A4%90%E5%8E%85%E6%9A%82%E5%81%9C%E8%90%A5%E4%B8%9A",
+      "hot_value": 172000
+    },
+    {
+      "rank": 3,
+      "title": "探访武夷山国家公园",
+      "url": "https://s.weibo.com/weibo?q=%E6%8E%A2%E8%AE%BF%E6%AD%A6%E5%A4%B7%E5%B1%B1%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD",
+      "hot_value": 136000
+    },
+    {
+      "rank": 4,
+      "title": "金晨曾回应庆余年2叶灵儿换角事件",
+      "url": "https://s.weibo.com/weibo?q=%E9%87%91%E6%99%A8%E6%9B%BE%E5%9B%9E%E5%BA%94%E5%BA%86%E4%BD%99%E5%B9%B42%E5%8F%B6%E7%81%B5%E5%84%BF%E6%8D%A2%E8%A7%92%E4%BA%8B%E4%BB%B6",
+      "hot_value": 136000
+    },
+    {
+      "rank": 5,
+      "title": "许飞给厉娜写信 赛级文青的文采",
+      "url": "https://s.weibo.com/weibo?q=%E8%AE%B8%E9%A3%9E%E7%BB%99%E5%8E%89%E5%A8%9C%E5%86%99%E4%BF%A1+%E8%B5%9B%E7%BA%A7%E6%96%87%E9%9D%92%E7%9A%84%E6%96%87%E9%87%87",
+      "hot_value": 136000
+    },
+    {
+      "rank": 6,
+      "title": "认不出张佳宁了",
+      "url": "https://s.weibo.com/weibo?q=%E8%AE%A4%E4%B8%8D%E5%87%BA%E5%BC%A0%E4%BD%B3%E5%AE%81%E4%BA%86",
+      "hot_value": 136000
+    },
+    {
+      "rank": 7,
+      "title": "医生辟谣天气冷会导致流感",
+      "url": "https://s.weibo.com/weibo?q=%E5%8C%BB%E7%94%9F%E8%BE%9F%E8%B0%A3%E5%A4%A9%E6%B0%94%E5%86%B7%E4%BC%9A%E5%AF%BC%E8%87%B4%E6%B5%81%E6%84%9F",
+      "hot_value": 0
+    },
+    {
+      "rank": 8,
+      "title": "后会友期 芒果赚翻了",
+      "url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F+%E8%8A%92%E6%9E%9C%E8%B5%9A%E7%BF%BB%E4%BA%86",
+      "hot_value": 136000
+    },
+    {
+      "rank": 9,
+      "title": "人民日报评上海打车新规",
+      "url": "https://s.weibo.com/weibo?q=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E4%B8%8A%E6%B5%B7%E6%89%93%E8%BD%A6%E6%96%B0%E8%A7%84",
+      "hot_value": 136000
+    },
+    {
+      "rank": 10,
+      "title": "第一批严重依赖AI者已经出现了",
+      "url": "https://s.weibo.com/weibo?q=%E7%AC%AC%E4%B8%80%E6%89%B9%E4%B8%A5%E9%87%8D%E4%BE%9D%E8%B5%96AI%E8%80%85%E5%B7%B2%E7%BB%8F%E5%87%BA%E7%8E%B0%E4%BA%86",
+      "hot_value": 136000
+    },
+    {
+      "rank": 11,
+      "title": "广东人在零下36度漠河扎帐篷露营",
+      "url": "https://s.weibo.com/weibo?q=%E5%B9%BF%E4%B8%9C%E4%BA%BA%E5%9C%A8%E9%9B%B6%E4%B8%8B36%E5%BA%A6%E6%BC%A0%E6%B2%B3%E6%89%8E%E5%B8%90%E7%AF%B7%E9%9C%B2%E8%90%A5",
+      "hot_value": 136000
+    },
+    {
+      "rank": 12,
+      "title": "月薪5000未来年收入100万",
+      "url": "https://s.weibo.com/weibo?q=%E6%9C%88%E8%96%AA5000%E6%9C%AA%E6%9D%A5%E5%B9%B4%E6%94%B6%E5%85%A5100%E4%B8%87",
+      "hot_value": 136000
+    },
+    {
+      "rank": 13,
+      "title": "王楚然直播氛围和金晨完全不一样",
+      "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E7%84%B6%E7%9B%B4%E6%92%AD%E6%B0%9B%E5%9B%B4%E5%92%8C%E9%87%91%E6%99%A8%E5%AE%8C%E5%85%A8%E4%B8%8D%E4%B8%80%E6%A0%B7",
+      "hot_value": 136000
+    },
+    {
+      "rank": 14,
+      "title": "黄多多 小孩装大人",
+      "url": "https://s.weibo.com/weibo?q=%E9%BB%84%E5%A4%9A%E5%A4%9A+%E5%B0%8F%E5%AD%A9%E8%A3%85%E5%A4%A7%E4%BA%BA",
+      "hot_value": 136000
+    },
+    {
+      "rank": 15,
+      "title": "厉娜 想和好",
+      "url": "https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C+%E6%83%B3%E5%92%8C%E5%A5%BD",
+      "hot_value": 136000
+    }
+  ],
+  "zhihu": [
+    {
+      "rank": 1,
+      "title": "如何评价剧版《哈利·波特与魔法石》第一集《大难不死的男孩》",
+      "url": "https://www.zhihu.com/question/2119825755693650295",
+      "hot_value": 5060000
+    },
+    {
+      "rank": 2,
+      "title": "Anthropic 被曝「焚书」训练 AI，在东亚收书超 850 吨，扫后即焚式训练会对人类文明造成什么伤害",
+      "url": "https://www.zhihu.com/question/2119802131851101542",
+      "hot_value": 4060000
+    },
+    {
+      "rank": 3,
+      "title": "如何看待京东 2026 年终奖计划曝光，采销全年平均 26 薪、约 90% 员工可拿到全薪及以上",
+      "url": "https://www.zhihu.com/question/2119751514507964566",
+      "hot_value": 2880000
+    },
+    {
+      "rank": 4,
+      "title": "女子体检发现肺结节未在意，两年后确诊肺癌且已失去手术机会，发现肺结节要注意什么？怎样避免转移扩散",
+      "url": "https://www.zhihu.com/question/2119719802243768685",
+      "hot_value": 2150000
+    },
+    {
+      "rank": 5,
+      "title": "《后会友期》大结局马天宇张萌没和好，如何看待他们的选择",
+      "url": "https://www.zhihu.com/question/2119774451172762511",
+      "hot_value": 2070000
+    },
+    {
+      "rank": 6,
+      "title": "薛记红薯因韩国游客追捧突然走红，但国内消费者仍吐槽其价格偏高，为啥同一款产品在中韩消费者眼中评价不同",
+      "url": "https://www.zhihu.com/question/2119554293661562872",
+      "hot_value": 1780000
+    },
+    {
+      "rank": 7,
+      "title": "新加坡一印度籍司机说想见外星人，驾驶大巴车横冲直撞，致 45 辆车受损，如何评价此事",
+      "url": "https://www.zhihu.com/question/2119522648602456794",
+      "hot_value": 1630000
+    },
+    {
+      "rank": 8,
+      "title": "泡泡玛特旗下星星人成为羊年春晚吉祥物，如何评价这次跨界合作",
+      "url": "https://www.zhihu.com/question/2117032628033413345",
+      "hot_value": 1490000
+    },
+    {
+      "rank": 9,
+      "title": "我国有没有希望将塔克拉玛干沙漠也完全消灭",
+      "url": "https://www.zhihu.com/question/1905368242043754264",
+      "hot_value": 1340000
+    },
+    {
+      "rank": 10,
+      "title": "假如能带着无限额度的 GPT 6.3 Astra 穿越回 2013 年，普通人能实现财富自由吗",
+      "url": "https://www.zhihu.com/question/2118108867225834407",
+      "hot_value": 1270000
+    },
+    {
+      "rank": 11,
+      "title": "如何评价新晋网红文王，她是如何做到一夜爆火，增粉数百万的",
+      "url": "https://www.zhihu.com/question/2118712764080320922",
+      "hot_value": 1190000
+    },
+    {
+      "rank": 12,
+      "title": "《后会友期》大结局许飞、厉娜最终选择不和好，怎样看待她们的选择",
+      "url": "https://www.zhihu.com/question/2119772894649775036",
+      "hot_value": 1040000
+    },
+    {
+      "rank": 13,
+      "title": "为什么充电宝标称 10000mAh，却连一台 4500mAh 的手机都充不满两次",
+      "url": "https://www.zhihu.com/question/2027084210247147995",
+      "hot_value": 1000000
+    },
+    {
+      "rank": 14,
+      "title": "如何看待河北承德网友匿名举报后个人信息被泄露至被举报单位",
+      "url": "https://www.zhihu.com/question/2119444355740128850",
+      "hot_value": 900000
+    },
+    {
+      "rank": 15,
+      "title": "男子收 1300 万拆迁款后被抓，羁押 541 天终判无罪，法院瞒着他到村委会宣读道歉公告，该做法合理吗",
+      "url": "https://www.zhihu.com/question/2117651947624850518",
+      "hot_value": 860000
+    }
+  ],
+  "hackernews": [
+    {
+      "rank": 1,
+      "title": "Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "score": 124,
+      "author": "theanonymousone",
+      "comments": 17,
+      "hn_url": "https://news.ycombinator.com/item?id=51052051"
+    },
+    {
+      "rank": 2,
+      "title": "Found a backdoor on my NixOS laptop",
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "score": 394,
+      "author": "aendruk",
+      "comments": 263,
+      "hn_url": "https://news.ycombinator.com/item?id=51050196"
+    },
+    {
+      "rank": 3,
+      "title": "Inference Cooperative is AI under users' control",
+      "url": "https://docs.inference.coop/",
+      "score": 169,
+      "author": "ntnsndr",
+      "comments": 65,
+      "hn_url": "https://news.ycombinator.com/item?id=51050669"
+    },
+    {
+      "rank": 4,
+      "title": "The Grug Brained Developer (2022)",
+      "url": "https://grugbrain.dev/",
+      "score": 466,
+      "author": "tosh",
+      "comments": 158,
+      "hn_url": "https://news.ycombinator.com/item?id=51049398"
+    },
+    {
+      "rank": 5,
+      "title": "Is Your API Latin or Mandarin?",
+      "url": "https://truelathe.com/blog/is-your-API-Latin-or-Mandarin",
+      "score": 35,
+      "author": "benamato",
+      "comments": 5,
+      "hn_url": "https://news.ycombinator.com/item?id=51051982"
+    },
+    {
+      "rank": 6,
+      "title": "Challenging projects every programmer should try (2019)",
+      "url": "https://austinhenley.com/blog/challengingprojects.html",
+      "score": 30,
+      "author": "azhenley",
+      "comments": 6,
+      "hn_url": "https://news.ycombinator.com/item?id=51052301"
+    },
+    {
+      "rank": 7,
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "score": 173,
+      "author": "dmitriisn",
+      "comments": 119,
+      "hn_url": "https://news.ycombinator.com/item?id=51050528"
+    },
+    {
+      "rank": 8,
+      "title": "KFC Japan breach exposes up to 17.45M app accounts",
+      "url": "https://japan.kfc.co.jp/news_release/8208",
+      "score": 206,
+      "author": "frostbyte64",
+      "comments": 131,
+      "hn_url": "https://news.ycombinator.com/item?id=51048325"
+    },
+    {
+      "rank": 9,
+      "title": "France suspends online fine payments after ANSSI confirms compromise",
+      "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+      "score": 129,
+      "author": "Michael_Kantor",
+      "comments": 34,
+      "hn_url": "https://news.ycombinator.com/item?id=51048999"
+    },
+    {
+      "rank": 10,
+      "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+      "url": "https://microsprite.com/",
+      "score": 29,
+      "author": "mighil",
+      "comments": 5,
+      "hn_url": "https://news.ycombinator.com/item?id=51051388"
+    },
+    {
+      "rank": 11,
+      "title": "What Makes a Quantum Programming Language?",
+      "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
+      "score": 14,
+      "author": "todsacerdoti",
+      "comments": 2,
+      "hn_url": "https://news.ycombinator.com/item?id=51052017"
+    },
+    {
+      "rank": 12,
+      "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+      "url": "https://rejigged.app/",
+      "score": 29,
+      "author": "watersb1323",
+      "comments": 4,
+      "hn_url": "https://news.ycombinator.com/item?id=51051252"
+    },
+    {
+      "rank": 13,
+      "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+      "url": "https://github.com/ErikHellman/kiri/",
+      "score": 37,
+      "author": "ehellman",
+      "comments": 37,
+      "hn_url": "https://news.ycombinator.com/item?id=51051509"
+    },
+    {
+      "rank": 14,
+      "title": "Opus disagreed with my decisions changed my project and lied about it",
+      "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+      "score": 709,
+      "author": "kyzo",
+      "comments": 290,
+      "hn_url": "https://news.ycombinator.com/item?id=51048937"
+    },
+    {
+      "rank": 15,
+      "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+      "score": 72,
+      "author": "vegetable",
+      "comments": 20,
+      "hn_url": "https://news.ycombinator.com/item?id=51049698"
+    }
+  ]
+}
