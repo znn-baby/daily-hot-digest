@@ -1,0 +1,547 @@
+{
+  "github_trending": [
+    {
+      "rank": 1,
+      "title": "Thysrael / Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "stars": "19341",
+      "stars_today": "1,295 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 2,
+      "title": "0x0funky / agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "stars": "7900",
+      "stars_today": "519 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 3,
+      "title": "nextlevelbuilder / ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "stars": "172736",
+      "stars_today": "1,280 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 4,
+      "title": "google / or-tools",
+      "url": "https://github.com/google/or-tools",
+      "description": "Google's Operations Research tools:",
+      "stars": "15162",
+      "stars_today": "247 stars today",
+      "language": "C++"
+    },
+    {
+      "rank": 5,
+      "title": "kalil0321 / reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "stars": "12588",
+      "stars_today": "1,377 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 6,
+      "title": "anthropics / claude-code-action",
+      "url": "https://github.com/anthropics/claude-code-action",
+      "description": "",
+      "stars": "10947",
+      "stars_today": "251 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 7,
+      "title": "thesysdev / openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "stars": "26628",
+      "stars_today": "910 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 8,
+      "title": "alibaba / open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "stars": "61768",
+      "stars_today": "437 stars today",
+      "language": "Go"
+    },
+    {
+      "rank": 9,
+      "title": "google-gemini / demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "stars": "10682",
+      "stars_today": "736 stars today",
+      "language": "JavaScript"
+    },
+    {
+      "rank": 10,
+      "title": "future-agi / future-agi",
+      "url": "https://github.com/future-agi/future-agi",
+      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "stars": "6354",
+      "stars_today": "698 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 11,
+      "title": "sergebulaev / linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "stars": "7118",
+      "stars_today": "214 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 12,
+      "title": "meta / astryx",
+      "url": "https://github.com/meta/astryx",
+      "description": "An open source design system that's fully customizable and agent ready",
+      "stars": "37748",
+      "stars_today": "230 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 13,
+      "title": "RxinnotRstar / Rxinns-video-museum",
+      "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+      "description": "收录某些奇怪的视频。",
+      "stars": "6267",
+      "stars_today": "851 stars today",
+      "language": "JavaScript"
+    },
+    {
+      "rank": 14,
+      "title": "opendatalab / MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "stars": "86110",
+      "stars_today": "51 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 15,
+      "title": "agegr / pi-web",
+      "url": "https://github.com/agegr/pi-web",
+      "description": "Web UI for the pi coding agent",
+      "stars": "9273",
+      "stars_today": "126 stars today",
+      "language": "TypeScript"
+    }
+  ],
+  "lobsters": [],
+  "sspai": [
+    {
+      "rank": 1,
+      "title": "99 元，给新的一年留一点惊喜什么陈昨天 12:01",
+      "url": "https://sspai.com/post/121563",
+      "author": "什么陈",
+      "summary": "99 元，给新的一年留一点惊喜"
+    },
+    {
+      "rank": 2,
+      "title": "本周看什么 | 最近值得一看的 10 部作品少数派编辑部前天 18:03",
+      "url": "https://sspai.com/post/121577",
+      "author": "少数派编辑部",
+      "summary": "本周看什么 | 最近值得一看的 10 部作品"
+    },
+    {
+      "rank": 3,
+      "title": "城市漫步指南：如果在神户悠闲地「生活」一天程天冲前天 15:00",
+      "url": "https://sspai.com/post/121353",
+      "author": "程天冲",
+      "summary": "城市漫步指南：如果在神户悠闲地「生活」一天"
+    },
+    {
+      "rank": 4,
+      "title": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm随便好啦前天 10:24Matrix精选",
+      "url": "https://sspai.com/post/119962",
+      "author": "随便好啦",
+      "summary": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm"
+    },
+    {
+      "rank": 5,
+      "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等少数派编辑部前天 08:49派早报",
+      "url": "https://sspai.com/post/121513",
+      "author": "少数派编辑部",
+      "summary": "派早报：腾讯混元发布 Hy4.1 flash 模型等"
+    },
+    {
+      "rank": 6,
+      "title": "十二月买了什么好东西？一派讨论点击了解详情",
+      "url": "https://sspai.com/bullet/1797903631",
+      "author": "一派讨论",
+      "summary": "十二月买了什么好东西？"
+    },
+    {
+      "rank": 7,
+      "title": "30 岁开始的养老计划，为了 80 岁还能独立拉屎M00Nface12/24Matrix精选",
+      "url": "https://sspai.com/post/121231",
+      "author": "M00Nface",
+      "summary": "30 岁开始的养老计划，为了 80 岁还能独立拉屎"
+    },
+    {
+      "rank": 8,
+      "title": "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？如果你想收藏一部电影的蓝光碟，却纠结于买哪一个版本，这篇文章将带你了解不同厂牌的蓝光碟。李数12/24",
+      "url": "https://sspai.com/post/121329",
+      "author": "李数",
+      "summary": "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？"
+    },
+    {
+      "rank": 9,
+      "title": "震惊瘫坐之余，我们如何思考 AI「神迹」LOSSES12/24Matrix精选",
+      "url": "https://sspai.com/post/121024",
+      "author": "LOSSES",
+      "summary": "震惊瘫坐之余，我们如何思考 AI「神迹」"
+    },
+    {
+      "rank": 10,
+      "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等少数派编辑部12/24派早报",
+      "url": "https://sspai.com/post/121384",
+      "author": "少数派编辑部",
+      "summary": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等"
+    },
+    {
+      "rank": 11,
+      "title": "从习惯养成的视角，重新设计 2027 年的「年度计划」乔淼12/23Matrix精选",
+      "url": "https://sspai.com/post/120381",
+      "author": "乔淼",
+      "summary": "从习惯养成的视角，重新设计 2027 年的「年度计划」"
+    },
+    {
+      "rank": 12,
+      "title": "2026 年，有什么播客/书/影片让你安利给别人？一派投票点击了解详情",
+      "url": "https://sspai.com/bullet/1797903564",
+      "author": "一派投票",
+      "summary": "2026 年，有什么播客/书/影片让你安利给别人？"
+    }
+  ],
+  "weibo": [
+    {
+      "rank": 1,
+      "title": "青稚调侃以后不缺果盘吃了",
+      "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E8%B0%83%E4%BE%83%E4%BB%A5%E5%90%8E%E4%B8%8D%E7%BC%BA%E6%9E%9C%E7%9B%98%E5%90%83%E4%BA%86",
+      "hot_value": 593000
+    },
+    {
+      "rank": 2,
+      "title": "多家银企直联账户遭AI攻击",
+      "url": "https://s.weibo.com/weibo?q=%E5%A4%9A%E5%AE%B6%E9%93%B6%E4%BC%81%E7%9B%B4%E8%81%94%E8%B4%A6%E6%88%B7%E9%81%ADAI%E6%94%BB%E5%87%BB",
+      "hot_value": 406000
+    },
+    {
+      "rank": 3,
+      "title": "元旦临近各地消费市场暖意浓",
+      "url": "https://s.weibo.com/weibo?q=%E5%85%83%E6%97%A6%E4%B8%B4%E8%BF%91%E5%90%84%E5%9C%B0%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%E6%9A%96%E6%84%8F%E6%B5%93",
+      "hot_value": 380000
+    },
+    {
+      "rank": 4,
+      "title": "厉娜 唱功",
+      "url": "https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C+%E5%94%B1%E5%8A%9F",
+      "hot_value": 374000
+    },
+    {
+      "rank": 5,
+      "title": "幽门螺杆菌致癌量排名第一",
+      "url": "https://s.weibo.com/weibo?q=%E5%B9%BD%E9%97%A8%E8%9E%BA%E6%9D%86%E8%8F%8C%E8%87%B4%E7%99%8C%E9%87%8F%E6%8E%92%E5%90%8D%E7%AC%AC%E4%B8%80",
+      "hot_value": 325000
+    },
+    {
+      "rank": 6,
+      "title": "迪士尼在逃公主道歉",
+      "url": "https://s.weibo.com/weibo?q=%E8%BF%AA%E5%A3%AB%E5%B0%BC%E5%9C%A8%E9%80%83%E5%85%AC%E4%B8%BB%E9%81%93%E6%AD%89",
+      "hot_value": 311000
+    },
+    {
+      "rank": 7,
+      "title": "九号组了场AG狼队电竞王者局",
+      "url": "https://s.weibo.com/weibo?q=%E4%B9%9D%E5%8F%B7%E7%BB%84%E4%BA%86%E5%9C%BAAG%E7%8B%BC%E9%98%9F%E7%94%B5%E7%AB%9E%E7%8E%8B%E8%80%85%E5%B1%80",
+      "hot_value": 0
+    },
+    {
+      "rank": 8,
+      "title": "华晨宇肋骨摔断了",
+      "url": "https://s.weibo.com/weibo?q=%E5%8D%8E%E6%99%A8%E5%AE%87%E8%82%8B%E9%AA%A8%E6%91%94%E6%96%AD%E4%BA%86",
+      "hot_value": 281000
+    },
+    {
+      "rank": 9,
+      "title": "我国近一半人感染幽门螺杆菌",
+      "url": "https://s.weibo.com/weibo?q=%E6%88%91%E5%9B%BD%E8%BF%91%E4%B8%80%E5%8D%8A%E4%BA%BA%E6%84%9F%E6%9F%93%E5%B9%BD%E9%97%A8%E8%9E%BA%E6%9D%86%E8%8F%8C",
+      "hot_value": 164000
+    },
+    {
+      "rank": 10,
+      "title": "一年一度笑声大会选手发文质疑节目组",
+      "url": "https://s.weibo.com/weibo?q=%E4%B8%80%E5%B9%B4%E4%B8%80%E5%BA%A6%E7%AC%91%E5%A3%B0%E5%A4%A7%E4%BC%9A%E9%80%89%E6%89%8B%E5%8F%91%E6%96%87%E8%B4%A8%E7%96%91%E8%8A%82%E7%9B%AE%E7%BB%84",
+      "hot_value": 134000
+    },
+    {
+      "rank": 11,
+      "title": "科学家发现幽门螺杆菌天然抗体",
+      "url": "https://s.weibo.com/weibo?q=%E7%A7%91%E5%AD%A6%E5%AE%B6%E5%8F%91%E7%8E%B0%E5%B9%BD%E9%97%A8%E8%9E%BA%E6%9D%86%E8%8F%8C%E5%A4%A9%E7%84%B6%E6%8A%97%E4%BD%93",
+      "hot_value": 134000
+    },
+    {
+      "rank": 12,
+      "title": "一个综艺咋闹成这样了",
+      "url": "https://s.weibo.com/weibo?q=%E4%B8%80%E4%B8%AA%E7%BB%BC%E8%89%BA%E5%92%8B%E9%97%B9%E6%88%90%E8%BF%99%E6%A0%B7%E4%BA%86",
+      "hot_value": 133000
+    },
+    {
+      "rank": 13,
+      "title": "虹桥机场千余叫车仅35名司机",
+      "url": "https://s.weibo.com/weibo?q=%E8%99%B9%E6%A1%A5%E6%9C%BA%E5%9C%BA%E5%8D%83%E4%BD%99%E5%8F%AB%E8%BD%A6%E4%BB%8535%E5%90%8D%E5%8F%B8%E6%9C%BA",
+      "hot_value": 132000
+    },
+    {
+      "rank": 14,
+      "title": "白小纯转会挂牌",
+      "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E8%BD%AC%E4%BC%9A%E6%8C%82%E7%89%8C",
+      "hot_value": 132000
+    },
+    {
+      "rank": 15,
+      "title": "suk绷不住了",
+      "url": "https://s.weibo.com/weibo?q=suk%E7%BB%B7%E4%B8%8D%E4%BD%8F%E4%BA%86",
+      "hot_value": 132000
+    }
+  ],
+  "zhihu": [
+    {
+      "rank": 1,
+      "title": "麦当劳中国回应河南餐厅暂停营业，将终止迈乐加公司特许经营权，发生了什么？河南麦当劳何时才能恢复正常",
+      "url": "https://www.zhihu.com/question/2120075837743685781",
+      "hot_value": 3980000
+    },
+    {
+      "rank": 2,
+      "title": "如何评价 DeepSeek 在 DeepSWE 所得 80 分中有 50 分为假阳性，修正后得分不足 GPT 一半",
+      "url": "https://www.zhihu.com/question/2119826990555517875",
+      "hot_value": 3180000
+    },
+    {
+      "rank": 3,
+      "title": "目前你看过最夯的红果短剧是哪一部",
+      "url": "https://www.zhihu.com/question/2102129179626050061",
+      "hot_value": 1400000
+    },
+    {
+      "rank": 4,
+      "title": "在四年多的俄乌战争中，俄罗斯🇷🇺为什么始终打不下乌克兰🇺🇦",
+      "url": "https://www.zhihu.com/question/2095485091183063581",
+      "hot_value": 1290000
+    },
+    {
+      "rank": 5,
+      "title": "怎样看待原点星辉发布开源新引擎，引入 MITNC 协议，成中国首家拒绝向 Anthropic 授权的 AI 公司",
+      "url": "https://www.zhihu.com/question/2120161975770675166",
+      "hot_value": 1100000
+    },
+    {
+      "rank": 6,
+      "title": "每次都想对 DeepSeek 说谢谢是什么毛病",
+      "url": "https://www.zhihu.com/question/1954971259898159605",
+      "hot_value": 1000000
+    },
+    {
+      "rank": 7,
+      "title": "黄健翔批评少儿足球直播乱象，董路回应「欲加之罪何患无辞」，双方核心争议是什么",
+      "url": "https://www.zhihu.com/question/2118764293353166785",
+      "hot_value": 900000
+    },
+    {
+      "rank": 8,
+      "title": "《红楼梦》袭人坚决支持薛宝钗，为何被嫁蒋玉菡",
+      "url": "https://www.zhihu.com/question/564544904",
+      "hot_value": 800000
+    },
+    {
+      "rank": 9,
+      "title": "追光新片《林冲：风雪山神庙》带给你的感受如何？值得期待吗",
+      "url": "https://www.zhihu.com/question/2120196455315005775",
+      "hot_value": 620000
+    },
+    {
+      "rank": 10,
+      "title": "《柳叶刀》研究称奥司他韦对危重流感患者或增加死亡风险，普通患者还能吃吗？日常该如何安全使用奥司他韦",
+      "url": "https://www.zhihu.com/question/2118334010631909682",
+      "hot_value": 590000
+    },
+    {
+      "rank": 11,
+      "title": "媒体称食用油开封近俩月就报废，是这样吗？如何判断家里的食用油还能不能吃",
+      "url": "https://www.zhihu.com/question/2041938890223608810",
+      "hot_value": 580000
+    },
+    {
+      "rank": 12,
+      "title": "米哈游要求 20 余家平台停止旗下游戏账号交易，该举措能遏制初始号黑灰产吗",
+      "url": "https://www.zhihu.com/question/2119874670103222093",
+      "hot_value": 580000
+    },
+    {
+      "rank": 13,
+      "title": "早餐吃什么，是最省事但是又好吃的",
+      "url": "https://www.zhihu.com/question/12643158597",
+      "hot_value": 570000
+    },
+    {
+      "rank": 14,
+      "title": "江波龙推出全新 LPDIMM 可插拔内存，性能更强功耗更低，普通用户值得等这类新品吗",
+      "url": "https://www.zhihu.com/question/2119070385857681104",
+      "hot_value": 560000
+    },
+    {
+      "rank": 15,
+      "title": "关于《复仇者联盟 5》你最想吐槽的是什么",
+      "url": "https://www.zhihu.com/question/2118805920406827852",
+      "hot_value": 550000
+    }
+  ],
+  "hackernews": [
+    {
+      "rank": 1,
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "score": 293,
+      "author": "ksec",
+      "comments": 119,
+      "hn_url": "https://news.ycombinator.com/item?id=51062875"
+    },
+    {
+      "rank": 2,
+      "title": "Everyone is building something and no one is using anything",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "score": 566,
+      "author": "thelamer",
+      "comments": 400,
+      "hn_url": "https://news.ycombinator.com/item?id=51061881"
+    },
+    {
+      "rank": 3,
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "score": 42,
+      "author": "geox",
+      "comments": 1,
+      "hn_url": "https://news.ycombinator.com/item?id=51055663"
+    },
+    {
+      "rank": 4,
+      "title": "Global Blackboard service outage due to security incident",
+      "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+      "score": 68,
+      "author": "dwm",
+      "comments": 19,
+      "hn_url": "https://news.ycombinator.com/item?id=51062716"
+    },
+    {
+      "rank": 5,
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "score": 28,
+      "author": "acossta",
+      "comments": 1,
+      "hn_url": "https://news.ycombinator.com/item?id=51063954"
+    },
+    {
+      "rank": 6,
+      "title": "We are investigating a security incident affecting the Gem platform",
+      "url": "https://status.gem.com",
+      "score": 79,
+      "author": "jequals5",
+      "comments": 44,
+      "hn_url": "https://news.ycombinator.com/item?id=51061402"
+    },
+    {
+      "rank": 7,
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "score": 27,
+      "author": "geox",
+      "comments": 0,
+      "hn_url": "https://news.ycombinator.com/item?id=51057952"
+    },
+    {
+      "rank": 8,
+      "title": "The bitter lesson of biology: Compute doesn’t always win",
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "score": 73,
+      "author": "JohnHammersley",
+      "comments": 77,
+      "hn_url": "https://news.ycombinator.com/item?id=51061657"
+    },
+    {
+      "rank": 9,
+      "title": "Simpler, Faster, Alternative to Nix",
+      "url": "https://namios.dev/#",
+      "score": 230,
+      "author": "kunnbb",
+      "comments": 116,
+      "hn_url": "https://news.ycombinator.com/item?id=51060641"
+    },
+    {
+      "rank": 10,
+      "title": "Roughly Here: Finds where you are from network delay alone",
+      "url": "https://roughlyhere.com/",
+      "score": 42,
+      "author": "theanonymousone",
+      "comments": 22,
+      "hn_url": "https://news.ycombinator.com/item?id=51053815"
+    },
+    {
+      "rank": 11,
+      "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
+      "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
+      "score": 12,
+      "author": "holdingunsteady",
+      "comments": 0,
+      "hn_url": "https://news.ycombinator.com/item?id=51063915"
+    },
+    {
+      "rank": 12,
+      "title": "Building a Private AI Homelab",
+      "url": "https://www.warman.life/blog/2026-12-25-private-ai-homelab/",
+      "score": 21,
+      "author": "shaunatfe",
+      "comments": 4,
+      "hn_url": "https://news.ycombinator.com/item?id=51053076"
+    },
+    {
+      "rank": 13,
+      "title": "If using Opus 5.6, check your projects and skills with a different provider",
+      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+      "score": 305,
+      "author": "Betelbuddy",
+      "comments": 113,
+      "hn_url": "https://news.ycombinator.com/item?id=51062162"
+    },
+    {
+      "rank": 14,
+      "title": "HORNET: High-Speed Onion Routing at the Network Layer (2016)",
+      "url": "https://arxiv.org/abs/1507.05724",
+      "score": 13,
+      "author": "Bluestein",
+      "comments": 1,
+      "hn_url": "https://news.ycombinator.com/item?id=51054650"
+    },
+    {
+      "rank": 15,
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "score": 187,
+      "author": "tuct",
+      "comments": 51,
+      "hn_url": "https://news.ycombinator.com/item?id=51059526"
+    }
+  ]
+}
