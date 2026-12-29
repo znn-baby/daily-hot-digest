@@ -1,0 +1,504 @@
+{
+  "github_trending": [
+    {
+      "rank": 1,
+      "title": "0x0funky / agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "stars": "12834",
+      "stars_today": "2,028 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 2,
+      "title": "BitterSecurity / Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "stars": "30124",
+      "stars_today": "2,514 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 3,
+      "title": "Thysrael / Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "stars": "23656",
+      "stars_today": "1,223 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 4,
+      "title": "thisnick / agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "stars": "5060",
+      "stars_today": "1,875 stars today",
+      "language": "Rust"
+    },
+    {
+      "rank": 5,
+      "title": "shinyobjectz / raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+      "stars": "7606",
+      "stars_today": "222 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 6,
+      "title": "infiniflow / ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "stars": "96599",
+      "stars_today": "273 stars today",
+      "language": "Go"
+    },
+    {
+      "rank": 7,
+      "title": "Panniantong / Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "stars": "130106",
+      "stars_today": "1,682 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 8,
+      "title": "mattpocock / skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": "360624",
+      "stars_today": "1,073 stars today",
+      "language": "Shell"
+    },
+    {
+      "rank": 9,
+      "title": "pbakaus / impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "stars": "132886",
+      "stars_today": "528 stars today",
+      "language": "Rust"
+    },
+    {
+      "rank": 10,
+      "title": "HeyPuter / everything",
+      "url": "https://github.com/HeyPuter/everything",
+      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "stars": "17243",
+      "stars_today": "865 stars today",
+      "language": "JavaScript"
+    },
+    {
+      "rank": 11,
+      "title": "NousResearch / hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "stars": "277417",
+      "stars_today": "365 stars today",
+      "language": "Python"
+    }
+  ],
+  "lobsters": [],
+  "sspai": [
+    {
+      "rank": 1,
+      "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单Matrix机器人昨天 17:03",
+      "url": "https://sspai.com/post/121846",
+      "author": "Matrix机器人",
+      "summary": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单"
+    },
+    {
+      "rank": 2,
+      "title": "对话 INFTYLAB：一个「设计师团队」的产品哲学少数派编辑部昨天 14:23视频",
+      "url": "https://sspai.com/post/121807",
+      "author": "少数派编辑部",
+      "summary": "对话 INFTYLAB：一个「设计师团队」的产品哲学"
+    },
+    {
+      "rank": 3,
+      "title": "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你JasonGO昨天 10:39Matrix精选",
+      "url": "https://sspai.com/post/120982",
+      "author": "JasonGO",
+      "summary": "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你"
+    },
+    {
+      "rank": 4,
+      "title": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等少数派编辑部昨天 08:26派早报",
+      "url": "https://sspai.com/post/121835",
+      "author": "少数派编辑部",
+      "summary": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等"
+    },
+    {
+      "rank": 5,
+      "title": "派评 | 近期值得关注的 App少数派编辑部前天 18:03",
+      "url": "https://sspai.com/post/121804",
+      "author": "少数派编辑部",
+      "summary": "派评 | 近期值得关注的 App"
+    },
+    {
+      "rank": 6,
+      "title": "你的 2026 年度照片？一派讨论点击了解详情",
+      "url": "https://sspai.com/bullet/1798509574",
+      "author": "一派讨论",
+      "summary": "你的 2026 年度照片？"
+    },
+    {
+      "rank": 7,
+      "title": "教育的新目标，绝不是换套题来做朱近野前天 14:14Matrix精选",
+      "url": "https://sspai.com/post/121710",
+      "author": "朱近野",
+      "summary": "教育的新目标，绝不是换套题来做"
+    },
+    {
+      "rank": 8,
+      "title": "一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势JinWanng前天 11:33Matrix精选",
+      "url": "https://sspai.com/post/121230",
+      "author": "JinWanng",
+      "summary": "一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势"
+    },
+    {
+      "rank": 9,
+      "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制少数派编辑部前天 07:21派早报",
+      "url": "https://sspai.com/post/121734",
+      "author": "少数派编辑部",
+      "summary": "派早报：国补带动销售超 2.4 万亿，将优化实施机制"
+    },
+    {
+      "rank": 10,
+      "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？玉树芝兰12/27Matrix精选",
+      "url": "https://sspai.com/post/121442",
+      "author": "玉树芝兰",
+      "summary": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？"
+    },
+    {
+      "rank": 11,
+      "title": "99 元，给新的一年留一点惊喜什么陈12/26",
+      "url": "https://sspai.com/post/121563",
+      "author": "什么陈",
+      "summary": "99 元，给新的一年留一点惊喜"
+    }
+  ],
+  "weibo": [
+    {
+      "rank": 1,
+      "title": "长白头发可能是身体在保护你",
+      "url": "https://s.weibo.com/weibo?q=%E9%95%BF%E7%99%BD%E5%A4%B4%E5%8F%91%E5%8F%AF%E8%83%BD%E6%98%AF%E8%BA%AB%E4%BD%93%E5%9C%A8%E4%BF%9D%E6%8A%A4%E4%BD%A0",
+      "hot_value": 86000
+    },
+    {
+      "rank": 2,
+      "title": "内娱拍不出的上位感AI短剧给了",
+      "url": "https://s.weibo.com/weibo?q=%E5%86%85%E5%A8%B1%E6%8B%8D%E4%B8%8D%E5%87%BA%E7%9A%84%E4%B8%8A%E4%BD%8D%E6%84%9FAI%E7%9F%AD%E5%89%A7%E7%BB%99%E4%BA%86",
+      "hot_value": 68000
+    },
+    {
+      "rank": 3,
+      "title": "一组数据感知中国经济发展活力",
+      "url": "https://s.weibo.com/weibo?q=%E4%B8%80%E7%BB%84%E6%95%B0%E6%8D%AE%E6%84%9F%E7%9F%A5%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%8F%91%E5%B1%95%E6%B4%BB%E5%8A%9B",
+      "hot_value": 55000
+    },
+    {
+      "rank": 4,
+      "title": "谭秦东曾说当年是被校友举报",
+      "url": "https://s.weibo.com/weibo?q=%E8%B0%AD%E7%A7%A6%E4%B8%9C%E6%9B%BE%E8%AF%B4%E5%BD%93%E5%B9%B4%E6%98%AF%E8%A2%AB%E6%A0%A1%E5%8F%8B%E4%B8%BE%E6%8A%A5",
+      "hot_value": 53000
+    },
+    {
+      "rank": 5,
+      "title": "王天辰郭晓婷吻戏激烈",
+      "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E5%A4%A9%E8%BE%B0%E9%83%AD%E6%99%93%E5%A9%B7%E5%90%BB%E6%88%8F%E6%BF%80%E7%83%88",
+      "hot_value": 52000
+    },
+    {
+      "rank": 6,
+      "title": "金晨路人缘",
+      "url": "https://s.weibo.com/weibo?q=%E9%87%91%E6%99%A8%E8%B7%AF%E4%BA%BA%E7%BC%98",
+      "hot_value": 52000
+    },
+    {
+      "rank": 7,
+      "title": "杨超越一直聊八卦被限流",
+      "url": "https://s.weibo.com/weibo?q=%E6%9D%A8%E8%B6%85%E8%B6%8A%E4%B8%80%E7%9B%B4%E8%81%8A%E5%85%AB%E5%8D%A6%E8%A2%AB%E9%99%90%E6%B5%81",
+      "hot_value": 52000
+    },
+    {
+      "rank": 8,
+      "title": "谭秦东去世妻子发讣告",
+      "url": "https://s.weibo.com/weibo?q=%E8%B0%AD%E7%A7%A6%E4%B8%9C%E5%8E%BB%E4%B8%96%E5%A6%BB%E5%AD%90%E5%8F%91%E8%AE%A3%E5%91%8A",
+      "hot_value": 52000
+    },
+    {
+      "rank": 9,
+      "title": "古巴问题或成中俄美关系新变量",
+      "url": "https://s.weibo.com/weibo?q=%E5%8F%A4%E5%B7%B4%E9%97%AE%E9%A2%98%E6%88%96%E6%88%90%E4%B8%AD%E4%BF%84%E7%BE%8E%E5%85%B3%E7%B3%BB%E6%96%B0%E5%8F%98%E9%87%8F",
+      "hot_value": 52000
+    },
+    {
+      "rank": 10,
+      "title": "发现AI的浓度越来越高了",
+      "url": "https://s.weibo.com/weibo?q=%E5%8F%91%E7%8E%B0AI%E7%9A%84%E6%B5%93%E5%BA%A6%E8%B6%8A%E6%9D%A5%E8%B6%8A%E9%AB%98%E4%BA%86",
+      "hot_value": 52000
+    },
+    {
+      "rank": 11,
+      "title": "嗯哼男版霍思燕",
+      "url": "https://s.weibo.com/weibo?q=%E5%97%AF%E5%93%BC%E7%94%B7%E7%89%88%E9%9C%8D%E6%80%9D%E7%87%95",
+      "hot_value": 52000
+    },
+    {
+      "rank": 12,
+      "title": "国补",
+      "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E8%A1%A5",
+      "hot_value": 52000
+    },
+    {
+      "rank": 13,
+      "title": "鸿茅药酒事件后谭秦东接受精神治疗",
+      "url": "https://s.weibo.com/weibo?q=%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92%E4%BA%8B%E4%BB%B6%E5%90%8E%E8%B0%AD%E7%A7%A6%E4%B8%9C%E6%8E%A5%E5%8F%97%E7%B2%BE%E7%A5%9E%E6%B2%BB%E7%96%97",
+      "hot_value": 52000
+    },
+    {
+      "rank": 14,
+      "title": "朴灿烈澄清",
+      "url": "https://s.weibo.com/weibo?q=%E6%9C%B4%E7%81%BF%E7%83%88%E6%BE%84%E6%B8%85",
+      "hot_value": 52000
+    },
+    {
+      "rank": 15,
+      "title": "2027燃油车退出国补",
+      "url": "https://s.weibo.com/weibo?q=2027%E7%87%83%E6%B2%B9%E8%BD%A6%E9%80%80%E5%87%BA%E5%9B%BD%E8%A1%A5",
+      "hot_value": 47000
+    }
+  ],
+  "zhihu": [
+    {
+      "rank": 1,
+      "title": "怎么看待 AI 公司创始人黄斌香港酒店坠楼身亡，生前疑投资亏损 1 亿港元",
+      "url": "https://www.zhihu.com/question/2120952702813352894",
+      "hot_value": 3090000
+    },
+    {
+      "rank": 2,
+      "title": "如何评价刘强东启动京东「涅槃计划」，希望在 AI 时代尽可能保住员工岗位？这个计划能实现吗",
+      "url": "https://www.zhihu.com/question/2121281641649922051",
+      "hot_value": 2440000
+    },
+    {
+      "rank": 3,
+      "title": "2027 年「两新」政策公布，手机、电脑等数码补贴退出，如何解读该调整？哪些行业将迎来新机会",
+      "url": "https://www.zhihu.com/question/2121362846495930335",
+      "hot_value": 1950000
+    },
+    {
+      "rank": 4,
+      "title": "如果让 AI 参加高考（满分 750），AI 可以取得多少分",
+      "url": "https://www.zhihu.com/question/2106001267780863616",
+      "hot_value": 1710000
+    },
+    {
+      "rank": 5,
+      "title": "央视怒批狼性文化，国内最早带头推行狼性文化的是哪家公司？让国内的就业环境发生了怎样的变化",
+      "url": "https://www.zhihu.com/question/2120557990348592710",
+      "hot_value": 1330000
+    },
+    {
+      "rank": 6,
+      "title": "美国为什么要这个时间打击古巴？能从古巴获得什么收益",
+      "url": "https://www.zhihu.com/question/2120904139660195776",
+      "hot_value": 1180000
+    },
+    {
+      "rank": 7,
+      "title": "如何评价《明日方舟：终末地》2.0 版本「苍白的终结者」版本前瞻特别节目",
+      "url": "https://www.zhihu.com/question/2121354064147633299",
+      "hot_value": 1160000
+    },
+    {
+      "rank": 8,
+      "title": "网友称《后会友期》中的嘉宾本来只是不来往，经过调解之后变成了仇人，真是这样吗？调解为何弄巧成拙了",
+      "url": "https://www.zhihu.com/question/2121230058362893197",
+      "hot_value": 1020000
+    },
+    {
+      "rank": 9,
+      "title": "清末又没报纸广播，鸦片甲午等战争败了为啥清廷不封锁消息",
+      "url": "https://www.zhihu.com/question/2118403658647978784",
+      "hot_value": 1010000
+    },
+    {
+      "rank": 10,
+      "title": "如何看待 ChatGPT 输入框能预测用户下一句话？ 它能猜到用户要修改什么，为什么不一开始就做好",
+      "url": "https://www.zhihu.com/question/2120977077507847315",
+      "hot_value": 1010000
+    },
+    {
+      "rank": 11,
+      "title": "李承乾要是忍忍，能忍到继位吗",
+      "url": "https://www.zhihu.com/question/1898153253767709488",
+      "hot_value": 1010000
+    },
+    {
+      "rank": 12,
+      "title": "7 岁姐姐推倒 2 岁妹妹，致其缝了四针，妈妈崩溃称「已是第二次」，这种情况应该怎么教育引导孩子",
+      "url": "https://www.zhihu.com/question/2120851035371717731",
+      "hot_value": 960000
+    },
+    {
+      "rank": 13,
+      "title": "普京承认俄制导弹因技术故障偏离航线、进入芬兰领空，可能引发哪些安全风险？相关国家应承担怎样的责任",
+      "url": "https://www.zhihu.com/question/2121162524976603849",
+      "hot_value": 900000
+    },
+    {
+      "rank": 14,
+      "title": "如何看待全球大模型周调用量 TOP5 中国占四席且 DeepSeek 过半，说明国产模型已经赢在使用量了吗",
+      "url": "https://www.zhihu.com/question/2120922892573660117",
+      "hot_value": 820000
+    },
+    {
+      "rank": 15,
+      "title": "芬兰如果坚决进攻，二战会如何演变",
+      "url": "https://www.zhihu.com/question/2119024411412058299",
+      "hot_value": 820000
+    }
+  ],
+  "hackernews": [
+    {
+      "rank": 1,
+      "title": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "score": 1301,
+      "author": "acossta",
+      "comments": 677,
+      "hn_url": "https://news.ycombinator.com/item?id=51104011"
+    },
+    {
+      "rank": 2,
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "score": 124,
+      "author": "MrFinch",
+      "comments": 25,
+      "hn_url": "https://news.ycombinator.com/item?id=51109070"
+    },
+    {
+      "rank": 3,
+      "title": "Europe's Electricity, Live",
+      "url": "https://380kv.eu/",
+      "score": 388,
+      "author": "plurby",
+      "comments": 161,
+      "hn_url": "https://news.ycombinator.com/item?id=51106419"
+    },
+    {
+      "rank": 4,
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "score": 352,
+      "author": "CostasSarantino",
+      "comments": 95,
+      "hn_url": "https://news.ycombinator.com/item?id=51105330"
+    },
+    {
+      "rank": 5,
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "score": 25,
+      "author": "agusnicco",
+      "comments": 5,
+      "hn_url": "https://news.ycombinator.com/item?id=51109304"
+    },
+    {
+      "rank": 6,
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "score": 662,
+      "author": "g0xA52A2A",
+      "comments": 366,
+      "hn_url": "https://news.ycombinator.com/item?id=51102198"
+    },
+    {
+      "rank": 7,
+      "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+      "url": "https://osano.ai/words/anthropic-is-evil",
+      "score": 406,
+      "author": "arlogilbert",
+      "comments": 168,
+      "hn_url": "https://news.ycombinator.com/item?id=51107845"
+    },
+    {
+      "rank": 8,
+      "title": "We have forgotten that privacy is a means, not a goal [video]",
+      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+      "score": 43,
+      "author": "layer8",
+      "comments": 11,
+      "hn_url": "https://news.ycombinator.com/item?id=51108394"
+    },
+    {
+      "rank": 9,
+      "title": "Building language models from scratch [video]",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "score": 186,
+      "author": "freelaptops",
+      "comments": 18,
+      "hn_url": "https://news.ycombinator.com/item?id=51106023"
+    },
+    {
+      "rank": 10,
+      "title": "Discovery of auroral radio emission from the exoplanet β Pictoris b",
+      "url": "https://arxiv.org/abs/2609.16720",
+      "score": 40,
+      "author": "taubek",
+      "comments": 17,
+      "hn_url": "https://news.ycombinator.com/item?id=51108037"
+    },
+    {
+      "rank": 11,
+      "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+      "url": "https://github.com/kpdyer/dualcoll",
+      "score": 97,
+      "author": "kpdyer",
+      "comments": 12,
+      "hn_url": "https://news.ycombinator.com/item?id=51107070"
+    },
+    {
+      "rank": 12,
+      "title": "Six Polls Say Americans Have Lost Confidence in Food Safety",
+      "url": "https://www.marlerblog.com/case-news/six-polls-say-americans-have-lost-confidence-in-food-safety-project-2027-is-what-policymakers-can-do-about-it/",
+      "score": 9,
+      "author": "speckx",
+      "comments": 0,
+      "hn_url": "https://news.ycombinator.com/item?id=51109633"
+    },
+    {
+      "rank": 13,
+      "title": "SBCL 2.7",
+      "url": "https://sbcl.org/news.html#2.7.0",
+      "score": 77,
+      "author": "slyrus",
+      "comments": 16,
+      "hn_url": "https://news.ycombinator.com/item?id=51108402"
+    },
+    {
+      "rank": 14,
+      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "url": "https://kantiai.com/",
+      "score": 196,
+      "author": "saretup",
+      "comments": 75,
+      "hn_url": "https://news.ycombinator.com/item?id=51104266"
+    },
+    {
+      "rank": 15,
+      "title": "Cybersecurity's Holiday from Hell",
+      "url": "https://www.groundlevel-ai.com/p/ai-cyberattacks-cybersecurity-burnout",
+      "score": 29,
+      "author": "sharongoldman",
+      "comments": 7,
+      "hn_url": "https://news.ycombinator.com/item?id=51107919"
+    }
+  ]
+}
