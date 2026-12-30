@@ -1,0 +1,547 @@
+{
+  "github_trending": [
+    {
+      "rank": 1,
+      "title": "cursor / plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "stars": "32581",
+      "stars_today": "2,631 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 2,
+      "title": "0x0funky / agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "stars": "14729",
+      "stars_today": "2,252 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 3,
+      "title": "mattpocock / skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": "362343",
+      "stars_today": "1,703 stars today",
+      "language": "Shell"
+    },
+    {
+      "rank": 4,
+      "title": "OpenBMB / VoxCPM",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "stars": "46665",
+      "stars_today": "487 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 5,
+      "title": "pbakaus / impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "stars": "133965",
+      "stars_today": "1,077 stars today",
+      "language": "Rust"
+    },
+    {
+      "rank": 6,
+      "title": "BitterSecurity / Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "stars": "32026",
+      "stars_today": "2,028 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 7,
+      "title": "infiniflow / ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "stars": "97190",
+      "stars_today": "626 stars today",
+      "language": "Go"
+    },
+    {
+      "rank": 8,
+      "title": "thisnick / agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "description": "Paused. Updates: thisnick.me/updates",
+      "stars": "5772",
+      "stars_today": "978 stars today",
+      "language": "HTML"
+    },
+    {
+      "rank": 9,
+      "title": "coreyhaines31 / marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+      "stars": "69903",
+      "stars_today": "409 stars today",
+      "language": "JavaScript"
+    },
+    {
+      "rank": 10,
+      "title": "opendatalab / MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "stars": "89678",
+      "stars_today": "487 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 11,
+      "title": "firecrawl / firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "stars": "226355",
+      "stars_today": "504 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 12,
+      "title": "obra / superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "stars": "346094",
+      "stars_today": "580 stars today",
+      "language": "Shell"
+    },
+    {
+      "rank": 13,
+      "title": "physicsdolphin / nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "stars": "5798",
+      "stars_today": "1,217 stars today",
+      "language": "Rust"
+    },
+    {
+      "rank": 14,
+      "title": "yushui2022 / Moltskin-Browser",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "stars": "2796",
+      "stars_today": "600 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 15,
+      "title": "NousResearch / hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "stars": "278189",
+      "stars_today": "779 stars today",
+      "language": "Python"
+    }
+  ],
+  "lobsters": [],
+  "sspai": [
+    {
+      "rank": 1,
+      "title": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道一群小羊说昨天 17:00Matrix精选",
+      "url": "https://sspai.com/post/121517",
+      "author": "一群小羊说",
+      "summary": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道"
+    },
+    {
+      "rank": 2,
+      "title": "看什么·特别篇 | 为你的 2026 年度最佳颁个奖分享 2026 年让你念念不忘的作品，为你心中的它颁个奖。少数派编辑部昨天 15:00",
+      "url": "https://sspai.com/post/121770",
+      "author": "少数派编辑部",
+      "summary": "看什么·特别篇 | 为你的 2026 年度最佳颁个奖"
+    },
+    {
+      "rank": 3,
+      "title": "《明日公园·少数派播客》特辑已经上线，欢迎订阅少数派播客昨天 13:51",
+      "url": "https://sspai.com/post/121876",
+      "author": "少数派播客",
+      "summary": "《明日公园·少数派播客》特辑已经上线，欢迎订阅"
+    },
+    {
+      "rank": 4,
+      "title": "App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标少数派00382289昨天 10:13Matrix精选",
+      "url": "https://sspai.com/post/121562",
+      "author": "少数派00382289",
+      "summary": "App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标"
+    },
+    {
+      "rank": 5,
+      "title": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等少数派编辑部昨天 07:54派早报",
+      "url": "https://sspai.com/post/121914",
+      "author": "少数派编辑部",
+      "summary": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等"
+    },
+    {
+      "rank": 6,
+      "title": "你的 2026 年度照片？一派讨论点击了解详情",
+      "url": "https://sspai.com/bullet/1798509574",
+      "author": "一派讨论",
+      "summary": "你的 2026 年度照片？"
+    },
+    {
+      "rank": 7,
+      "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单Matrix机器人前天 17:03",
+      "url": "https://sspai.com/post/121846",
+      "author": "Matrix机器人",
+      "summary": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单"
+    },
+    {
+      "rank": 8,
+      "title": "对话 INFTYLAB：一个「设计师团队」的产品哲学少数派编辑部前天 14:23视频",
+      "url": "https://sspai.com/post/121807",
+      "author": "少数派编辑部",
+      "summary": "对话 INFTYLAB：一个「设计师团队」的产品哲学"
+    },
+    {
+      "rank": 9,
+      "title": "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你JasonGO前天 10:39Matrix精选",
+      "url": "https://sspai.com/post/120982",
+      "author": "JasonGO",
+      "summary": "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你"
+    },
+    {
+      "rank": 10,
+      "title": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等少数派编辑部前天 08:26派早报",
+      "url": "https://sspai.com/post/121835",
+      "author": "少数派编辑部",
+      "summary": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等"
+    },
+    {
+      "rank": 11,
+      "title": "飞速转动的 2026 年快要过去，来和它做个告别吧？一派投票点击了解详情",
+      "url": "https://sspai.com/bullet/1797911912",
+      "author": "一派投票",
+      "summary": "飞速转动的 2026 年快要过去，来和它做个告别吧？"
+    },
+    {
+      "rank": 12,
+      "title": "派评 | 近期值得关注的 App少数派编辑部12/28",
+      "url": "https://sspai.com/post/121804",
+      "author": "少数派编辑部",
+      "summary": "派评 | 近期值得关注的 App"
+    }
+  ],
+  "weibo": [
+    {
+      "rank": 1,
+      "title": "现在就出发",
+      "url": "https://s.weibo.com/weibo?q=%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%91",
+      "hot_value": 592000
+    },
+    {
+      "rank": 2,
+      "title": "这种后背痛不是肩周炎是心梗",
+      "url": "https://s.weibo.com/weibo?q=%E8%BF%99%E7%A7%8D%E5%90%8E%E8%83%8C%E7%97%9B%E4%B8%8D%E6%98%AF%E8%82%A9%E5%91%A8%E7%82%8E%E6%98%AF%E5%BF%83%E6%A2%97",
+      "hot_value": 420000
+    },
+    {
+      "rank": 3,
+      "title": "节前市场供应丰富消费持续升温",
+      "url": "https://s.weibo.com/weibo?q=%E8%8A%82%E5%89%8D%E5%B8%82%E5%9C%BA%E4%BE%9B%E5%BA%94%E4%B8%B0%E5%AF%8C%E6%B6%88%E8%B4%B9%E6%8C%81%E7%BB%AD%E5%8D%87%E6%B8%A9",
+      "hot_value": 327000
+    },
+    {
+      "rank": 4,
+      "title": "跨晚上京东抽大奖买同款看独家直播",
+      "url": "https://s.weibo.com/weibo?q=%E8%B7%A8%E6%99%9A%E4%B8%8A%E4%BA%AC%E4%B8%9C%E6%8A%BD%E5%A4%A7%E5%A5%96%E4%B9%B0%E5%90%8C%E6%AC%BE%E7%9C%8B%E7%8B%AC%E5%AE%B6%E7%9B%B4%E6%92%AD",
+      "hot_value": 0
+    },
+    {
+      "rank": 5,
+      "title": "科技巨头承认破坏性扫描纸质书训练AI",
+      "url": "https://s.weibo.com/weibo?q=%E7%A7%91%E6%8A%80%E5%B7%A8%E5%A4%B4%E6%89%BF%E8%AE%A4%E7%A0%B4%E5%9D%8F%E6%80%A7%E6%89%AB%E6%8F%8F%E7%BA%B8%E8%B4%A8%E4%B9%A6%E8%AE%AD%E7%BB%83AI",
+      "hot_value": 162000
+    },
+    {
+      "rank": 6,
+      "title": "越来越多攻击者尝试入侵银行系统",
+      "url": "https://s.weibo.com/weibo?q=%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%A4%9A%E6%94%BB%E5%87%BB%E8%80%85%E5%B0%9D%E8%AF%95%E5%85%A5%E4%BE%B5%E9%93%B6%E8%A1%8C%E7%B3%BB%E7%BB%9F",
+      "hot_value": 161000
+    },
+    {
+      "rank": 7,
+      "title": "董子健评论区现状",
+      "url": "https://s.weibo.com/weibo?q=%E8%91%A3%E5%AD%90%E5%81%A5%E8%AF%84%E8%AE%BA%E5%8C%BA%E7%8E%B0%E7%8A%B6",
+      "hot_value": 158000
+    },
+    {
+      "rank": 8,
+      "title": "周黑鸭风味守护大使许飞",
+      "url": "https://s.weibo.com/weibo?q=%E5%91%A8%E9%BB%91%E9%B8%AD%E9%A3%8E%E5%91%B3%E5%AE%88%E6%8A%A4%E5%A4%A7%E4%BD%BF%E8%AE%B8%E9%A3%9E",
+      "hot_value": 0
+    },
+    {
+      "rank": 9,
+      "title": "蒙淇淇为孙怡发声",
+      "url": "https://s.weibo.com/weibo?q=%E8%92%99%E6%B7%87%E6%B7%87%E4%B8%BA%E5%AD%99%E6%80%A1%E5%8F%91%E5%A3%B0",
+      "hot_value": 155000
+    },
+    {
+      "rank": 10,
+      "title": "吴宜泽这是承认了吗",
+      "url": "https://s.weibo.com/weibo?q=%E5%90%B4%E5%AE%9C%E6%B3%BD%E8%BF%99%E6%98%AF%E6%89%BF%E8%AE%A4%E4%BA%86%E5%90%97",
+      "hot_value": 153000
+    },
+    {
+      "rank": 11,
+      "title": "美顺与长生作者没等到开播",
+      "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F%E4%BD%9C%E8%80%85%E6%B2%A1%E7%AD%89%E5%88%B0%E5%BC%80%E6%92%AD",
+      "hot_value": 150000
+    },
+    {
+      "rank": 12,
+      "title": "小米机器人洗衣叠衣超25分钟",
+      "url": "https://s.weibo.com/weibo?q=%E5%B0%8F%E7%B1%B3%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%B4%97%E8%A1%A3%E5%8F%A0%E8%A1%A3%E8%B6%8525%E5%88%86%E9%92%9F",
+      "hot_value": 148000
+    },
+    {
+      "rank": 13,
+      "title": "金价700多专柜1000多的原因",
+      "url": "https://s.weibo.com/weibo?q=%E9%87%91%E4%BB%B7700%E5%A4%9A%E4%B8%93%E6%9F%9C1000%E5%A4%9A%E7%9A%84%E5%8E%9F%E5%9B%A0",
+      "hot_value": 145000
+    },
+    {
+      "rank": 14,
+      "title": "爆料人还在锤孙怡",
+      "url": "https://s.weibo.com/weibo?q=%E7%88%86%E6%96%99%E4%BA%BA%E8%BF%98%E5%9C%A8%E9%94%A4%E5%AD%99%E6%80%A1",
+      "hot_value": 134000
+    },
+    {
+      "rank": 15,
+      "title": "吴宜泽明日将举行粉丝见面会",
+      "url": "https://s.weibo.com/weibo?q=%E5%90%B4%E5%AE%9C%E6%B3%BD%E6%98%8E%E6%97%A5%E5%B0%86%E4%B8%BE%E8%A1%8C%E7%B2%89%E4%B8%9D%E8%A7%81%E9%9D%A2%E4%BC%9A",
+      "hot_value": 129000
+    }
+  ],
+  "zhihu": [
+    {
+      "rank": 1,
+      "title": "南京警方回应「南大碎尸案」仍在持续盯办，30 年命案积案通常如何「盯办」？还有哪些破案突破口",
+      "url": "https://www.zhihu.com/question/2121323967889928382",
+      "hot_value": 2420000
+    },
+    {
+      "rank": 2,
+      "title": "如何评价周杰伦 12 月 30 日零点发布的新的单曲《摇滚圣徒》",
+      "url": "https://www.zhihu.com/question/2121402981476198076",
+      "hot_value": 1680000
+    },
+    {
+      "rank": 3,
+      "title": "99%AI 开发的国产独立游戏《装备大师》发售后卖了 5w+ 份，对此你怎么看",
+      "url": "https://www.zhihu.com/question/2120909305524253963",
+      "hot_value": 1300000
+    },
+    {
+      "rank": 4,
+      "title": "打假网红「铁头」敲诈勒索案二审维持原判获刑八年，该判罚的依据是什么",
+      "url": "https://www.zhihu.com/question/2120921583426590427",
+      "hot_value": 1200000
+    },
+    {
+      "rank": 5,
+      "title": "GTA6 发售后当地汽车盗窃报警降 33%，同期抢劫降一半，游戏真能压住现实犯罪吗",
+      "url": "https://www.zhihu.com/question/2113236654504808839",
+      "hot_value": 1150000
+    },
+    {
+      "rank": 6,
+      "title": "台球厅里以赌球为生的人台球技术有多好",
+      "url": "https://www.zhihu.com/question/51635339",
+      "hot_value": 1120000
+    },
+    {
+      "rank": 7,
+      "title": "港媒报道香港禁止尊界 V800 入境，召回完成后重启审批，具体是什么情况",
+      "url": "https://www.zhihu.com/question/2121631586970101131",
+      "hot_value": 1110000
+    },
+    {
+      "rank": 8,
+      "title": "2026 年 1-11 月中国汽车出口 1092 万辆增 49%，后续增长空间有多大",
+      "url": "https://www.zhihu.com/question/2119951116012106119",
+      "hot_value": 1090000
+    },
+    {
+      "rank": 9,
+      "title": "老版《西游记》好在哪里？为什么现在技术进步了反而拍不出经典来了",
+      "url": "https://www.zhihu.com/question/20527350",
+      "hot_value": 1030000
+    },
+    {
+      "rank": 10,
+      "title": "如何看待演员孙怡回应与吴宜泽恋情，称「我承认对他有过好感，当小三我不认」",
+      "url": "https://www.zhihu.com/question/2121673702240805917",
+      "hot_value": 1000000
+    },
+    {
+      "rank": 11,
+      "title": "网友称妈妈在中日友好医院就诊后被大数据筛查出胰腺疾病风险，为什么 AI 能从胸部 CT 发现胰腺问题",
+      "url": "https://www.zhihu.com/question/2121202620434084998",
+      "hot_value": 970000
+    },
+    {
+      "rank": 12,
+      "title": "怎么看 Anthropic 刚道歉下架数据收集，Claude 又被曝藏有两套设备指纹采集系统",
+      "url": "https://www.zhihu.com/question/2121624287287173614",
+      "hot_value": 920000
+    },
+    {
+      "rank": 13,
+      "title": "怎么看「后千禧年数学难题」首题提出仅 4 天，匿名者上传 1816 万行代码，已通过 MIT 四项验证",
+      "url": "https://www.zhihu.com/question/2121370976994776664",
+      "hot_value": 870000
+    },
+    {
+      "rank": 14,
+      "title": "从三年累销超 160 万辆，到比亚迪第二代海鸥上市即热销，这款纯电车凭什么能火两代",
+      "url": "https://www.zhihu.com/question/2121602619328165016",
+      "hot_value": 760000
+    },
+    {
+      "rank": 15,
+      "title": "2027 年手机退出国补，深圳却宣布购买超 6000 元的手机补贴 500 元，为什么要专给高端手机发补贴",
+      "url": "https://www.zhihu.com/question/2121572756496181193",
+      "hot_value": 740000
+    }
+  ],
+  "hackernews": [
+    {
+      "rank": 1,
+      "title": "NIST – Cryptographic Algorithm Transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "score": 103,
+      "author": "jacobedawson",
+      "comments": 19,
+      "hn_url": "https://news.ycombinator.com/item?id=51125724"
+    },
+    {
+      "rank": 2,
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "score": 820,
+      "author": "frabjoused",
+      "comments": 410,
+      "hn_url": "https://news.ycombinator.com/item?id=51120999"
+    },
+    {
+      "rank": 3,
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "score": 630,
+      "author": "jonathanhuang",
+      "comments": 133,
+      "hn_url": "https://news.ycombinator.com/item?id=51120884"
+    },
+    {
+      "rank": 4,
+      "title": "Cryptography's Main-Character-Syndrome Problem",
+      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+      "score": 83,
+      "author": "upofadown",
+      "comments": 15,
+      "hn_url": "https://news.ycombinator.com/item?id=51125003"
+    },
+    {
+      "rank": 5,
+      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "score": 55,
+      "author": "nickdrozd",
+      "comments": 8,
+      "hn_url": "https://news.ycombinator.com/item?id=51125212"
+    },
+    {
+      "rank": 6,
+      "title": "How to Install Anubis on SteamOS",
+      "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+      "score": 19,
+      "author": "xena",
+      "comments": 7,
+      "hn_url": "https://news.ycombinator.com/item?id=51125868"
+    },
+    {
+      "rank": 7,
+      "title": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
+      "url": "https://arxiv.org/abs/2612.40127",
+      "score": 30,
+      "author": "stinger",
+      "comments": 5,
+      "hn_url": "https://news.ycombinator.com/item?id=51125566"
+    },
+    {
+      "rank": 8,
+      "title": "RSS is the best social media network/platform/protocol, here's why",
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "score": 257,
+      "author": "speckx",
+      "comments": 96,
+      "hn_url": "https://news.ycombinator.com/item?id=51123718"
+    },
+    {
+      "rank": 9,
+      "title": "Down the USB-C rabbit hole",
+      "url": "https://chuck.is/usb-c/",
+      "score": 273,
+      "author": "speckx",
+      "comments": 165,
+      "hn_url": "https://news.ycombinator.com/item?id=51121362"
+    },
+    {
+      "rank": 10,
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "score": 342,
+      "author": "idempotent_",
+      "comments": 112,
+      "hn_url": "https://news.ycombinator.com/item?id=51120843"
+    },
+    {
+      "rank": 11,
+      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+      "score": 96,
+      "author": "ledoge",
+      "comments": 26,
+      "hn_url": "https://news.ycombinator.com/item?id=51125217"
+    },
+    {
+      "rank": 12,
+      "title": "Terminal Graphics Kit",
+      "url": "https://www.tgk.dev/",
+      "score": 73,
+      "author": "Rezo",
+      "comments": 39,
+      "hn_url": "https://news.ycombinator.com/item?id=51123381"
+    },
+    {
+      "rank": 13,
+      "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
+      "url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
+      "score": 17,
+      "author": "dverlaeckt80",
+      "comments": 1,
+      "hn_url": "https://news.ycombinator.com/item?id=51095175"
+    },
+    {
+      "rank": 14,
+      "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+      "url": "https://massr.net/maths/two-synthetic-rh/",
+      "score": 75,
+      "author": "Immediate-Paper",
+      "comments": 49,
+      "hn_url": "https://news.ycombinator.com/item?id=51123175"
+    },
+    {
+      "rank": 15,
+      "title": "My Dinner with Rasputin (1924)",
+      "url": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
+      "score": 47,
+      "author": "firefax",
+      "comments": 17,
+      "hn_url": "https://news.ycombinator.com/item?id=51122861"
+    }
+  ]
+}
