@@ -1,0 +1,511 @@
+{
+  "github_trending": [
+    {
+      "rank": 1,
+      "title": "0x0funky / agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "stars": "15849",
+      "stars_today": "1,251 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 2,
+      "title": "mattpocock / skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": "363490",
+      "stars_today": "1,482 stars today",
+      "language": "Shell"
+    },
+    {
+      "rank": 3,
+      "title": "KeygraphHQ / shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "stars": "55937",
+      "stars_today": "178 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 4,
+      "title": "opendatalab / MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "stars": "90480",
+      "stars_today": "971 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 5,
+      "title": "soxoj / maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "stars": "42843",
+      "stars_today": "134 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 6,
+      "title": "firecrawl / firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "stars": "227254",
+      "stars_today": "1,192 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 7,
+      "title": "shinyobjectz / raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "stars": "9401",
+      "stars_today": "430 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 8,
+      "title": "hatchet-dev / hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "stars": "8711",
+      "stars_today": "22 stars today",
+      "language": "Go"
+    },
+    {
+      "rank": 9,
+      "title": "bytedance / deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "stars": "88204",
+      "stars_today": "403 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 10,
+      "title": "physicsdolphin / nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "stars": "7616",
+      "stars_today": "1,777 stars today",
+      "language": "Rust"
+    },
+    {
+      "rank": 11,
+      "title": "OpenBMB / MiniCPM-o",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "description": "See, listen, and speak while thinking and acting.",
+      "stars": "27995",
+      "stars_today": "208 stars today",
+      "language": "Python"
+    }
+  ],
+  "lobsters": [],
+  "sspai": [
+    {
+      "rank": 1,
+      "title": "新玩意 258｜少数派的编辑们最近买了啥？少数派编辑部昨天 18:29",
+      "url": "https://sspai.com/post/122084",
+      "author": "少数派编辑部",
+      "summary": "新玩意 258｜少数派的编辑们最近买了啥？"
+    },
+    {
+      "rank": 2,
+      "title": "告别 2026，用这些数据回顾这一年一起来看看你在这些数字载体上留下的痕迹吧。ElijahLee昨天 15:58",
+      "url": "https://sspai.com/post/121840",
+      "author": "ElijahLee",
+      "summary": "告别 2026，用这些数据回顾这一年"
+    },
+    {
+      "rank": 3,
+      "title": "城市漫游指南：在神户、在山与海之间散步Hermanchannn昨天 11:04",
+      "url": "https://sspai.com/post/121822",
+      "author": "Hermanchannn",
+      "summary": "城市漫游指南：在神户、在山与海之间散步"
+    },
+    {
+      "rank": 4,
+      "title": "派早报：阿里巴巴推出 Qwen 系列新款模型等少数派编辑部昨天 08:41派早报",
+      "url": "https://sspai.com/post/121983",
+      "author": "少数派编辑部",
+      "summary": "派早报：阿里巴巴推出 Qwen 系列新款模型等"
+    },
+    {
+      "rank": 5,
+      "title": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道一群小羊说前天 17:00Matrix精选",
+      "url": "https://sspai.com/post/121517",
+      "author": "一群小羊说",
+      "summary": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道"
+    },
+    {
+      "rank": 6,
+      "title": "你的 2026 年度照片？一派讨论点击了解详情",
+      "url": "https://sspai.com/bullet/1798509574",
+      "author": "一派讨论",
+      "summary": "你的 2026 年度照片？"
+    },
+    {
+      "rank": 7,
+      "title": "看什么·特别篇 | 为你的 2026 年度最佳颁个奖分享 2026 年让你念念不忘的作品，为你心中的它颁个奖。少数派编辑部前天 15:00",
+      "url": "https://sspai.com/post/121770",
+      "author": "少数派编辑部",
+      "summary": "看什么·特别篇 | 为你的 2026 年度最佳颁个奖"
+    },
+    {
+      "rank": 8,
+      "title": "《明日公园·少数派播客》特辑已经上线，欢迎订阅少数派播客前天 13:51",
+      "url": "https://sspai.com/post/121876",
+      "author": "少数派播客",
+      "summary": "《明日公园·少数派播客》特辑已经上线，欢迎订阅"
+    },
+    {
+      "rank": 9,
+      "title": "App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标少数派00382289前天 10:13Matrix精选",
+      "url": "https://sspai.com/post/121562",
+      "author": "少数派00382289",
+      "summary": "App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标"
+    },
+    {
+      "rank": 10,
+      "title": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等少数派编辑部前天 07:54派早报",
+      "url": "https://sspai.com/post/121914",
+      "author": "少数派编辑部",
+      "summary": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等"
+    },
+    {
+      "rank": 11,
+      "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单Matrix机器人12/29",
+      "url": "https://sspai.com/post/121846",
+      "author": "Matrix机器人",
+      "summary": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单"
+    },
+    {
+      "rank": 12,
+      "title": "飞速转动的 2026 年快要过去，来和它做个告别吧？一派投票点击了解详情",
+      "url": "https://sspai.com/bullet/1797911912",
+      "author": "一派投票",
+      "summary": "飞速转动的 2026 年快要过去，来和它做个告别吧？"
+    }
+  ],
+  "weibo": [
+    {
+      "rank": 1,
+      "title": "2027新年贺词",
+      "url": "https://s.weibo.com/weibo?q=2027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D",
+      "hot_value": 86000
+    },
+    {
+      "rank": 2,
+      "title": "新年红包",
+      "url": "https://s.weibo.com/weibo?q=%E6%96%B0%E5%B9%B4%E7%BA%A2%E5%8C%85",
+      "hot_value": 86000
+    },
+    {
+      "rank": 3,
+      "title": "2027新年贺词金句",
+      "url": "https://s.weibo.com/weibo?q=2027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%91%E5%8F%A5",
+      "hot_value": 85000
+    },
+    {
+      "rank": 4,
+      "title": "跨年演唱会各卫视收视率",
+      "url": "https://s.weibo.com/weibo?q=%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A%E5%90%84%E5%8D%AB%E8%A7%86%E6%94%B6%E8%A7%86%E7%8E%87",
+      "hot_value": 85000
+    },
+    {
+      "rank": 5,
+      "title": "国防部回应南天门计划",
+      "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E9%98%B2%E9%83%A8%E5%9B%9E%E5%BA%94%E5%8D%97%E5%A4%A9%E9%97%A8%E8%AE%A1%E5%88%92",
+      "hot_value": 85000
+    },
+    {
+      "rank": 6,
+      "title": "邓超回应舞台疯了",
+      "url": "https://s.weibo.com/weibo?q=%E9%82%93%E8%B6%85%E5%9B%9E%E5%BA%94%E8%88%9E%E5%8F%B0%E7%96%AF%E4%BA%86",
+      "hot_value": 85000
+    },
+    {
+      "rank": 7,
+      "title": "格力在798给全国人民抽根上上签",
+      "url": "https://s.weibo.com/weibo?q=%E6%A0%BC%E5%8A%9B%E5%9C%A8798%E7%BB%99%E5%85%A8%E5%9B%BD%E4%BA%BA%E6%B0%91%E6%8A%BD%E6%A0%B9%E4%B8%8A%E4%B8%8A%E7%AD%BE",
+      "hot_value": 0
+    },
+    {
+      "rank": 8,
+      "title": "湖南卫视杀疯了",
+      "url": "https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E6%9D%80%E7%96%AF%E4%BA%86",
+      "hot_value": 84000
+    },
+    {
+      "rank": 9,
+      "title": "马天宇晒后会友期合照",
+      "url": "https://s.weibo.com/weibo?q=%E9%A9%AC%E5%A4%A9%E5%AE%87%E6%99%92%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%90%88%E7%85%A7",
+      "hot_value": 84000
+    },
+    {
+      "rank": 10,
+      "title": "新年快乐",
+      "url": "https://s.weibo.com/weibo?q=%E6%96%B0%E5%B9%B4%E5%BF%AB%E4%B9%90",
+      "hot_value": 84000
+    },
+    {
+      "rank": 11,
+      "title": "中华儿女血脉相连",
+      "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%8D%8E%E5%84%BF%E5%A5%B3%E8%A1%80%E8%84%89%E7%9B%B8%E8%BF%9E",
+      "hot_value": 84000
+    },
+    {
+      "rank": 12,
+      "title": "湖南卫视30年母带",
+      "url": "https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%8630%E5%B9%B4%E6%AF%8D%E5%B8%A6",
+      "hot_value": 84000
+    },
+    {
+      "rank": 13,
+      "title": "阿信 假唱",
+      "url": "https://s.weibo.com/weibo?q=%E9%98%BF%E4%BF%A1+%E5%81%87%E5%94%B1",
+      "hot_value": 83000
+    },
+    {
+      "rank": 14,
+      "title": "贝儿 难听",
+      "url": "https://s.weibo.com/weibo?q=%E8%B4%9D%E5%84%BF+%E9%9A%BE%E5%90%AC",
+      "hot_value": 83000
+    },
+    {
+      "rank": 15,
+      "title": "田曦薇好美萌",
+      "url": "https://s.weibo.com/weibo?q=%E7%94%B0%E6%9B%A6%E8%96%87%E5%A5%BD%E7%BE%8E%E8%90%8C",
+      "hot_value": 83000
+    }
+  ],
+  "zhihu": [
+    {
+      "rank": 1,
+      "title": "2026 年最后的夜晚，你在哪里度过？用什么方式和这一年说再见",
+      "url": "https://www.zhihu.com/question/2121290936802207310",
+      "hot_value": 6230000
+    },
+    {
+      "rank": 2,
+      "title": "为什么中国人能占据着世界最好的一块土地",
+      "url": "https://www.zhihu.com/question/623567368",
+      "hot_value": 4000000
+    },
+    {
+      "rank": 3,
+      "title": "2027 年「两新」政策公布，手机、电脑等数码补贴退出，如何解读该调整？哪些行业将迎来新机会",
+      "url": "https://www.zhihu.com/question/2121362846495930335",
+      "hot_value": 2920000
+    },
+    {
+      "rank": 4,
+      "title": "给 2027 年的自己，定一个「踮踮脚就够得着」的小目标，你会选什么",
+      "url": "https://www.zhihu.com/question/2121290747702014849",
+      "hot_value": 2390000
+    },
+    {
+      "rank": 5,
+      "title": "一对新人在海底捞办 40 桌婚宴只花 2.2 万元，酒店 20 桌就要 16 万元，年轻人的选择会改变婚宴行业吗",
+      "url": "https://www.zhihu.com/question/2121530899040827200",
+      "hot_value": 2130000
+    },
+    {
+      "rank": 6,
+      "title": "多国因网络攻击频发提醒民众储备现金，网络攻击为何可能影响整个金融系统？普通人该如何做好这类应急准备",
+      "url": "https://www.zhihu.com/question/2121532272096580261",
+      "hot_value": 1870000
+    },
+    {
+      "rank": 7,
+      "title": "华为 Mate90 系列降价，最高减一千元，你怎么看手机国补取消后厂家自行降价？其他厂商会跟进降价吗",
+      "url": "https://www.zhihu.com/question/2121914420951638864",
+      "hot_value": 1700000
+    },
+    {
+      "rank": 8,
+      "title": "深圳跑山赛第一名因没带充电宝的充电线被取消成绩，充电宝在比赛中起什么作用？不带数码配件取消成绩合理吗",
+      "url": "https://www.zhihu.com/question/2121213885915198966",
+      "hot_value": 1620000
+    },
+    {
+      "rank": 9,
+      "title": "全国住房城乡建设工作会议提出「努力稳住房地产市场」，2027 年哪些政策值得期待",
+      "url": "https://www.zhihu.com/question/2119447663619995129",
+      "hot_value": 1600000
+    },
+    {
+      "rank": 10,
+      "title": "华为公开六重图案化 DUV 光刻专利，挑战 1.4nm 级芯片密度可行性如何",
+      "url": "https://www.zhihu.com/question/2121200347935004557",
+      "hot_value": 1600000
+    },
+    {
+      "rank": 11,
+      "title": "反诈老陈自曝辞职后亏损百万，现在直播就几十块钱打赏，他是怎么从反诈顶流到如今直播无人问津的地步的",
+      "url": "https://www.zhihu.com/question/2121876898439619745",
+      "hot_value": 1590000
+    },
+    {
+      "rank": 12,
+      "title": "你可以写下一个数字 X，然后在 X 天后获得 X 万元，你会写下多少",
+      "url": "https://www.zhihu.com/question/2098977276276883571",
+      "hot_value": 1590000
+    },
+    {
+      "rank": 13,
+      "title": "怎样评价 2027 央视跨年晚会？你最喜欢哪个节目",
+      "url": "https://www.zhihu.com/question/2121637196004451800",
+      "hot_value": 1590000
+    },
+    {
+      "rank": 14,
+      "title": "格隆汇发布《中国名山负债额 TOP 10》，牛首山以 273.6 亿居首，名山是如何负债的",
+      "url": "https://www.zhihu.com/question/2121741209437787446",
+      "hot_value": 1590000
+    },
+    {
+      "rank": 15,
+      "title": "校招 AI 相关岗位需求大量释放，非相关专业应届生如何才能进入 AI 行业？都有哪些可行路径",
+      "url": "https://www.zhihu.com/question/2030227440241467818",
+      "hot_value": 1580000
+    }
+  ],
+  "hackernews": [
+    {
+      "rank": 1,
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "score": 163,
+      "author": "jasondavies",
+      "comments": 36,
+      "hn_url": "https://news.ycombinator.com/item?id=51136885"
+    },
+    {
+      "rank": 2,
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "score": 382,
+      "author": "saaaaaam",
+      "comments": 485,
+      "hn_url": "https://news.ycombinator.com/item?id=51134890"
+    },
+    {
+      "rank": 3,
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "score": 1126,
+      "author": "ff00rr",
+      "comments": 397,
+      "hn_url": "https://news.ycombinator.com/item?id=51133672"
+    },
+    {
+      "rank": 4,
+      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+      "url": "https://orlp.net/blog/anchorsort/",
+      "score": 34,
+      "author": "frabjoused",
+      "comments": 6,
+      "hn_url": "https://news.ycombinator.com/item?id=51137522"
+    },
+    {
+      "rank": 5,
+      "title": "Nimony 6.0.0 – The final evolution of Nim",
+      "url": "https://nimony.org/version_6_0_0.html",
+      "score": 106,
+      "author": "SJMG",
+      "comments": 27,
+      "hn_url": "https://news.ycombinator.com/item?id=51135159"
+    },
+    {
+      "rank": 6,
+      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]",
+      "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
+      "score": 10,
+      "author": "Jimmc414",
+      "comments": 3,
+      "hn_url": "https://news.ycombinator.com/item?id=51138194"
+    },
+    {
+      "rank": 7,
+      "title": "Niri 26.12 Released",
+      "url": "https://lwn.net/Articles/1117144/",
+      "score": 142,
+      "author": "ndr",
+      "comments": 72,
+      "hn_url": "https://news.ycombinator.com/item?id=51133629"
+    },
+    {
+      "rank": 8,
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "score": 204,
+      "author": "nwcs",
+      "comments": 122,
+      "hn_url": "https://news.ycombinator.com/item?id=51132881"
+    },
+    {
+      "rank": 9,
+      "title": "Humans will walk on the Moon again before HS2 is finished",
+      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+      "score": 16,
+      "author": "speckx",
+      "comments": 3,
+      "hn_url": "https://news.ycombinator.com/item?id=51137603"
+    },
+    {
+      "rank": 10,
+      "title": "Performance Prompts",
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "score": 253,
+      "author": "mfrw",
+      "comments": 40,
+      "hn_url": "https://news.ycombinator.com/item?id=51131787"
+    },
+    {
+      "rank": 11,
+      "title": "Tell HN: Happy New Year",
+      "url": "https://news.ycombinator.com/item?id=51130763",
+      "score": 603,
+      "author": "pranshuchittora",
+      "comments": 221,
+      "hn_url": "https://news.ycombinator.com/item?id=51130763"
+    },
+    {
+      "rank": 12,
+      "title": "End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]",
+      "url": "https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co",
+      "score": 73,
+      "author": "dverlaeckt80",
+      "comments": 10,
+      "hn_url": "https://news.ycombinator.com/item?id=51088569"
+    },
+    {
+      "rank": 13,
+      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+      "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+      "score": 322,
+      "author": "cainxinth",
+      "comments": 207,
+      "hn_url": "https://news.ycombinator.com/item?id=51133483"
+    },
+    {
+      "rank": 14,
+      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+      "score": 102,
+      "author": "bookofjoe",
+      "comments": 78,
+      "hn_url": "https://news.ycombinator.com/item?id=51103500"
+    },
+    {
+      "rank": 15,
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "score": 241,
+      "author": "_ZeD_",
+      "comments": 73,
+      "hn_url": "https://news.ycombinator.com/item?id=51129807"
+    }
+  ]
+}
