@@ -1,0 +1,547 @@
+{
+  "github_trending": [
+    {
+      "rank": 1,
+      "title": "physicsdolphin / nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "stars": "9305",
+      "stars_today": "1,568 stars today",
+      "language": "Rust"
+    },
+    {
+      "rank": 2,
+      "title": "mattpocock / skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": "364613",
+      "stars_today": "1,052 stars today",
+      "language": "Shell"
+    },
+    {
+      "rank": 3,
+      "title": "firecrawl / firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "stars": "228221",
+      "stars_today": "912 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 4,
+      "title": "t8y2 / motty",
+      "url": "https://github.com/t8y2/motty",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "stars": "6855",
+      "stars_today": "160 stars today",
+      "language": "Go"
+    },
+    {
+      "rank": 5,
+      "title": "AlexsJones / llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "stars": "42425",
+      "stars_today": "37 stars today",
+      "language": "Rust"
+    },
+    {
+      "rank": 6,
+      "title": "OpenBMB / MiniCPM-o",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "description": "See, listen, and speak while thinking and acting.",
+      "stars": "28332",
+      "stars_today": "365 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 7,
+      "title": "KeygraphHQ / shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "stars": "56389",
+      "stars_today": "450 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 8,
+      "title": "soxoj / maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "stars": "43641",
+      "stars_today": "683 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 9,
+      "title": "google / osv-scanner",
+      "url": "https://github.com/google/osv-scanner",
+      "description": "Vulnerability scanner written in Go which uses the data provided byhttps://osv.dev",
+      "stars": "12571",
+      "stars_today": "160 stars today",
+      "language": "Go"
+    },
+    {
+      "rank": 10,
+      "title": "LadybirdBrowser / ladybird",
+      "url": "https://github.com/LadybirdBrowser/ladybird",
+      "description": "Truly independent web browser",
+      "stars": "73566",
+      "stars_today": "168 stars today",
+      "language": "Rust"
+    },
+    {
+      "rank": 11,
+      "title": "unslothai / unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "stars": "86532",
+      "stars_today": "244 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 12,
+      "title": "huggingface / speech-to-speech",
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "description": "Build voice agents with open-source models",
+      "stars": "14685",
+      "stars_today": "225 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 13,
+      "title": "hatchet-dev / hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "stars": "9097",
+      "stars_today": "313 stars today",
+      "language": "Go"
+    },
+    {
+      "rank": 14,
+      "title": "NVIDIA / SkillEvaluator",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+      "stars": "5753",
+      "stars_today": "153 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 15,
+      "title": "DavidHDev / react-bits",
+      "url": "https://github.com/DavidHDev/react-bits",
+      "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "stars": "56559",
+      "stars_today": "374 stars today",
+      "language": "JavaScript"
+    }
+  ],
+  "lobsters": [],
+  "sspai": [
+    {
+      "rank": 1,
+      "title": "本周看什么 | 最近值得一看的 9 部作品少数派编辑部昨天 17:00",
+      "url": "https://sspai.com/post/122079",
+      "author": "少数派编辑部",
+      "summary": "本周看什么 | 最近值得一看的 9 部作品"
+    },
+    {
+      "rank": 2,
+      "title": "新玩意 258｜少数派的编辑们最近买了啥？少数派编辑部前天 18:29",
+      "url": "https://sspai.com/post/122084",
+      "author": "少数派编辑部",
+      "summary": "新玩意 258｜少数派的编辑们最近买了啥？"
+    },
+    {
+      "rank": 3,
+      "title": "告别 2026，用这些数据回顾这一年一起来看看你在这些数字载体上留下的痕迹吧。ElijahLee前天 15:58",
+      "url": "https://sspai.com/post/121840",
+      "author": "ElijahLee",
+      "summary": "告别 2026，用这些数据回顾这一年"
+    },
+    {
+      "rank": 4,
+      "title": "城市漫游指南：在神户、在山与海之间散步Hermanchannn前天 11:04",
+      "url": "https://sspai.com/post/121822",
+      "author": "Hermanchannn",
+      "summary": "城市漫游指南：在神户、在山与海之间散步"
+    },
+    {
+      "rank": 5,
+      "title": "派早报：阿里巴巴推出 Qwen 系列新款模型等少数派编辑部前天 08:41派早报",
+      "url": "https://sspai.com/post/121983",
+      "author": "少数派编辑部",
+      "summary": "派早报：阿里巴巴推出 Qwen 系列新款模型等"
+    },
+    {
+      "rank": 6,
+      "title": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道一群小羊说12/30Matrix精选",
+      "url": "https://sspai.com/post/121517",
+      "author": "一群小羊说",
+      "summary": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道"
+    },
+    {
+      "rank": 7,
+      "title": "你的 2026 年度照片？一派讨论点击了解详情",
+      "url": "https://sspai.com/bullet/1798509574",
+      "author": "一派讨论",
+      "summary": "你的 2026 年度照片？"
+    },
+    {
+      "rank": 8,
+      "title": "看什么·特别篇 | 为你的 2026 年度最佳颁个奖分享 2026 年让你念念不忘的作品，为你心中的它颁个奖。少数派编辑部12/30",
+      "url": "https://sspai.com/post/121770",
+      "author": "少数派编辑部",
+      "summary": "看什么·特别篇 | 为你的 2026 年度最佳颁个奖"
+    },
+    {
+      "rank": 9,
+      "title": "《明日公园·少数派播客》特辑已经上线，欢迎订阅少数派播客12/30",
+      "url": "https://sspai.com/post/121876",
+      "author": "少数派播客",
+      "summary": "《明日公园·少数派播客》特辑已经上线，欢迎订阅"
+    },
+    {
+      "rank": 10,
+      "title": "App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标少数派0038228912/30Matrix精选",
+      "url": "https://sspai.com/post/121562",
+      "author": "少数派00382289",
+      "summary": "App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标"
+    },
+    {
+      "rank": 11,
+      "title": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等少数派编辑部12/30派早报",
+      "url": "https://sspai.com/post/121914",
+      "author": "少数派编辑部",
+      "summary": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等"
+    },
+    {
+      "rank": 12,
+      "title": "飞速转动的 2026 年快要过去，来和它做个告别吧？一派投票点击了解详情",
+      "url": "https://sspai.com/bullet/1797911912",
+      "author": "一派投票",
+      "summary": "飞速转动的 2026 年快要过去，来和它做个告别吧？"
+    }
+  ],
+  "weibo": [
+    {
+      "rank": 1,
+      "title": "3.5亿台iPhone或面临威胁",
+      "url": "https://s.weibo.com/weibo?q=3.5%E4%BA%BF%E5%8F%B0iPhone%E6%88%96%E9%9D%A2%E4%B8%B4%E5%A8%81%E8%83%81",
+      "hot_value": 130000
+    },
+    {
+      "rank": 2,
+      "title": "皮卡晨50万年薪入职新景区",
+      "url": "https://s.weibo.com/weibo?q=%E7%9A%AE%E5%8D%A1%E6%99%A850%E4%B8%87%E5%B9%B4%E8%96%AA%E5%85%A5%E8%81%8C%E6%96%B0%E6%99%AF%E5%8C%BA",
+      "hot_value": 62000
+    },
+    {
+      "rank": 3,
+      "title": "足迹2026",
+      "url": "https://s.weibo.com/weibo?q=%E8%B6%B3%E8%BF%B92026",
+      "hot_value": 58000
+    },
+    {
+      "rank": 4,
+      "title": "贾玲隔两三天才回刘德华微信",
+      "url": "https://s.weibo.com/weibo?q=%E8%B4%BE%E7%8E%B2%E9%9A%94%E4%B8%A4%E4%B8%89%E5%A4%A9%E6%89%8D%E5%9B%9E%E5%88%98%E5%BE%B7%E5%8D%8E%E5%BE%AE%E4%BF%A1",
+      "hot_value": 58000
+    },
+    {
+      "rank": 5,
+      "title": "睡觉并非越早越好",
+      "url": "https://s.weibo.com/weibo?q=%E7%9D%A1%E8%A7%89%E5%B9%B6%E9%9D%9E%E8%B6%8A%E6%97%A9%E8%B6%8A%E5%A5%BD",
+      "hot_value": 58000
+    },
+    {
+      "rank": 6,
+      "title": "张一山方声明",
+      "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E4%B8%80%E5%B1%B1%E6%96%B9%E5%A3%B0%E6%98%8E",
+      "hot_value": 58000
+    },
+    {
+      "rank": 7,
+      "title": "129万抗癌针纳入医保后患者自付10万",
+      "url": "https://s.weibo.com/weibo?q=129%E4%B8%87%E6%8A%97%E7%99%8C%E9%92%88%E7%BA%B3%E5%85%A5%E5%8C%BB%E4%BF%9D%E5%90%8E%E6%82%A3%E8%80%85%E8%87%AA%E4%BB%9810%E4%B8%87",
+      "hot_value": 58000
+    },
+    {
+      "rank": 8,
+      "title": "复仇者联盟5泄露",
+      "url": "https://s.weibo.com/weibo?q=%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F5%E6%B3%84%E9%9C%B2",
+      "hot_value": 58000
+    },
+    {
+      "rank": 9,
+      "title": "活明白的人开始松弛过年了",
+      "url": "https://s.weibo.com/weibo?q=%E6%B4%BB%E6%98%8E%E7%99%BD%E7%9A%84%E4%BA%BA%E5%BC%80%E5%A7%8B%E6%9D%BE%E5%BC%9B%E8%BF%87%E5%B9%B4%E4%BA%86",
+      "hot_value": 58000
+    },
+    {
+      "rank": 10,
+      "title": "哈利波特剧版",
+      "url": "https://s.weibo.com/weibo?q=%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%E5%89%A7%E7%89%88",
+      "hot_value": 58000
+    },
+    {
+      "rank": 11,
+      "title": "女子怀孕36周做一大桌菜老公夸厉害",
+      "url": "https://s.weibo.com/weibo?q=%E5%A5%B3%E5%AD%90%E6%80%80%E5%AD%9536%E5%91%A8%E5%81%9A%E4%B8%80%E5%A4%A7%E6%A1%8C%E8%8F%9C%E8%80%81%E5%85%AC%E5%A4%B8%E5%8E%89%E5%AE%B3",
+      "hot_value": 58000
+    },
+    {
+      "rank": 12,
+      "title": "3c",
+      "url": "https://s.weibo.com/weibo?q=3c",
+      "hot_value": 58000
+    },
+    {
+      "rank": 13,
+      "title": "周深演唱会获得吉尼斯世界纪录",
+      "url": "https://s.weibo.com/weibo?q=%E5%91%A8%E6%B7%B1%E6%BC%94%E5%94%B1%E4%BC%9A%E8%8E%B7%E5%BE%97%E5%90%89%E5%B0%BC%E6%96%AF%E4%B8%96%E7%95%8C%E7%BA%AA%E5%BD%95",
+      "hot_value": 49000
+    },
+    {
+      "rank": 14,
+      "title": "邓超瘸了",
+      "url": "https://s.weibo.com/weibo?q=%E9%82%93%E8%B6%85%E7%98%B8%E4%BA%86",
+      "hot_value": 48000
+    },
+    {
+      "rank": 15,
+      "title": "宝马 奔驰",
+      "url": "https://s.weibo.com/weibo?q=%E5%AE%9D%E9%A9%AC+%E5%A5%94%E9%A9%B0",
+      "hot_value": 47000
+    }
+  ],
+  "zhihu": [
+    {
+      "rank": 1,
+      "title": "给 2027 年的自己，定一个「踮踮脚就够得着」的小目标，你会选什么",
+      "url": "https://www.zhihu.com/question/2121290747702014849",
+      "hot_value": 6260000
+    },
+    {
+      "rank": 2,
+      "title": "古代糖那么贵，冰糖葫芦真的是街头美食吗",
+      "url": "https://www.zhihu.com/question/449213329",
+      "hot_value": 4030000
+    },
+    {
+      "rank": 3,
+      "title": "进价 381 元的羽绒服胖东来仅售 399 元，这种薄利定价模式值得其他零售品牌参考吗",
+      "url": "https://www.zhihu.com/question/2120554339207073927",
+      "hot_value": 1900000
+    },
+    {
+      "rank": 4,
+      "title": "智元发布超拟人机器人，定位「全球首个具身偶像」，全身自由度突破 100，如何评价这一新品",
+      "url": "https://www.zhihu.com/question/2121268018382628385",
+      "hot_value": 1700000
+    },
+    {
+      "rank": 5,
+      "title": "2026 年，你有哪些开智时刻，获得了怎样的「大结果」",
+      "url": "https://www.zhihu.com/question/2119180341357442103",
+      "hot_value": 1490000
+    },
+    {
+      "rank": 6,
+      "title": "怎么看待 Anthropic 跨年道歉，Claude 把用户聊天发给第三方长达两年半，企业版也未能幸免",
+      "url": "https://www.zhihu.com/question/2122456834690832045",
+      "hot_value": 1280000
+    },
+    {
+      "rank": 7,
+      "title": "比亚迪 2026 年销量 460.57 万压线超过去年，如何看待这一成绩",
+      "url": "https://www.zhihu.com/question/2122391027189400041",
+      "hot_value": 1260000
+    },
+    {
+      "rank": 8,
+      "title": "为什么「一看就是 AI 写的」就能让人失去阅读兴趣？大家究竟在嫌弃什么",
+      "url": "https://www.zhihu.com/question/2118652093133354391",
+      "hot_value": 1250000
+    },
+    {
+      "rank": 9,
+      "title": "为什么很多真品瓷器上印有“大明康熙年制“",
+      "url": "https://www.zhihu.com/question/2111840311697790693",
+      "hot_value": 1240000
+    },
+    {
+      "rank": 10,
+      "title": "原主人否认虐待「宫百万」，称「保护组织负责人经常撒谎」，双方各执一词，真相究竟如何？你相信哪一方说辞",
+      "url": "https://www.zhihu.com/question/2122033074171024190",
+      "hot_value": 1010000
+    },
+    {
+      "rank": 11,
+      "title": "2026 年的心愿清单，完成了几个？是否有遗憾，是否有惊喜",
+      "url": "https://www.zhihu.com/question/2116565089423734455",
+      "hot_value": 900000
+    },
+    {
+      "rank": 12,
+      "title": "如何评价罗振宇「2027 时间的朋友」跨年演讲",
+      "url": "https://www.zhihu.com/question/2122242049357488696",
+      "hot_value": 850000
+    },
+    {
+      "rank": 13,
+      "title": "福建一男子为讨吉利在新房点燃烟花，如果出事后果将多严重？为啥明知室内燃放烟花存在危险，仍抱着侥幸心理",
+      "url": "https://www.zhihu.com/question/2120831706395698183",
+      "hot_value": 820000
+    },
+    {
+      "rank": 14,
+      "title": "如何评价综艺《喜人奇妙夜 3》第 4 期（上）",
+      "url": "https://www.zhihu.com/question/2122297265201079900",
+      "hot_value": 790000
+    },
+    {
+      "rank": 15,
+      "title": "怎么看待 OpenAI 宣称证伪了宇宙监督猜想",
+      "url": "https://www.zhihu.com/question/2122245020744996650",
+      "hot_value": 790000
+    }
+  ],
+  "hackernews": [
+    {
+      "rank": 1,
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "score": 431,
+      "author": "lasajar",
+      "comments": 142,
+      "hn_url": "https://news.ycombinator.com/item?id=51148915"
+    },
+    {
+      "rank": 2,
+      "title": "OoOpsie: A new project from Matt Godbolt",
+      "url": "https://ooopsie.dev/#program=sum-array",
+      "score": 251,
+      "author": "gidellav",
+      "comments": 67,
+      "hn_url": "https://news.ycombinator.com/item?id=51150192"
+    },
+    {
+      "rank": 3,
+      "title": "localhost has automatic subdomains",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "score": 746,
+      "author": "michalc",
+      "comments": 167,
+      "hn_url": "https://news.ycombinator.com/item?id=51146184"
+    },
+    {
+      "rank": 4,
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "url": "https://news.ycombinator.com/item?id=51150413",
+      "score": 184,
+      "author": "smsm42",
+      "comments": 41,
+      "hn_url": "https://news.ycombinator.com/item?id=51150413"
+    },
+    {
+      "rank": 5,
+      "title": "What if the bottleneck is software demand, not supply?",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "score": 282,
+      "author": "lokicik",
+      "comments": 309,
+      "hn_url": "https://news.ycombinator.com/item?id=51147917"
+    },
+    {
+      "rank": 6,
+      "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+      "url": "https://www.heliosinc.ai/engineer",
+      "score": 1,
+      "author": "oabudayyeh",
+      "comments": 0,
+      "hn_url": "https://news.ycombinator.com/item?id=51152127"
+    },
+    {
+      "rank": 7,
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "score": 184,
+      "author": "ModelForge",
+      "comments": 56,
+      "hn_url": "https://news.ycombinator.com/item?id=51148557"
+    },
+    {
+      "rank": 8,
+      "title": "Fil-C's Legacy Capability Models",
+      "url": "https://fil-c.org/legacy_capability_models",
+      "score": 24,
+      "author": "pizlonator",
+      "comments": 1,
+      "hn_url": "https://news.ycombinator.com/item?id=51151467"
+    },
+    {
+      "rank": 9,
+      "title": "Chongqing on Cyberpunk 35mm",
+      "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+      "score": 160,
+      "author": "zdw",
+      "comments": 36,
+      "hn_url": "https://news.ycombinator.com/item?id=51148479"
+    },
+    {
+      "rank": 10,
+      "title": "Fifty EPUB files of materials entering public domain incl. 1931 Joy of Cooking",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "score": 14,
+      "author": "ChrisArchitect",
+      "comments": 5,
+      "hn_url": "https://news.ycombinator.com/item?id=51151577"
+    },
+    {
+      "rank": 11,
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "score": 265,
+      "author": "DGAP",
+      "comments": 555,
+      "hn_url": "https://news.ycombinator.com/item?id=51146328"
+    },
+    {
+      "rank": 12,
+      "title": "The Bell: A Muon Detecting Christmas Ornament",
+      "url": "https://github.com/idlehandsdev/the-bell",
+      "score": 96,
+      "author": "mottiden",
+      "comments": 9,
+      "hn_url": "https://news.ycombinator.com/item?id=51111830"
+    },
+    {
+      "rank": 13,
+      "title": "Public Domain Day 2027 in Literature",
+      "url": "https://standardebooks.org/blog/public-domain-day-2027",
+      "score": 149,
+      "author": "contact9879",
+      "comments": 29,
+      "hn_url": "https://news.ycombinator.com/item?id=51147592"
+    },
+    {
+      "rank": 14,
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "score": 7,
+      "author": "freelaptops",
+      "comments": 0,
+      "hn_url": "https://news.ycombinator.com/item?id=51152038"
+    },
+    {
+      "rank": 15,
+      "title": "Show HN: Big Wide – A social network built on RSS",
+      "url": "https://bigwide.net/",
+      "score": 85,
+      "author": "tjansen",
+      "comments": 17,
+      "hn_url": "https://news.ycombinator.com/item?id=51135410"
+    }
+  ]
+}
